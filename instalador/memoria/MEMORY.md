@@ -1,0 +1,11 @@
+- [Personagens fiéis à vida real](personagens-fieis-a-vida-real.md) — bigode, cabelo, cor, uniforme e insígnias reais de cada personagem histórico
+- [Trilha musical nas pausas](trilha-musical-nas-pausas.md) — sem efeito vento nos silêncios; pad musical contínuo com ducking
+- [Pausas com sentido](pausas-com-sentido.md) — pausa de animação só com momento visual forte; menos e mais curtas que no Dia D
+- [Mostrar o que a voz diz](mostrar-o-que-a-voz-diz.md) — lugar no mapa com alfinete, data, pessoa, número e objeto sincronizados com a fala
+- [Vídeos longos de 30 a 40 min](videos-longos-30-40-min.md) — formato história completa no modelo Ampulheta, desde 30/11/2026
+- [Painel de Narração](painel-de-narracao.md) — artifact com copiar style/narração e check por bloco; regenerar com scripts/painel-narracao.py
+- [Série História do Brasil](serie-historia-do-brasil.md) — 3 partes até 1988; Partes 1–3 em brasil1/ brasil2/ brasil3/ (série completa), cada parte > 30 min
+- [Shorts: formato novo](shorts-formato-novo.md) — história fechada ~1:30, usuário narra, sem vazios, logo no topo, 2/dia seg–sáb
+- [Elenco sem aprovação](elenco-sem-aprovacao.md) — só enviar a prancha de personagens e seguir; usuário intervém se quiser
+- [Aviões e púlpitos](avioes-e-pulpitos.md) — nariz do avião na direção do voo; orador atrás do púlpito (Palanque orador=)
+- [YouTube Publisher](youtube-publisher.md) — skill em C:\Projetos Claude\youtube-publisher, repo privado, multi-canal com --conta

@@ -1,0 +1,23 @@
+    0.1 min  Capítulo 6 A Abertura Lenta
+    0.3 min  1974. Assume o quarto-general, Ernesto Geisel. Ele promete uma abertur
+    0.4 min  Os militares voltariam aos quartéis, mas no tempo deles, e sem perder 
+    0.5 min  Só que a abertura escapa do roteiro logo no primeiro teste. Na eleição
+    0.7 min  a oposição consentida, o MDB, usa a televisão e ganha 16 das 22 vagas 
+    0.8 min  O governo leva um susto, e a linha dura do exército não gosta nada dis
+    0.9 min  Outubro de 1975, São Paulo. O jornalista Vladimir Herzog, diretor de j
+    1.1 min  se apresenta voluntariamente ao DOI-Codi para prestar um depoimento. N
+    1.2 min  A versão oficial diz que ele se enforcou na cela com um cinto. O exérc
+    1.3 min  Nela, Herzog aparece pendurado numa grade baixa, com os joelhos dobrad
+    1.3 min  Ninguém acredita.
+    1.4 min  Dias depois, na Catedral da Sé, um culto ecumênico, celebrado por um c
+    1.5 min  um rabino e um pastor, reúne milhares de pessoas, apesar da polícia es
+    1.6 min  É o maior ato contra a ditadura desde 1968.
+    1.7 min  Três meses depois, outro preso morre, no mesmo lugar, com a mesma vers
+    1.8 min  O operário Manuel Fiel Filho. Desta vez, Gáezel demite o general que c
+    1.9 min  Era um recado para a linha dura. O presidente estava no comando.
+    2.1 min  Mas a abertura de Gáezel tinha limites. Em abril de 1977, quando o MDB
+    2.1 min  ele fecha o Congresso por duas semanas e muda as regras por decreto.
+    2.2 min  Um terço dos senadores passa a ser escolhido de forma indireta.
+    2.3 min  O povo apelida esses senadores de biônicos.
+    2.3 min  O objetivo era claro, garantir que o governo não perdesse a maioria.
+ok: brasil3/audio/whisper-12.json (293 palavras, 139s)

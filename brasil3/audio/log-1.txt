@@ -1,0 +1,25 @@
+    0.1 min  Rio de Janeiro, 24 de agosto de 1954, pouco depois das 8 e meia da man
+    0.2 min  No terceiro andar do Palácio do Catete, um homem de 71 anos está no qu
+    0.3 min  Lá fora os jornais pedem a renúncia dele, os generais também.
+    0.4 min  Poucas horas antes, numa reunião que varou a madrugada, ele tinha dito
+    0.4 min  Então, a família ouve um tiro.
+    0.5 min  Quando entraram no quarto, ele está na cama, com o Pijama enxado de sa
+    0.6 min  Um tiro no peito, no coração.
+    0.6 min  Em cima da mesa, uma carta.
+    0.7 min  Ela termina com uma frase que todo brasileiro da época ia decorar.
+    0.7 min  Saio da vida para entrar na história.
+    0.8 min  Esse homem é Getúlio Vargas.
+    0.8 min  Ele tinha governado o Brasil 15 anos seguidos, 8 deles como ditador.
+    0.9 min  Tinha sido derrubado e tinha voltado ao poder pelo voto do povo.
+    1.0 min  Naquela manhã, multidões tomam as ruas, choram, quebram e queimam jorn
+    1.1 min  E um golpe que parecia certo é adiado por 10 anos.
+    1.2 min  Esta é a história do Brasil, da volta de Vargas à Constituição, a terc
+    1.3 min  Na parte 2, a gente terminou em 1945, com Vargas deposto pelo exército
+    1.4 min  Agora, a gente vai atravessar 43 anos na ordem em que as coisas aconte
+    1.5 min  A volta de Vargas e o tiro no peito, uma capital construída no meio do
+    1.7 min  um presidente que renuncia depois de 7 meses, o golpe de 1964, 21 anos
+    1.8 min  o milagre e a tortura, a abertura lenta, as maiores manifestações da h
+    1.8 min  e a Constituição de 1988.
+    1.9 min  E no final, a mesma pergunta das outras partes.
+    1.9 min  Em todas essas mudanças, onde estava o povo?
+ok: brasil3/audio/whisper-1.json (284 palavras, 123s)

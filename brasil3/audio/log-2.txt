@@ -1,0 +1,30 @@
+    0.0 min  Capítulo 1, A Volta do Velho
+    0.1 min  1945, Vargas foi deposto, mas não foi preso.
+    0.2 min  Ele vai para a fazenda dele, em São Borja, no Rio Grande do Sul.
+    0.3 min  E poucas semanas depois, o candidato apoiado por ele ganha a eleição p
+    0.4 min  o general Eurico Gaspar Dutra, que tinha sido ministro da Guerra do Es
+    0.4 min  Uma das primeiras decisões de Dutra pega o país de surpresa.
+    0.5 min  Ele proíbe os jogos de azar e fecha todos os cassinos no Brasil.
+    0.6 min  Da noite para o dia, milhares de músicos, dançarinos e garçons ficam s
+    0.8 min  Em 1946, o país ganha uma nova constituição, democrática, a partir dos
+    0.9 min  Mas o mundo está entrando na guerra fria, a disputa entre os Estados U
+    0.9 min  E o Brasil escolhe o lado americano.
+    1.0 min  Em 1947, o Partido Comunista, que tinha tido quase 10% dos votos, é co
+    1.1 min  No ano seguinte, os deputados dele perdem os mandatos.
+    1.1 min  E Vargas espera.
+    1.2 min  Em 1950, aos 67 anos, ele volta a ser candidato.
+    1.3 min  Viaja o país inteiro, faz discursos em praças lotadas, fala com os tra
+    1.4 min  com quase 49% dos votos.
+    1.5 min  O ditador deposto, 5 anos antes, volta ao Palácio do Catete.
+    1.5 min  Agora, é eleito.
+    1.6 min  O segundo governo Vargas tem uma bandeira, o Desenvolvimento Nacional.
+    1.6 min  Nas ruas, uma campanha ganha força com um lema.
+    1.6 min  O petróleo é nosso.
+    1.8 min  Em 1953, Vargas cria a Petrobras, uma empresa do governo com o monopól
+    1.8 min  No ano seguinte, ele dobra o salário mínimo.
+    1.9 min  Mas para os adversários, tudo isso é demagogia.
+    2.0 min  E o maior desses adversários tem um jornal, e uma voz que ninguém cons
+    2.1 min  Carlos Lacerda, jornalista, orador brilhante e inimigo declarado de Va
+    2.2 min  Todos os dias, no jornal e no rádio, Lacerda acusa o governo de corrup
+    2.3 min  Os militares escutam.
+ok: brasil3/audio/whisper-2.json (312 palavras, 136s)

@@ -1,0 +1,26 @@
+node_modules/
+out/
+cache/
+__pycache__/
+*.pyc
+.env*
+client_secret*.json
+token*.json
+# copia antiga da skill; a atual fica em instalador/skills
+/skills/
+/skill-shorts-2d/
+# projetos que nao sao do canal e material de terceiros
+/infantil/
+/videos-infantil/
+/chuvas-sp-2211/
+/pesquisa-viral/
+/public/infantil/
+/urss/backup/
+/voz/
+# midia pesada (os videos prontos ficam no Drive)
+*.mp4
+*.mov
+*.wav
+*.mp3
+!/public/trilhas/*.wav
+!/public/sons/*.wav

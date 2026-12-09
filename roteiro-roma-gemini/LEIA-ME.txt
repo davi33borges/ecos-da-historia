@@ -1,0 +1,29 @@
+NARRAÇÃO NO GOOGLE AI STUDIO – "A história de Roma em 8 minutos"
+
+1) VOZ DO CANAL (aprovada em 18/11/2026)
+Endereço: aistudio.google.com/generate-speech → Create new dialog
+Speaker: CHARON (Informative · Lower pitch) – está nos Favoritos da conta.
+Style (campo "Describe the voice style"), sempre este texto:
+Narrador brasileiro de documentário histórico, português do Brasil sem sotaque. Voz grave e envolvente, ritmo pausado, suspense nos momentos dramáticos e pausas marcadas nas reticências.
+Sem chave de API selecionada o uso no AI Studio é gratuito. "Create new voice" e vozes marcadas como Portuguese exigem plano pago.
+
+2) Gere um bloco por vez (bloco-1.txt até bloco-5.txt), sempre com a MESMA voz salva.
+   Instrução de estilo para colar antes de cada bloco:
+
+BLOCO 1 – Abertura e lenda
+Narre em tom de mistério, começando calma e baixando a voz em "E então... desabou". Pausa curta depois de cada pergunta.
+
+BLOCO 2 – Canas e Espártaco
+Narre com tensão crescente. Firme em "Roma, não." Mais grave e lenta em "seis mil sobreviventes são crucificados".
+
+BLOCO 3 – César e Augusto
+Narre com suspense. Lenta e grave em "Ele recebe vinte e três facadas". Quase sussurrando em "Até tu, filho?". Mais forte, como um grito contido, em "Quintílio Varo, devolve minhas legiões!".
+
+BLOCO 4 – Calígula, Nero e o auge
+Narre como quem conta um segredo. Tom sombrio em Calígula e Nero, admirado em Pompeia, Coliseu e Trajano. Lenta e reflexiva em "o topo da montanha também é o ponto onde começa a descida".
+
+BLOCO 5 – Queda e legado
+Narre com tom melancólico na queda e caloroso no final. Lenta e marcante em "você ainda vive dentro dela". Chamada para comentar e se inscrever em tom amigável e natural.
+
+3) Baixe cada áudio (WAV, se tiver a opção) com o nome bloco-1, bloco-2... e salve em:
+   C:\videos-3d\audio-gemini\

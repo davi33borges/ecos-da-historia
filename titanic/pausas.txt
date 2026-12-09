@@ -1,0 +1,17 @@
+<Esta é a história do Titanic|2.5
+<Capítulo um|1.5
+pessoas assistem|2.5
+<Capítulo dois|1.5
+<Capítulo três|1.5
+<Capítulo quatro|1.5
+Não deu|2.0
+O Titanic vai afundar|3.0
+<Capítulo cinco|1.5
+ficam juntos no convés|3.0
+<Capítulo seis|1.5
+não se mexe|2.5
+<Capítulo sete|1.5
+O Titanic desaparece|3.5
+<Capítulo oito|1.5
+<Epílogo|1.5
+trinta e sete segundos|3.0

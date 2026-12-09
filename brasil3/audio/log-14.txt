@@ -1,0 +1,35 @@
+    0.0 min  Capítulo 7 – Diretas Já
+    0.2 min  Em 1983, um deputado de Mato Grosso, quase desconhecido, chamado Dante
+    0.2 min  à Constituição.
+    0.2 min  Ela tem uma ideia simples.
+    0.3 min  O próximo presidente seria eleito pelo voto direto do povo.
+    0.4 min  No começo, os comícios reúnem poucos milhares de pessoas, mas nos prim
+    0.5 min  de 1984, a campanha cresce como uma onda.
+    0.5 min  Políticos rivais sobem no mesmo palanque.
+    0.6 min  Artistas, jogadores de futebol, sindicalistas, estudantes, todo mundo 
+    0.7 min  10 de abril, no Rio, em frente à Igreja da Candelária, cerca de um mil
+    0.8 min  16 de abril, em Compaulo, no Vale do Aiyangabaú, mais de um milhão de 
+    0.9 min  São as maiores manifestações da história do Brasil até então.
+    0.9 min  25 de abril, de 1984.
+    1.0 min  A emenda é votada na Câmara, em Brasília, com a cidade cercada por tro
+    1.1 min  de rádio e televisão proibidas de transmitir ao vivo.
+    1.1 min  A emenda tem a maioria dos votos, mas precisava de dois terços.
+    1.2 min  Falta um vinte e dois votos, e mais de cem deputados simplesmente não 
+    1.3 min  O próximo presidente vai ser escolhido de novo, de forma indireta, por
+    1.3 min  eleitoral.
+    1.4 min  Mas a oposição decide disputar assim mesmo.
+    1.5 min  O candidato é um político mineiro de 74 anos, moderado, que tinha sido
+    1.5 min  ministro de jango, Tancredo Neves.
+    1.5 min  Para ouvir-se, uma surpresa.
+    1.6 min  José Sarney, que até pouco antes presidia o partido da ditadura.
+    1.7 min  15 de janeiro de 1985.
+    1.7 min  Tancredo vence no colégio eleitoral.
+    1.8 min  Depois de 21 anos, um civil vai voltar a governar o Brasil.
+    1.8 min  Na véspera da posse, Tancredo é levado às pressas para o hospital.
+    1.9 min  Faz sete cirurgias.
+    1.9 min  O país inteiro reza na porta do hospital.
+    2.0 min  Em 21 de abril, dia de tiradentes.
+    2.0 min  Ele morre.
+    2.1 min  Sem tomar posse.
+    2.1 min  Quem governa é Sarney.
+ok: brasil3/audio/whisper-14.json (293 palavras, 134s)

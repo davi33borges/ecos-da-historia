@@ -1,0 +1,20 @@
+    0.0 min  Capítulo 4, Os Generais
+    0.2 min  O primeiro presidente da ditadura é o Maréchal Humberto Castelo Branco
+    0.3 min  E a ditadura governa com uma ferramenta nova, os atos institucionais, 
+    0.4 min  No primeiro dia do golpe, a sede da União Nacional dos Estudantes, no 
+    0.6 min  Em junho, o governo cria o Serviço Nacional de Informações, o SNI, par
+    0.6 min  Anos depois, o próprio criador diria que tinha criado um monstro.
+    0.8 min  O primeiro ato institucional, ainda em abril de 1964, permite caçar ma
+    0.8 min  Centenas de pessoas perdem os direitos.
+    1.0 min  Três ex-presidentes entram na lista, Jango, Jânio e até Juscelino Kubi
+    1.0 min  Essa eleição nunca acontece.
+    1.1 min  Em 1965, o ato institucional número 2 acaba com todos os partidos.
+    1.3 min  No lugar deles, o governo cria só dois, a Arena do Governo e o MDB, um
+    1.4 min  Na época, o povo fazia epeada. Era o Partido do Sim e o Partido do Sim
+    1.4 min  A eleição para presidente passa a ser indireta. Depois, a de governado
+    1.6 min  Carlos Lacerda, que tinha apoiado o golpe e queria ser presidente, per
+    1.6 min  Ele se junta aos antigos inimigos, Juscelino e Jango, numa frente cont
+    1.7 min  A frente é proibida e Lacerda também perde os direitos políticos.
+    1.8 min  Em 1967, assume o segundo-general, Arthur da Costa e Silva.
+    1.9 min  E o ano seguinte vai ser o ano em que tudo explode.
+ok: brasil3/audio/whisper-7.json (257 palavras, 119s)

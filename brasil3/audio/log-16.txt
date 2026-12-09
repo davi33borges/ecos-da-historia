@@ -1,0 +1,27 @@
+    0.0 min  Epílogo
+    0.0 min  Onde estava o povo?
+    0.1 min  Nas três partes desta série, a gente fez a mesma pergunta.
+    0.2 min  Na primeira, a gente viu um território habitado a via milhares de anos
+    0.3 min  declarada por um príncipe.
+    0.4 min  Na segunda, um império que caíam numa manhã, uma abolição sem plano, u
+    0.4 min  por generais.
+    0.5 min  E nesta terceira, a gente viu de novo um golpe, de novo uma ditadura, 
+    0.5 min  indireta.
+    0.6 min  Mas a gente também viu outra coisa.
+    0.6 min  Viu multidões nas ruas pelo petróleo, chorando por vargas.
+    0.8 min  Viu os estudantes de 1968, as greves do ABC, o culto na Catedral da Sé
+    0.9 min  Viu mais de um milhão de pessoas de amarelo no Anhangabaú e 12 milhões
+    0.9 min  entrando no congresso.
+    1.0 min  Pela primeira vez nesta história, a maior mudança do país não foi deci
+    1.1 min  Vargas escreveu que saía da vida para entrar na história.
+    1.2 min  Em 1988, quem entrou na história foi o povo, não por um homem, por mil
+    1.2 min  A democracia que começou ali não resolveu tudo.
+    1.3 min  A desigualdade continuou, a inflação ainda ia durar alguns anos.
+    1.4 min  Mas desde então, quem escolhe o presidente do Brasil é quem vota.
+    1.5 min  Aqui termina a série História do Brasil, do primeiro povo que chegou a
+    1.5 min  a Constituição de 1988.
+    1.6 min  Se você assistiu às três partes, muito obrigado por ter vindo junto at
+    1.7 min  Me conta nos comentários qual parte dessa história mais te surpreendeu
+    1.8 min  E se você gosta de história contada assim, do começo ao fim, se inscre
+    1.8 min  porque ainda tem muita história para contar.
+ok: brasil3/audio/whisper-16.json (265 palavras, 116s)

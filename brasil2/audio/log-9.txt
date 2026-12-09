@@ -1,0 +1,31 @@
+    0.1 min  Capítulo 6 A República de uma Manhã
+    0.1 min  Em 1889, a monarquia está sozinha.
+    0.2 min  Os fazendeiros estão com raiva por causa da abolição.
+    0.2 min  A igreja tinha brigado com o imperador anos antes.
+    0.3 min  Os republicanos de São Paulo querem mais poder para as províncias rica
+    0.3 min  senti desprezado pelos políticos.
+    0.4 min  O imperador está velho e doente, e muita gente tem medo do próximo rei
+    0.5 min  A herdeira é a princesa Isabel, casada com um francês que não era popu
+    0.6 min  Nas sombras, um grupo de oficiais republicanos prepara um golpe.
+    0.7 min  O mais importante é um professor da escola militar, Benjamin Constant.
+    0.7 min  Mas eles precisam de alguém com prestígio para liderar as tropas, e es
+    0.8 min  mais respeitado do país, o marechal Deodoro da Fonseca.
+    0.9 min  O problema é que Deodoro era monarquista e amigo do imperador.
+    0.9 min  Na noite de 14 de novembro, os conspiradores espalham um boato.
+    1.0 min  O governo ia mandar prender Deodoro.
+    1.1 min  Na madrugada, doente, com falta de ar, Deodoro sai de casa, monta num 
+    1.1 min  quartel-general, no centro do rio.
+    1.2 min  Na manhã de 15 de novembro, ele derruba o gabinete de ministros.
+    1.3 min  E pelo que contam os relatos, ainda não está claro se ele pretendia ac
+    1.3 min  a monarquia ou só trocar o governo.
+    1.4 min  Mas à tarde, outros republicanos se adiantam e proclamam a República n
+    1.5 min  Um dos republicanos daquele dia, o jornalista Aristides Lobo, escreveu
+    1.5 min  assistiu a tudo bestializado, sem entender o que estava acontecendo.
+    1.6 min  Muita gente achou que era um desfile militar.
+    1.6 min  Dois dias depois, vem a madrugada do começo desse vídeo.
+    1.7 min  O imperador é acordado e mandado para o exílio.
+    1.7 min  Dom Pedro II vai morar na Europa.
+    1.8 min  Morre dois anos depois, num quarto de hotel em Paris.
+    1.8 min  Segundo os relatos, no caixão, embaixo da cabeça dele,
+    1.9 min  colocaram um travesseiro cheio de terra do Brasil.
+ok: brasil2/audio/whisper-9.json (309 palavras, 122s)

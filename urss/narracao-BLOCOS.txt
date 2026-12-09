@@ -1,0 +1,582 @@
+VÍDEO: A queda da União Soviética: a história completa (16 blocos, cerca de 30 min)
+
+COMO GERAR
+1. Abra aistudio.google.com/generate-speech (sem chave de API = grátis). Speaker: CHARON.
+2. Para cada bloco: apague o campo "Style" e cole o STYLE inteiro do bloco (entre as linhas -----).
+3. Cole o TEXTO do bloco (entre as linhas =====), gere, OUÇA ATÉ O FIM e baixe.
+4. Se a voz acrescentar qualquer frase que não está no texto, ou ler uma marca em voz alta, gere o bloco de novo.
+5. Baixe na ordem (bloco 1, 2, 3...). Eles vão para a pasta Downloads; eu junto tudo.
+
+
+----- STYLE DO BLOCO 1 (copie daqui) -----
+Narrador brasileiro de documentário histórico, português do Brasil, sotaque neutro, sem sotaque de Portugal (fale 'di', 'tchi' e 'dji' como no Brasil, vogais finais fechadas: 'dez di abril', 'novicentos'). Voz masculina grave, encorpada e envolvente, próxima do microfone, como quem conta uma história para uma pessoa só. Ritmo pausado (cerca de 150 palavras por minuto), dicção clara, nunca robótico e nunca com cara de anúncio. Respeite as reticências como pausas de suspense e as marcas <short pause> e <long pause>. Leia SOMENTE o texto fornecido, palavra por palavra, sem acrescentar nenhuma frase, saudação ou despedida. Datas e números por extenso, falados com calma. Siglas: URSS (u-érre-ésse-ésse), KGB (cá-gê-bê), ONU (Ô-nu). Nomes estrangeiros: Mikhail Gorbachev (mi-ka-ÍL gor-ba-TCHÓF), Boris Yeltsin (BÓ-ris IÉL-tsin), Leonid Brejnev (le-o-NÍD BRÉJ-nef), Iuri Andropov (Í-u-ri an-DRÓ-pof), Konstantin Chernenko (kons-tan-TÍN tcher-NÉN-ko), Lênin (LÊ-nin), Josef Stalin (JÓ-zef ISTÁ-lin), Nikita Khrushchev (ni-KÍ-ta khrus-TCHÓF), Holodomor (ro-lo-do-MÓR), Alexander Dubček (a-le-KSAN-der DÚB-tchek), Sputnik (ISPÚT-nik), Iuri Gagarin (Í-u-ri ga-GÁ-rin), Politburo (po-lit-BÚ-ro), Margaret Thatcher (MÁR-ga-ret TÉ-tcher), Gosplan (gos-PLÁN), perestroika (pe-res-TRÓI-ka), glasnost (GLÁS-nost), Chernobyl (tcher-NÓ-bil), Pripyat (PRÍ-piat), Mathias Rust (ma-TÍ-as RÚST), Reykjavik (RÊI-quia-vik), Ronald Reagan (RÔ-nald RÊI-gan), Solidariedade, Günter Schabowski (GÚN-ter xa-BÓF-ski), Leipzig (LÁIP-tsig), Bornholmer (BÓRN-rol-mer), Harald Jäger (RÁ-ralt IÉ-guer), Sinatra (si-NÁ-tra), My Way (MÁI UÊI), Václav Havel (VÁ-tslaf RÁ-vel), Nicolae Ceaușescu (ni-co-LÁ-e tchau-CHÉS-cu), Timișoara (ti-mi-CHUÁ-ra), László Tőkés (LÁS-lô TÊ-kêch), Securitate (se-cu-ri-TÁ-te), Nagorno-Karabakh (na-GÓR-no ka-ra-BÁKH), Tbilisi (tbi-LÍ-si), Vilnius (VÍL-nius), Eduard Shevardnadze (e-du-ÁRD che-var-NÁD-ze), Foros (FÓ-ros), Guennadi Ianaiev (gue-NÁ-di ia-NÁ-ief), Tchaikovsky (tchai-KÓF-ski), Dmitri Komar (DMÍ-tri KÔ-mar), Vladimir Usov (vla-DÍ-mir Ú-sof), Ilia Kritchevski (I-lia kri-TCHÉF-ski), Félix Dzerjinski (FÉ-liks dzer-JÍN-ski), Leonid Kravchuk (le-o-NÍD krav-TCHÚK), Stanislau Shushkevich (is-ta-nis-LÁU chuch-KIÉ-vitch), George Bush (DJÓRDJ BÚCH), Alma-Ata (ÁL-ma a-TÁ), Vladimir Putin (vla-DÍ-mir PÚ-tin).
+
+Este trecho: abertura de documentário, como cena de cinema: começa baixo, solene e contido, como quem descreve uma cerimônia triste; 'E ele está ali para avisar que vai embora.' com peso; a descida da bandeira devagar; 'E mesmo assim, o maior país do mundo simplesmente deixou de existir.' quase em voz baixa, impressionado. 'Esta é a história da queda da União Soviética.' firme. Depois, tom curioso de quem propõe um mistério ao espectador, e a pergunta final com peso.
+----- fim do style -----
+
+TEXTO DO BLOCO 1 (copie daqui, cerca de 246 palavras):
+===== BLOCO 1 =====
+Moscou. Vinte e cinco de dezembro de mil novecentos e noventa e um.
+
+É Natal no Ocidente, mas aqui é só mais um dia frio de inverno. Às sete da noite, em todas as televisões do país, aparece um homem de terno, sentado atrás de uma mesa. Ele tem uma marca de nascença na testa, que o mundo inteiro conhece.
+
+O nome dele é Mikhail Gorbachev. <short pause> E ele está ali para avisar que vai embora. <short pause>
+
+Ele lê um discurso de pouco mais de dez minutos. Depois, assina um papel. Com aquela assinatura, o controle das armas nucleares do país passa para outro homem.
+
+Pouco depois, no alto do Kremlin, uma bandeira vermelha, com a foice e o martelo, desce do mastro pela última vez. No lugar dela, sobe uma bandeira branca, azul e vermelha.
+
+Não houve guerra. Nenhum exército estrangeiro entrou em Moscou. Nenhum tiro foi disparado naquela noite. <short pause>
+
+E mesmo assim, o maior país do mundo simplesmente deixou de existir. <long pause>
+
+Esta é a história da queda da União Soviética. <long pause>
+
+Por quase setenta anos, ela foi uma das duas superpotências do planeta. Tinha armas nucleares para destruir o mundo várias vezes, o maior exército da Terra e foi o primeiro país a mandar um homem ao espaço.
+
+<short pause> Em menos de sete anos, tudo isso desmoronou.
+
+Neste vídeo, a gente vai seguir essa queda do começo ao fim, na ordem em que tudo aconteceu. E no final, fica uma pergunta só: o que matou a União Soviética? <long pause>
+===== FIM DO BLOCO 1 =====
+
+
+----- STYLE DO BLOCO 2 (copie daqui) -----
+Narrador brasileiro de documentário histórico, português do Brasil, sotaque neutro, sem sotaque de Portugal (fale 'di', 'tchi' e 'dji' como no Brasil, vogais finais fechadas: 'dez di abril', 'novicentos'). Voz masculina grave, encorpada e envolvente, próxima do microfone, como quem conta uma história para uma pessoa só. Ritmo pausado (cerca de 150 palavras por minuto), dicção clara, nunca robótico e nunca com cara de anúncio. Respeite as reticências como pausas de suspense e as marcas <short pause> e <long pause>. Leia SOMENTE o texto fornecido, palavra por palavra, sem acrescentar nenhuma frase, saudação ou despedida. Datas e números por extenso, falados com calma. Siglas: URSS (u-érre-ésse-ésse), KGB (cá-gê-bê), ONU (Ô-nu). Nomes estrangeiros: Mikhail Gorbachev (mi-ka-ÍL gor-ba-TCHÓF), Boris Yeltsin (BÓ-ris IÉL-tsin), Leonid Brejnev (le-o-NÍD BRÉJ-nef), Iuri Andropov (Í-u-ri an-DRÓ-pof), Konstantin Chernenko (kons-tan-TÍN tcher-NÉN-ko), Lênin (LÊ-nin), Josef Stalin (JÓ-zef ISTÁ-lin), Nikita Khrushchev (ni-KÍ-ta khrus-TCHÓF), Holodomor (ro-lo-do-MÓR), Alexander Dubček (a-le-KSAN-der DÚB-tchek), Sputnik (ISPÚT-nik), Iuri Gagarin (Í-u-ri ga-GÁ-rin), Politburo (po-lit-BÚ-ro), Margaret Thatcher (MÁR-ga-ret TÉ-tcher), Gosplan (gos-PLÁN), perestroika (pe-res-TRÓI-ka), glasnost (GLÁS-nost), Chernobyl (tcher-NÓ-bil), Pripyat (PRÍ-piat), Mathias Rust (ma-TÍ-as RÚST), Reykjavik (RÊI-quia-vik), Ronald Reagan (RÔ-nald RÊI-gan), Solidariedade, Günter Schabowski (GÚN-ter xa-BÓF-ski), Leipzig (LÁIP-tsig), Bornholmer (BÓRN-rol-mer), Harald Jäger (RÁ-ralt IÉ-guer), Sinatra (si-NÁ-tra), My Way (MÁI UÊI), Václav Havel (VÁ-tslaf RÁ-vel), Nicolae Ceaușescu (ni-co-LÁ-e tchau-CHÉS-cu), Timișoara (ti-mi-CHUÁ-ra), László Tőkés (LÁS-lô TÊ-kêch), Securitate (se-cu-ri-TÁ-te), Nagorno-Karabakh (na-GÓR-no ka-ra-BÁKH), Tbilisi (tbi-LÍ-si), Vilnius (VÍL-nius), Eduard Shevardnadze (e-du-ÁRD che-var-NÁD-ze), Foros (FÓ-ros), Guennadi Ianaiev (gue-NÁ-di ia-NÁ-ief), Tchaikovsky (tchai-KÓF-ski), Dmitri Komar (DMÍ-tri KÔ-mar), Vladimir Usov (vla-DÍ-mir Ú-sof), Ilia Kritchevski (I-lia kri-TCHÉF-ski), Félix Dzerjinski (FÉ-liks dzer-JÍN-ski), Leonid Kravchuk (le-o-NÍD krav-TCHÚK), Stanislau Shushkevich (is-ta-nis-LÁU chuch-KIÉ-vitch), George Bush (DJÓRDJ BÚCH), Alma-Ata (ÁL-ma a-TÁ), Vladimir Putin (vla-DÍ-mir PÚ-tin).
+
+Este trecho: panorama histórico em ritmo mais ágil, como quem folheia um século: tom firme e envolvente; nas partes sobre a fome e o Grande Terror, mais grave, mais lento e respeitoso, sem dramatizar; nos feitos espaciais, um leve tom de admiração; a última frase do capítulo ('Ou pelo menos, era o que parecia.') baixa e com um toque de mistério.
+----- fim do style -----
+
+TEXTO DO BLOCO 2 (copie daqui, cerca de 374 palavras):
+===== BLOCO 2 =====
+Capítulo um. O império vermelho. <long pause>
+
+Para entender a queda, primeiro é preciso entender o tamanho do que caiu.
+
+A União Soviética nasce de uma revolução. Em mil novecentos e dezessete, no meio da Primeira Guerra Mundial, o czar da Rússia é derrubado. Meses depois, um grupo de revolucionários comunistas, os bolcheviques, liderados por Vladimir Lênin, toma o poder.
+
+A promessa é enorme: acabar com ricos e pobres. As fábricas, as terras e os bancos passam a ser do Estado, e o Estado, em tese, é de todos.
+
+Depois de anos de guerra civil, em trinta de dezembro de mil novecentos e vinte e dois, nasce oficialmente a União das Repúblicas Socialistas Soviéticas. A URSS.
+
+Quando Lênin morre, em mil novecentos e vinte e quatro, quem assume é Josef Stalin. <short pause> E a promessa vira medo.
+
+Stalin quer transformar um país de camponeses numa potência industrial em poucos anos. Ele toma as terras dos camponeses e junta tudo em fazendas coletivas, controladas pelo Estado. Quem resiste é preso, deportado ou fuzilado.
+
+O resultado é uma das piores fomes do século vinte. Na Ucrânia, entre mil novecentos e trinta e dois e mil novecentos e trinta e três, milhões de pessoas morrem de fome, enquanto o governo continua levando os grãos embora. Os ucranianos chamam essa tragédia de Holodomor. <short pause> A morte pela fome. <short pause>
+
+Poucos anos depois, vem o Grande Terror. Em mil novecentos e trinta e sete e mil novecentos e trinta e oito, a polícia secreta prende mais de um milhão e meio de pessoas. Segundo os próprios registros soviéticos, mais de seiscentas e oitenta mil são fuziladas. Generais, operários, poetas, até velhos companheiros de revolução do próprio Stalin.
+
+Milhões de outros vão parar nos campos de trabalho forçado, os gulags, espalhados pela Sibéria e pelo extremo norte.
+
+E mesmo assim, o país se industrializa. Surgem usinas, represas, cidades inteiras onde antes não havia nada.
+
+Em mil novecentos e quarenta e um, Hitler invade a União Soviética. A guerra que vem depois é a mais sangrenta da história. A União Soviética perde cerca de vinte e sete milhões de pessoas, mais do que qualquer outro país. Mas é o Exército Vermelho que chega primeiro a Berlim.
+
+<short pause> E quando a guerra acaba, ele não volta para casa.
+===== FIM DO BLOCO 2 =====
+
+
+----- STYLE DO BLOCO 3 (copie daqui) -----
+Narrador brasileiro de documentário histórico, português do Brasil, sotaque neutro, sem sotaque de Portugal (fale 'di', 'tchi' e 'dji' como no Brasil, vogais finais fechadas: 'dez di abril', 'novicentos'). Voz masculina grave, encorpada e envolvente, próxima do microfone, como quem conta uma história para uma pessoa só. Ritmo pausado (cerca de 150 palavras por minuto), dicção clara, nunca robótico e nunca com cara de anúncio. Respeite as reticências como pausas de suspense e as marcas <short pause> e <long pause>. Leia SOMENTE o texto fornecido, palavra por palavra, sem acrescentar nenhuma frase, saudação ou despedida. Datas e números por extenso, falados com calma. Siglas: URSS (u-érre-ésse-ésse), KGB (cá-gê-bê), ONU (Ô-nu). Nomes estrangeiros: Mikhail Gorbachev (mi-ka-ÍL gor-ba-TCHÓF), Boris Yeltsin (BÓ-ris IÉL-tsin), Leonid Brejnev (le-o-NÍD BRÉJ-nef), Iuri Andropov (Í-u-ri an-DRÓ-pof), Konstantin Chernenko (kons-tan-TÍN tcher-NÉN-ko), Lênin (LÊ-nin), Josef Stalin (JÓ-zef ISTÁ-lin), Nikita Khrushchev (ni-KÍ-ta khrus-TCHÓF), Holodomor (ro-lo-do-MÓR), Alexander Dubček (a-le-KSAN-der DÚB-tchek), Sputnik (ISPÚT-nik), Iuri Gagarin (Í-u-ri ga-GÁ-rin), Politburo (po-lit-BÚ-ro), Margaret Thatcher (MÁR-ga-ret TÉ-tcher), Gosplan (gos-PLÁN), perestroika (pe-res-TRÓI-ka), glasnost (GLÁS-nost), Chernobyl (tcher-NÓ-bil), Pripyat (PRÍ-piat), Mathias Rust (ma-TÍ-as RÚST), Reykjavik (RÊI-quia-vik), Ronald Reagan (RÔ-nald RÊI-gan), Solidariedade, Günter Schabowski (GÚN-ter xa-BÓF-ski), Leipzig (LÁIP-tsig), Bornholmer (BÓRN-rol-mer), Harald Jäger (RÁ-ralt IÉ-guer), Sinatra (si-NÁ-tra), My Way (MÁI UÊI), Václav Havel (VÁ-tslaf RÁ-vel), Nicolae Ceaușescu (ni-co-LÁ-e tchau-CHÉS-cu), Timișoara (ti-mi-CHUÁ-ra), László Tőkés (LÁS-lô TÊ-kêch), Securitate (se-cu-ri-TÁ-te), Nagorno-Karabakh (na-GÓR-no ka-ra-BÁKH), Tbilisi (tbi-LÍ-si), Vilnius (VÍL-nius), Eduard Shevardnadze (e-du-ÁRD che-var-NÁD-ze), Foros (FÓ-ros), Guennadi Ianaiev (gue-NÁ-di ia-NÁ-ief), Tchaikovsky (tchai-KÓF-ski), Dmitri Komar (DMÍ-tri KÔ-mar), Vladimir Usov (vla-DÍ-mir Ú-sof), Ilia Kritchevski (I-lia kri-TCHÉF-ski), Félix Dzerjinski (FÉ-liks dzer-JÍN-ski), Leonid Kravchuk (le-o-NÍD krav-TCHÚK), Stanislau Shushkevich (is-ta-nis-LÁU chuch-KIÉ-vitch), George Bush (DJÓRDJ BÚCH), Alma-Ata (ÁL-ma a-TÁ), Vladimir Putin (vla-DÍ-mir PÚ-tin).
+
+Este trecho: panorama histórico em ritmo mais ágil, como quem folheia um século: tom firme e envolvente; nas partes sobre a fome e o Grande Terror, mais grave, mais lento e respeitoso, sem dramatizar; nos feitos espaciais, um leve tom de admiração; a última frase do capítulo ('Ou pelo menos, era o que parecia.') baixa e com um toque de mistério.
+----- fim do style -----
+
+TEXTO DO BLOCO 3 (copie daqui, cerca de 376 palavras):
+===== BLOCO 3 =====
+Os soviéticos ficam na Polônia, na Alemanha Oriental, na Hungria, na Tchecoslováquia, na Romênia e na Bulgária. Em todos esses países, sobem governos comunistas leais a Moscou. Em mil novecentos e cinquenta e cinco, eles assinam uma aliança militar, o Pacto de Varsóvia.
+
+A Europa fica cortada ao meio, por uma linha que o ex-primeiro-ministro britânico Winston Churchill chamou de Cortina de Ferro. De um lado, os Estados Unidos e seus aliados. Do outro, a União Soviética. Começa a Guerra Fria.
+
+Stalin morre em mil novecentos e cinquenta e três. Três anos depois, o novo líder, Nikita Khrushchev, faz um discurso secreto para o partido e denuncia os crimes de Stalin. Por um momento, parece que as coisas vão afrouxar.
+
+Não por muito tempo. Quem tenta sair da linha, apanha.
+
+Em mil novecentos e cinquenta e seis, a Hungria se revolta e anuncia que vai sair do Pacto de Varsóvia. Os tanques soviéticos entram em Budapeste. Milhares de húngaros morrem.
+
+Em mil novecentos e sessenta e oito, a Tchecoslováquia tenta um caminho mais suave. O líder do país, Alexander Dubček, promete um socialismo com rosto humano: menos censura, mais liberdade. É a Primavera de Praga. Em agosto, centenas de milhares de soldados do Pacto de Varsóvia invadem o país. <short pause> A primavera acaba em uma noite.
+
+Em mil novecentos e sessenta e um, a Alemanha Oriental ergue um muro no meio de Berlim, para impedir que a sua própria gente fuja para o Ocidente. Nos vinte e oito anos seguintes, pelo menos cento e quarenta pessoas morrem tentando atravessar.
+
+Ao mesmo tempo, a União Soviética assusta e impressiona o mundo. Em mil novecentos e cinquenta e sete, lança o Sputnik, o primeiro satélite artificial da história. Em mil novecentos e sessenta e um, Iuri Gagarin vira o primeiro ser humano a ir ao espaço. No ano seguinte, a crise dos mísseis em Cuba deixa o planeta a poucos passos de uma guerra nuclear.
+
+No auge, a União Soviética é colossal. Quinze repúblicas. Onze fusos horários. Um sexto de todas as terras do planeta. Quase trezentos milhões de pessoas, de mais de cem povos diferentes, falando dezenas de línguas.
+
+Russos, ucranianos, cazaques, georgianos, lituanos, armênios. Todos debaixo da mesma bandeira vermelha.
+
+<short pause> Ou pelo menos... era o que parecia. <long pause>
+===== FIM DO BLOCO 3 =====
+
+
+----- STYLE DO BLOCO 4 (copie daqui) -----
+Narrador brasileiro de documentário histórico, português do Brasil, sotaque neutro, sem sotaque de Portugal (fale 'di', 'tchi' e 'dji' como no Brasil, vogais finais fechadas: 'dez di abril', 'novicentos'). Voz masculina grave, encorpada e envolvente, próxima do microfone, como quem conta uma história para uma pessoa só. Ritmo pausado (cerca de 150 palavras por minuto), dicção clara, nunca robótico e nunca com cara de anúncio. Respeite as reticências como pausas de suspense e as marcas <short pause> e <long pause>. Leia SOMENTE o texto fornecido, palavra por palavra, sem acrescentar nenhuma frase, saudação ou despedida. Datas e números por extenso, falados com calma. Siglas: URSS (u-érre-ésse-ésse), KGB (cá-gê-bê), ONU (Ô-nu). Nomes estrangeiros: Mikhail Gorbachev (mi-ka-ÍL gor-ba-TCHÓF), Boris Yeltsin (BÓ-ris IÉL-tsin), Leonid Brejnev (le-o-NÍD BRÉJ-nef), Iuri Andropov (Í-u-ri an-DRÓ-pof), Konstantin Chernenko (kons-tan-TÍN tcher-NÉN-ko), Lênin (LÊ-nin), Josef Stalin (JÓ-zef ISTÁ-lin), Nikita Khrushchev (ni-KÍ-ta khrus-TCHÓF), Holodomor (ro-lo-do-MÓR), Alexander Dubček (a-le-KSAN-der DÚB-tchek), Sputnik (ISPÚT-nik), Iuri Gagarin (Í-u-ri ga-GÁ-rin), Politburo (po-lit-BÚ-ro), Margaret Thatcher (MÁR-ga-ret TÉ-tcher), Gosplan (gos-PLÁN), perestroika (pe-res-TRÓI-ka), glasnost (GLÁS-nost), Chernobyl (tcher-NÓ-bil), Pripyat (PRÍ-piat), Mathias Rust (ma-TÍ-as RÚST), Reykjavik (RÊI-quia-vik), Ronald Reagan (RÔ-nald RÊI-gan), Solidariedade, Günter Schabowski (GÚN-ter xa-BÓF-ski), Leipzig (LÁIP-tsig), Bornholmer (BÓRN-rol-mer), Harald Jäger (RÁ-ralt IÉ-guer), Sinatra (si-NÁ-tra), My Way (MÁI UÊI), Václav Havel (VÁ-tslaf RÁ-vel), Nicolae Ceaușescu (ni-co-LÁ-e tchau-CHÉS-cu), Timișoara (ti-mi-CHUÁ-ra), László Tőkés (LÁS-lô TÊ-kêch), Securitate (se-cu-ri-TÁ-te), Nagorno-Karabakh (na-GÓR-no ka-ra-BÁKH), Tbilisi (tbi-LÍ-si), Vilnius (VÍL-nius), Eduard Shevardnadze (e-du-ÁRD che-var-NÁD-ze), Foros (FÓ-ros), Guennadi Ianaiev (gue-NÁ-di ia-NÁ-ief), Tchaikovsky (tchai-KÓF-ski), Dmitri Komar (DMÍ-tri KÔ-mar), Vladimir Usov (vla-DÍ-mir Ú-sof), Ilia Kritchevski (I-lia kri-TCHÉF-ski), Félix Dzerjinski (FÉ-liks dzer-JÍN-ski), Leonid Kravchuk (le-o-NÍD krav-TCHÚK), Stanislau Shushkevich (is-ta-nis-LÁU chuch-KIÉ-vitch), George Bush (DJÓRDJ BÚCH), Alma-Ata (ÁL-ma a-TÁ), Vladimir Putin (vla-DÍ-mir PÚ-tin).
+
+Este trecho: tom levemente irônico e seco na sequência dos três líderes que morrem um atrás do outro ('De novo.' curto e seco); quando Gorbachev entra, a voz se abre, mais viva e esperançosa; a última frase com um tom de alerta.
+----- fim do style -----
+
+TEXTO DO BLOCO 4 (copie daqui, cerca de 311 palavras):
+===== BLOCO 4 =====
+Capítulo dois. O enterro dos velhos. <long pause>
+
+Novembro de mil novecentos e oitenta e dois.
+
+Morre Leonid Brejnev, o homem que comandou a União Soviética por dezoito anos. Nos últimos anos, ele mal conseguia falar em público.
+
+No lugar dele entra Iuri Andropov, ex-chefe da polícia secreta, a KGB. Ele tem sessenta e oito anos e está doente dos rins. Governa boa parte do tempo de uma cama de hospital. Morre em fevereiro de mil novecentos e oitenta e quatro, quinze meses depois de assumir.
+
+O próximo é Konstantin Chernenko, setenta e dois anos, com enfisema. Mal consegue ler um discurso inteiro sem perder o fôlego. Morre em março de mil novecentos e oitenta e cinco, treze meses depois.
+
+Três líderes mortos em menos de dois anos e meio. Na televisão, o povo soviético se acostuma a uma cena: música fúnebre, Praça Vermelha, caixão. <short pause> De novo. <short pause>
+
+O país é governado por homens que viveram a revolução, a guerra e Stalin. E que não querem mudar nada.
+
+Então, em onze de março de mil novecentos e oitenta e cinco, o Politburo, a cúpula do Partido Comunista, escolhe alguém diferente.
+
+<short pause> Mikhail Gorbachev. Cinquenta e quatro anos. O mais jovem do grupo.
+
+Ele é filho de camponeses do sul da Rússia. Estudou direito em Moscou. Fala sem papel, anda na rua, conversa com as pessoas. Perto dos homens que vieram antes, parece de outro planeta.
+
+O Ocidente já tinha reparado nele. Meses antes, Gorbachev visitou Londres. Depois do encontro, a primeira-ministra britânica Margaret Thatcher, uma anticomunista de carteirinha, disse que ele era um homem com quem dava para fazer negócios.
+
+E Gorbachev é comunista de verdade. Ele não quer acabar com a União Soviética. <short pause> Ele quer salvá-la.
+
+O problema é que, para salvar, ele vai ter que mexer. E quando ele começa a mexer, descobre que a máquina está muito mais quebrada do que parecia. <long pause>
+===== FIM DO BLOCO 4 =====
+
+
+----- STYLE DO BLOCO 5 (copie daqui) -----
+Narrador brasileiro de documentário histórico, português do Brasil, sotaque neutro, sem sotaque de Portugal (fale 'di', 'tchi' e 'dji' como no Brasil, vogais finais fechadas: 'dez di abril', 'novicentos'). Voz masculina grave, encorpada e envolvente, próxima do microfone, como quem conta uma história para uma pessoa só. Ritmo pausado (cerca de 150 palavras por minuto), dicção clara, nunca robótico e nunca com cara de anúncio. Respeite as reticências como pausas de suspense e as marcas <short pause> e <long pause>. Leia SOMENTE o texto fornecido, palavra por palavra, sem acrescentar nenhuma frase, saudação ou despedida. Datas e números por extenso, falados com calma. Siglas: URSS (u-érre-ésse-ésse), KGB (cá-gê-bê), ONU (Ô-nu). Nomes estrangeiros: Mikhail Gorbachev (mi-ka-ÍL gor-ba-TCHÓF), Boris Yeltsin (BÓ-ris IÉL-tsin), Leonid Brejnev (le-o-NÍD BRÉJ-nef), Iuri Andropov (Í-u-ri an-DRÓ-pof), Konstantin Chernenko (kons-tan-TÍN tcher-NÉN-ko), Lênin (LÊ-nin), Josef Stalin (JÓ-zef ISTÁ-lin), Nikita Khrushchev (ni-KÍ-ta khrus-TCHÓF), Holodomor (ro-lo-do-MÓR), Alexander Dubček (a-le-KSAN-der DÚB-tchek), Sputnik (ISPÚT-nik), Iuri Gagarin (Í-u-ri ga-GÁ-rin), Politburo (po-lit-BÚ-ro), Margaret Thatcher (MÁR-ga-ret TÉ-tcher), Gosplan (gos-PLÁN), perestroika (pe-res-TRÓI-ka), glasnost (GLÁS-nost), Chernobyl (tcher-NÓ-bil), Pripyat (PRÍ-piat), Mathias Rust (ma-TÍ-as RÚST), Reykjavik (RÊI-quia-vik), Ronald Reagan (RÔ-nald RÊI-gan), Solidariedade, Günter Schabowski (GÚN-ter xa-BÓF-ski), Leipzig (LÁIP-tsig), Bornholmer (BÓRN-rol-mer), Harald Jäger (RÁ-ralt IÉ-guer), Sinatra (si-NÁ-tra), My Way (MÁI UÊI), Václav Havel (VÁ-tslaf RÁ-vel), Nicolae Ceaușescu (ni-co-LÁ-e tchau-CHÉS-cu), Timișoara (ti-mi-CHUÁ-ra), László Tőkés (LÁS-lô TÊ-kêch), Securitate (se-cu-ri-TÁ-te), Nagorno-Karabakh (na-GÓR-no ka-ra-BÁKH), Tbilisi (tbi-LÍ-si), Vilnius (VÍL-nius), Eduard Shevardnadze (e-du-ÁRD che-var-NÁD-ze), Foros (FÓ-ros), Guennadi Ianaiev (gue-NÁ-di ia-NÁ-ief), Tchaikovsky (tchai-KÓF-ski), Dmitri Komar (DMÍ-tri KÔ-mar), Vladimir Usov (vla-DÍ-mir Ú-sof), Ilia Kritchevski (I-lia kri-TCHÉF-ski), Félix Dzerjinski (FÉ-liks dzer-JÍN-ski), Leonid Kravchuk (le-o-NÍD krav-TCHÚK), Stanislau Shushkevich (is-ta-nis-LÁU chuch-KIÉ-vitch), George Bush (DJÓRDJ BÚCH), Alma-Ata (ÁL-ma a-TÁ), Vladimir Putin (vla-DÍ-mir PÚ-tin).
+
+Este trecho: tom explicativo e próximo, como um bom professor contando um caso curioso; o exemplo dos pregos com um leve sorriso na voz; o ditado soviético com ironia; as partes do Afeganistão e do petróleo mais sérias; 'E dá muito errado.' com ênfase; termina em suspense ('acontece algo que vai mudar a cabeça do próprio Gorbachev').
+----- fim do style -----
+
+TEXTO DO BLOCO 5 (copie daqui, cerca de 250 palavras):
+===== BLOCO 5 =====
+Capítulo três. Consertar a máquina. <long pause>
+
+Na União Soviética, quase tudo é decidido por um plano.
+
+Um órgão em Moscou, o Gosplan, define quanto cada fábrica do país deve produzir. Quantos sapatos, quantas toneladas de aço, quantos tratores. Os preços também são definidos pelo governo. E não mudam por décadas.
+
+Na teoria, ninguém passa necessidade. <short pause> Na prática, o plano erra o tempo todo.
+
+Uma fábrica de pregos que tem a meta medida em toneladas faz pregos enormes, que ninguém usa. Se a meta é em quantidade, faz pregos minúsculos. A meta é cumprida. <short pause> O problema continua.
+
+E aí falta tudo. Carne, sabão, papel higiênico, roupas decentes. As filas viram parte da vida. Uma família pode esperar mais de dez anos por um carro. Nas casas, as pessoas guardam uma sacola na bolsa, sempre, para o caso de passar por uma loja que recebeu alguma coisa.
+
+E como o salário não compra quase nada, ninguém tem motivo para se esforçar no trabalho. Os próprios soviéticos tinham um ditado sobre isso: eles fingem que nos pagam, e a gente finge que trabalha.
+
+O país que mandou o primeiro homem ao espaço não consegue colocar um bom par de sapatos nas lojas.
+
+Enquanto isso, uma parte gigantesca do dinheiro vai para as armas. Para competir com os Estados Unidos, os soviéticos constroem tanques, mísseis, submarinos e foguetes. Quanto isso custa exatamente é um mistério até hoje. As estimativas vão de quinze a vinte e cinco por cento de tudo o que o país produz.
+===== FIM DO BLOCO 5 =====
+
+
+----- STYLE DO BLOCO 6 (copie daqui) -----
+Narrador brasileiro de documentário histórico, português do Brasil, sotaque neutro, sem sotaque de Portugal (fale 'di', 'tchi' e 'dji' como no Brasil, vogais finais fechadas: 'dez di abril', 'novicentos'). Voz masculina grave, encorpada e envolvente, próxima do microfone, como quem conta uma história para uma pessoa só. Ritmo pausado (cerca de 150 palavras por minuto), dicção clara, nunca robótico e nunca com cara de anúncio. Respeite as reticências como pausas de suspense e as marcas <short pause> e <long pause>. Leia SOMENTE o texto fornecido, palavra por palavra, sem acrescentar nenhuma frase, saudação ou despedida. Datas e números por extenso, falados com calma. Siglas: URSS (u-érre-ésse-ésse), KGB (cá-gê-bê), ONU (Ô-nu). Nomes estrangeiros: Mikhail Gorbachev (mi-ka-ÍL gor-ba-TCHÓF), Boris Yeltsin (BÓ-ris IÉL-tsin), Leonid Brejnev (le-o-NÍD BRÉJ-nef), Iuri Andropov (Í-u-ri an-DRÓ-pof), Konstantin Chernenko (kons-tan-TÍN tcher-NÉN-ko), Lênin (LÊ-nin), Josef Stalin (JÓ-zef ISTÁ-lin), Nikita Khrushchev (ni-KÍ-ta khrus-TCHÓF), Holodomor (ro-lo-do-MÓR), Alexander Dubček (a-le-KSAN-der DÚB-tchek), Sputnik (ISPÚT-nik), Iuri Gagarin (Í-u-ri ga-GÁ-rin), Politburo (po-lit-BÚ-ro), Margaret Thatcher (MÁR-ga-ret TÉ-tcher), Gosplan (gos-PLÁN), perestroika (pe-res-TRÓI-ka), glasnost (GLÁS-nost), Chernobyl (tcher-NÓ-bil), Pripyat (PRÍ-piat), Mathias Rust (ma-TÍ-as RÚST), Reykjavik (RÊI-quia-vik), Ronald Reagan (RÔ-nald RÊI-gan), Solidariedade, Günter Schabowski (GÚN-ter xa-BÓF-ski), Leipzig (LÁIP-tsig), Bornholmer (BÓRN-rol-mer), Harald Jäger (RÁ-ralt IÉ-guer), Sinatra (si-NÁ-tra), My Way (MÁI UÊI), Václav Havel (VÁ-tslaf RÁ-vel), Nicolae Ceaușescu (ni-co-LÁ-e tchau-CHÉS-cu), Timișoara (ti-mi-CHUÁ-ra), László Tőkés (LÁS-lô TÊ-kêch), Securitate (se-cu-ri-TÁ-te), Nagorno-Karabakh (na-GÓR-no ka-ra-BÁKH), Tbilisi (tbi-LÍ-si), Vilnius (VÍL-nius), Eduard Shevardnadze (e-du-ÁRD che-var-NÁD-ze), Foros (FÓ-ros), Guennadi Ianaiev (gue-NÁ-di ia-NÁ-ief), Tchaikovsky (tchai-KÓF-ski), Dmitri Komar (DMÍ-tri KÔ-mar), Vladimir Usov (vla-DÍ-mir Ú-sof), Ilia Kritchevski (I-lia kri-TCHÉF-ski), Félix Dzerjinski (FÉ-liks dzer-JÍN-ski), Leonid Kravchuk (le-o-NÍD krav-TCHÚK), Stanislau Shushkevich (is-ta-nis-LÁU chuch-KIÉ-vitch), George Bush (DJÓRDJ BÚCH), Alma-Ata (ÁL-ma a-TÁ), Vladimir Putin (vla-DÍ-mir PÚ-tin).
+
+Este trecho: tom explicativo e próximo, como um bom professor contando um caso curioso; o exemplo dos pregos com um leve sorriso na voz; o ditado soviético com ironia; as partes do Afeganistão e do petróleo mais sérias; 'E dá muito errado.' com ênfase; termina em suspense ('acontece algo que vai mudar a cabeça do próprio Gorbachev').
+----- fim do style -----
+
+TEXTO DO BLOCO 6 (copie daqui, cerca de 241 palavras):
+===== BLOCO 6 =====
+E desde mil novecentos e setenta e nove, a União Soviética está presa numa guerra no Afeganistão. Uma guerra que deveria durar meses e vai durar quase dez anos. Ao todo, quase quinze mil soldados soviéticos morrem lá.
+
+Gorbachev chama a solução dele de perestroika. Em russo, reconstrução.
+
+A ideia é afrouxar o plano aos poucos. Deixar as fábricas decidirem mais coisas. Permitir pequenos negócios particulares, como restaurantes e oficinas.
+
+Mas a primeira grande medida dele é outra. <short pause> E dá muito errado. <short pause>
+
+Em maio de mil novecentos e oitenta e cinco, Gorbachev lança uma campanha contra o álcool. O alcoolismo é um desastre no país, e ele quer um povo mais saudável e mais produtivo. O preço da vodca sobe, as lojas vendem menos e por menos horas, e vinhedos inteiros são arrancados.
+
+As pessoas não param de beber. Passam a fazer bebida em casa. E aí some outra coisa das prateleiras: <short pause> o açúcar.
+
+E o governo perde uma das suas maiores fontes de dinheiro, os impostos sobre a vodca.
+
+Ao mesmo tempo, chega o golpe que vem de fora. A União Soviética depende da venda de petróleo para comprar comida e máquinas no exterior. Em mil novecentos e oitenta e seis, o preço do petróleo no mundo despenca. Cai mais da metade em poucos meses.
+
+<short pause> O caixa do país começa a secar. <short pause>
+
+E naquele mesmo ano, numa madrugada de abril, acontece algo que vai mudar a cabeça do próprio Gorbachev.
+===== FIM DO BLOCO 6 =====
+
+
+----- STYLE DO BLOCO 7 (copie daqui) -----
+Narrador brasileiro de documentário histórico, português do Brasil, sotaque neutro, sem sotaque de Portugal (fale 'di', 'tchi' e 'dji' como no Brasil, vogais finais fechadas: 'dez di abril', 'novicentos'). Voz masculina grave, encorpada e envolvente, próxima do microfone, como quem conta uma história para uma pessoa só. Ritmo pausado (cerca de 150 palavras por minuto), dicção clara, nunca robótico e nunca com cara de anúncio. Respeite as reticências como pausas de suspense e as marcas <short pause> e <long pause>. Leia SOMENTE o texto fornecido, palavra por palavra, sem acrescentar nenhuma frase, saudação ou despedida. Datas e números por extenso, falados com calma. Siglas: URSS (u-érre-ésse-ésse), KGB (cá-gê-bê), ONU (Ô-nu). Nomes estrangeiros: Mikhail Gorbachev (mi-ka-ÍL gor-ba-TCHÓF), Boris Yeltsin (BÓ-ris IÉL-tsin), Leonid Brejnev (le-o-NÍD BRÉJ-nef), Iuri Andropov (Í-u-ri an-DRÓ-pof), Konstantin Chernenko (kons-tan-TÍN tcher-NÉN-ko), Lênin (LÊ-nin), Josef Stalin (JÓ-zef ISTÁ-lin), Nikita Khrushchev (ni-KÍ-ta khrus-TCHÓF), Holodomor (ro-lo-do-MÓR), Alexander Dubček (a-le-KSAN-der DÚB-tchek), Sputnik (ISPÚT-nik), Iuri Gagarin (Í-u-ri ga-GÁ-rin), Politburo (po-lit-BÚ-ro), Margaret Thatcher (MÁR-ga-ret TÉ-tcher), Gosplan (gos-PLÁN), perestroika (pe-res-TRÓI-ka), glasnost (GLÁS-nost), Chernobyl (tcher-NÓ-bil), Pripyat (PRÍ-piat), Mathias Rust (ma-TÍ-as RÚST), Reykjavik (RÊI-quia-vik), Ronald Reagan (RÔ-nald RÊI-gan), Solidariedade, Günter Schabowski (GÚN-ter xa-BÓF-ski), Leipzig (LÁIP-tsig), Bornholmer (BÓRN-rol-mer), Harald Jäger (RÁ-ralt IÉ-guer), Sinatra (si-NÁ-tra), My Way (MÁI UÊI), Václav Havel (VÁ-tslaf RÁ-vel), Nicolae Ceaușescu (ni-co-LÁ-e tchau-CHÉS-cu), Timișoara (ti-mi-CHUÁ-ra), László Tőkés (LÁS-lô TÊ-kêch), Securitate (se-cu-ri-TÁ-te), Nagorno-Karabakh (na-GÓR-no ka-ra-BÁKH), Tbilisi (tbi-LÍ-si), Vilnius (VÍL-nius), Eduard Shevardnadze (e-du-ÁRD che-var-NÁD-ze), Foros (FÓ-ros), Guennadi Ianaiev (gue-NÁ-di ia-NÁ-ief), Tchaikovsky (tchai-KÓF-ski), Dmitri Komar (DMÍ-tri KÔ-mar), Vladimir Usov (vla-DÍ-mir Ú-sof), Ilia Kritchevski (I-lia kri-TCHÉF-ski), Félix Dzerjinski (FÉ-liks dzer-JÍN-ski), Leonid Kravchuk (le-o-NÍD krav-TCHÚK), Stanislau Shushkevich (is-ta-nis-LÁU chuch-KIÉ-vitch), George Bush (DJÓRDJ BÚCH), Alma-Ata (ÁL-ma a-TÁ), Vladimir Putin (vla-DÍ-mir PÚ-tin).
+
+Este trecho: tom tenso e sombrio, como relato de catástrofe: frases curtas, pausadas; a explosão dita com gravidade, sem gritar; 'Eles nunca mais voltaram.' baixo e lento; a parte da Suécia com espanto contido; termina com firmeza ao apresentar a palavra glasnost.
+----- fim do style -----
+
+TEXTO DO BLOCO 7 (copie daqui, cerca de 343 palavras):
+===== BLOCO 7 =====
+Capítulo quatro. Chernobyu. <long pause>
+
+Vinte e seis de abril de mil novecentos e oitenta e seis. Uma e vinte e três da madrugada. Norte da Ucrânia, que na época fazia parte da União Soviética.
+
+Na usina nuclear de Chernobyu, durante um teste de segurança, <short pause> o reator número quatro explode. <short pause>
+
+O teto do prédio voa. Um incêndio começa. E uma nuvem radioativa sobe para o céu.
+
+A cidade mais próxima é Pripyat, onde moram quase cinquenta mil pessoas. No dia seguinte de manhã, as crianças vão para a escola normalmente. A cidade só é evacuada mais de um dia e meio depois da explosão. Disseram aos moradores que seria por três dias. <short pause> Eles nunca mais voltaram. <short pause>
+
+Os primeiros a chegar são os bombeiros. Eles sobem no telhado do reator para apagar o fogo, sem saber que estão pisando em material radioativo. Nos meses seguintes, vinte e oito bombeiros e operadores da usina morrem por causa da radiação.
+
+Depois deles, centenas de milhares de soldados, mineiros e trabalhadores são mandados para limpar a área. Ficam conhecidos como os liquidadores. Em volta da usina, é criada uma zona de exclusão de trinta quilômetros, que existe até hoje.
+
+Em Moscou, a primeira reação é o silêncio. <short pause>
+
+O mundo só fica sabendo porque, dois dias depois, a mais de mil quilômetros dali, os alarmes disparam numa usina nuclear na Suécia. Os suecos acham que o vazamento é deles. Procuram, procuram, e não acham nada. A radiação está vindo do outro lado do mar Báltico.
+
+Só depois disso a televisão soviética dá a notícia. Uma nota curta, de poucos segundos, no meio do jornal da noite.
+
+Gorbachev só fala sobre o acidente em rede nacional dezoito dias depois.
+
+Anos mais tarde, ele mesmo escreveu que Chernobyu talvez tenha sido a verdadeira causa da queda da União Soviética. Mais até do que as reformas dele.
+
+Porque Chernobyu mostrou duas coisas. Que o sistema mentia até sobre o que podia matar o próprio povo. E que, com a mentira, nada ia mudar.
+
+Então Gorbachev aposta numa segunda palavra. Glasnost. Em russo, transparência. <long pause>
+===== FIM DO BLOCO 7 =====
+
+
+----- STYLE DO BLOCO 8 (copie daqui) -----
+Narrador brasileiro de documentário histórico, português do Brasil, sotaque neutro, sem sotaque de Portugal (fale 'di', 'tchi' e 'dji' como no Brasil, vogais finais fechadas: 'dez di abril', 'novicentos'). Voz masculina grave, encorpada e envolvente, próxima do microfone, como quem conta uma história para uma pessoa só. Ritmo pausado (cerca de 150 palavras por minuto), dicção clara, nunca robótico e nunca com cara de anúncio. Respeite as reticências como pausas de suspense e as marcas <short pause> e <long pause>. Leia SOMENTE o texto fornecido, palavra por palavra, sem acrescentar nenhuma frase, saudação ou despedida. Datas e números por extenso, falados com calma. Siglas: URSS (u-érre-ésse-ésse), KGB (cá-gê-bê), ONU (Ô-nu). Nomes estrangeiros: Mikhail Gorbachev (mi-ka-ÍL gor-ba-TCHÓF), Boris Yeltsin (BÓ-ris IÉL-tsin), Leonid Brejnev (le-o-NÍD BRÉJ-nef), Iuri Andropov (Í-u-ri an-DRÓ-pof), Konstantin Chernenko (kons-tan-TÍN tcher-NÉN-ko), Lênin (LÊ-nin), Josef Stalin (JÓ-zef ISTÁ-lin), Nikita Khrushchev (ni-KÍ-ta khrus-TCHÓF), Holodomor (ro-lo-do-MÓR), Alexander Dubček (a-le-KSAN-der DÚB-tchek), Sputnik (ISPÚT-nik), Iuri Gagarin (Í-u-ri ga-GÁ-rin), Politburo (po-lit-BÚ-ro), Margaret Thatcher (MÁR-ga-ret TÉ-tcher), Gosplan (gos-PLÁN), perestroika (pe-res-TRÓI-ka), glasnost (GLÁS-nost), Chernobyl (tcher-NÓ-bil), Pripyat (PRÍ-piat), Mathias Rust (ma-TÍ-as RÚST), Reykjavik (RÊI-quia-vik), Ronald Reagan (RÔ-nald RÊI-gan), Solidariedade, Günter Schabowski (GÚN-ter xa-BÓF-ski), Leipzig (LÁIP-tsig), Bornholmer (BÓRN-rol-mer), Harald Jäger (RÁ-ralt IÉ-guer), Sinatra (si-NÁ-tra), My Way (MÁI UÊI), Václav Havel (VÁ-tslaf RÁ-vel), Nicolae Ceaușescu (ni-co-LÁ-e tchau-CHÉS-cu), Timișoara (ti-mi-CHUÁ-ra), László Tőkés (LÁS-lô TÊ-kêch), Securitate (se-cu-ri-TÁ-te), Nagorno-Karabakh (na-GÓR-no ka-ra-BÁKH), Tbilisi (tbi-LÍ-si), Vilnius (VÍL-nius), Eduard Shevardnadze (e-du-ÁRD che-var-NÁD-ze), Foros (FÓ-ros), Guennadi Ianaiev (gue-NÁ-di ia-NÁ-ief), Tchaikovsky (tchai-KÓF-ski), Dmitri Komar (DMÍ-tri KÔ-mar), Vladimir Usov (vla-DÍ-mir Ú-sof), Ilia Kritchevski (I-lia kri-TCHÉF-ski), Félix Dzerjinski (FÉ-liks dzer-JÍN-ski), Leonid Kravchuk (le-o-NÍD krav-TCHÚK), Stanislau Shushkevich (is-ta-nis-LÁU chuch-KIÉ-vitch), George Bush (DJÓRDJ BÚCH), Alma-Ata (ÁL-ma a-TÁ), Vladimir Putin (vla-DÍ-mir PÚ-tin).
+
+Este trecho: tom mais leve e animado no começo (a liberdade chegando); grave ao falar dos crimes de Stalin; a história do avião de Mathias Rust com humor discreto, quase incrédulo; a frase de Reagan dita como citação, com força mas sem imitar sotaque; termina baixo e carregado de significado: 'Os tanques não vêm mais.'
+----- fim do style -----
+
+TEXTO DO BLOCO 8 (copie daqui, cerca de 433 palavras):
+===== BLOCO 8 =====
+Capítulo cinco. A abertura. <long pause>
+
+A ideia da glasnost é simples. Se o povo puder falar dos problemas, a gente vai conseguir consertar.
+
+<short pause> E o povo fala.
+
+Livros proibidos há décadas começam a ser publicados. Filmes que estavam guardados em gavetas chegam aos cinemas. Os jornais passam a mostrar filas, corrupção e acidentes. Pela primeira vez, a imprensa soviética fala abertamente dos crimes de Stalin. Dos milhões de mortos. Dos gulags.
+
+Milhares de presos políticos são libertados.
+
+E aí acontece uma coisa que Gorbachev não tinha previsto. Quando as pessoas descobrem o tamanho da mentira, elas não querem um comunismo melhor. Muitas passam a não querer comunismo nenhum. <short pause>
+
+Em vinte e oito de maio de mil novecentos e oitenta e sete, um jovem alemão de dezoito anos, chamado Mathias Rust, decola da Finlândia num pequeno avião de passeio. Ele atravessa centenas de quilômetros do espaço aéreo soviético, o mais vigiado do mundo, e pousa numa ponte ao lado da Praça Vermelha, em Moscou. Desce do avião e começa a dar autógrafos para os turistas.
+
+O país que tinha o maior sistema de defesa aérea da Terra foi furado por um garoto num avião de quatro lugares.
+
+Para o mundo, é uma piada. Para Gorbachev, é uma oportunidade. Ele usa o vexame para demitir o ministro da Defesa e dezenas de generais que eram contra as reformas.
+
+Ao mesmo tempo, Gorbachev muda a relação com os Estados Unidos. Em outubro de mil novecentos e oitenta e seis, ele e o presidente americano Ronald Reagan se encontram em Reykjavik, na Islândia. Por algumas horas, os dois chegam a discutir a eliminação de todas as armas nucleares. O acordo não sai. Mas no ano seguinte eles assinam um tratado que, pela primeira vez, elimina uma categoria inteira de mísseis nucleares.
+
+Duas semanas depois do pouso de Rust, em Berlim Ocidental, diante do muro, o presidente americano Ronald Reagan faz um discurso que fica famoso.
+
+<short pause> Senhor Gorbachev, derrube este muro! <short pause>
+
+Na época, quase ninguém leva isso a sério. O muro parece eterno.
+
+Só que Gorbachev está pensando em outra coisa. Manter os países do Leste Europeu na linha custa caro, em dinheiro e em soldados. E a União Soviética já não tem nenhum dos dois para gastar.
+
+Em dezembro de mil novecentos e oitenta e oito, ele sobe à tribuna da ONU, em Nova York, e anuncia um corte de quinhentos mil soldados. E diz que cada povo tem o direito de escolher o seu próprio caminho.
+
+Para quem estava em Varsóvia, em Budapeste ou em Berlim Oriental, aquilo soa como outra coisa.
+
+<short pause> Os tanques não vêm mais. <long pause>
+===== FIM DO BLOCO 8 =====
+
+
+----- STYLE DO BLOCO 9 (copie daqui) -----
+Narrador brasileiro de documentário histórico, português do Brasil, sotaque neutro, sem sotaque de Portugal (fale 'di', 'tchi' e 'dji' como no Brasil, vogais finais fechadas: 'dez di abril', 'novicentos'). Voz masculina grave, encorpada e envolvente, próxima do microfone, como quem conta uma história para uma pessoa só. Ritmo pausado (cerca de 150 palavras por minuto), dicção clara, nunca robótico e nunca com cara de anúncio. Respeite as reticências como pausas de suspense e as marcas <short pause> e <long pause>. Leia SOMENTE o texto fornecido, palavra por palavra, sem acrescentar nenhuma frase, saudação ou despedida. Datas e números por extenso, falados com calma. Siglas: URSS (u-érre-ésse-ésse), KGB (cá-gê-bê), ONU (Ô-nu). Nomes estrangeiros: Mikhail Gorbachev (mi-ka-ÍL gor-ba-TCHÓF), Boris Yeltsin (BÓ-ris IÉL-tsin), Leonid Brejnev (le-o-NÍD BRÉJ-nef), Iuri Andropov (Í-u-ri an-DRÓ-pof), Konstantin Chernenko (kons-tan-TÍN tcher-NÉN-ko), Lênin (LÊ-nin), Josef Stalin (JÓ-zef ISTÁ-lin), Nikita Khrushchev (ni-KÍ-ta khrus-TCHÓF), Holodomor (ro-lo-do-MÓR), Alexander Dubček (a-le-KSAN-der DÚB-tchek), Sputnik (ISPÚT-nik), Iuri Gagarin (Í-u-ri ga-GÁ-rin), Politburo (po-lit-BÚ-ro), Margaret Thatcher (MÁR-ga-ret TÉ-tcher), Gosplan (gos-PLÁN), perestroika (pe-res-TRÓI-ka), glasnost (GLÁS-nost), Chernobyl (tcher-NÓ-bil), Pripyat (PRÍ-piat), Mathias Rust (ma-TÍ-as RÚST), Reykjavik (RÊI-quia-vik), Ronald Reagan (RÔ-nald RÊI-gan), Solidariedade, Günter Schabowski (GÚN-ter xa-BÓF-ski), Leipzig (LÁIP-tsig), Bornholmer (BÓRN-rol-mer), Harald Jäger (RÁ-ralt IÉ-guer), Sinatra (si-NÁ-tra), My Way (MÁI UÊI), Václav Havel (VÁ-tslaf RÁ-vel), Nicolae Ceaușescu (ni-co-LÁ-e tchau-CHÉS-cu), Timișoara (ti-mi-CHUÁ-ra), László Tőkés (LÁS-lô TÊ-kêch), Securitate (se-cu-ri-TÁ-te), Nagorno-Karabakh (na-GÓR-no ka-ra-BÁKH), Tbilisi (tbi-LÍ-si), Vilnius (VÍL-nius), Eduard Shevardnadze (e-du-ÁRD che-var-NÁD-ze), Foros (FÓ-ros), Guennadi Ianaiev (gue-NÁ-di ia-NÁ-ief), Tchaikovsky (tchai-KÓF-ski), Dmitri Komar (DMÍ-tri KÔ-mar), Vladimir Usov (vla-DÍ-mir Ú-sof), Ilia Kritchevski (I-lia kri-TCHÉF-ski), Félix Dzerjinski (FÉ-liks dzer-JÍN-ski), Leonid Kravchuk (le-o-NÍD krav-TCHÚK), Stanislau Shushkevich (is-ta-nis-LÁU chuch-KIÉ-vitch), George Bush (DJÓRDJ BÚCH), Alma-Ata (ÁL-ma a-TÁ), Vladimir Putin (vla-DÍ-mir PÚ-tin).
+
+Este trecho: tom de crescendo, como uma onda que ganha força; 'Moscou não manda tanques.' repetida sempre do mesmo jeito, seca e marcante; a noite de nove de novembro narrada como suspense de cinema, devagar; 'pelo que eu sei, imediatamente. Sem demora.' como citação hesitante; a abertura do muro com emoção contida; a Romênia mais sombria e séria; a frase final do capítulo com peso.
+----- fim do style -----
+
+TEXTO DO BLOCO 9 (copie daqui, cerca de 401 palavras):
+===== BLOCO 9 =====
+Capítulo seis. O ano em que tudo caiu. <long pause>
+
+Mil novecentos e oitenta e nove.
+
+Em fevereiro, o último soldado soviético deixa o Afeganistão. A guerra termina sem vitória.
+
+Na Polônia, o governo comunista é obrigado a sentar à mesa com o Solidariedade, o sindicato independente que tinha sido proibido. Eles combinam eleições parcialmente livres.
+
+Em quatro de junho, os poloneses votam. O Solidariedade ganha todas as cadeiras que podia disputar na câmara e noventa e nove das cem no Senado. Em agosto, a Polônia tem o primeiro chefe de governo não comunista do bloco soviético desde a década de quarenta.
+
+<short pause> Moscou não manda tanques.
+
+Na Hungria, o governo começa a desmontar a cerca de arame farpado na fronteira com a Áustria. Em agosto, num piquenique na fronteira, uma porteira fica aberta por algumas horas. Cerca de seiscentos alemães orientais, que estavam de férias na Hungria, correm por ela para o Ocidente.
+
+Em setembro, a Hungria abre a fronteira de vez. Dezenas de milhares de alemães orientais passam a fugir por ali.
+
+<short pause> Moscou não manda tanques.
+
+Em vinte e três de agosto, nas três repúblicas soviéticas do mar Báltico, a Estônia, a Letônia e a Lituânia, quase dois milhões de pessoas dão as mãos. Formam uma corrente humana de cerca de seiscentos e setenta e cinco quilômetros, ligando as três capitais. A data não é por acaso. Faz exatamente cinquenta anos do pacto entre Stalin e Hitler que entregou esses países à União Soviética.
+
+O porta-voz do governo soviético chega a fazer piada. Diz que agora vale a doutrina Sinatra, por causa da música My Way. Cada um faz do seu jeito.
+
+Na Alemanha Oriental, os protestos crescem semana após semana. Em outubro, só em Leipzig, setenta mil pessoas marcham pelas ruas. A polícia está pronta para atirar. Não atira.
+
+<long pause> E então chega a noite de nove de novembro.
+
+Numa entrevista coletiva transmitida ao vivo, um porta-voz do governo da Alemanha Oriental, Günter Schabowski, anuncia novas regras para as viagens ao exterior. Ele recebeu o papel pouco antes, e não leu direito.
+
+Um jornalista pergunta: quando isso começa a valer?
+
+Schabowski olha para as folhas... Procura... E responde: <short pause> pelo que eu sei, imediatamente. Sem demora. <short pause>
+
+Não era para ser assim. As regras só deveriam valer no dia seguinte, com controle.
+
+Mas a notícia já está na televisão. Milhares de pessoas correm para os postos do muro. Os guardas não têm ordem nenhuma.
+===== FIM DO BLOCO 9 =====
+
+
+----- STYLE DO BLOCO 10 (copie daqui) -----
+Narrador brasileiro de documentário histórico, português do Brasil, sotaque neutro, sem sotaque de Portugal (fale 'di', 'tchi' e 'dji' como no Brasil, vogais finais fechadas: 'dez di abril', 'novicentos'). Voz masculina grave, encorpada e envolvente, próxima do microfone, como quem conta uma história para uma pessoa só. Ritmo pausado (cerca de 150 palavras por minuto), dicção clara, nunca robótico e nunca com cara de anúncio. Respeite as reticências como pausas de suspense e as marcas <short pause> e <long pause>. Leia SOMENTE o texto fornecido, palavra por palavra, sem acrescentar nenhuma frase, saudação ou despedida. Datas e números por extenso, falados com calma. Siglas: URSS (u-érre-ésse-ésse), KGB (cá-gê-bê), ONU (Ô-nu). Nomes estrangeiros: Mikhail Gorbachev (mi-ka-ÍL gor-ba-TCHÓF), Boris Yeltsin (BÓ-ris IÉL-tsin), Leonid Brejnev (le-o-NÍD BRÉJ-nef), Iuri Andropov (Í-u-ri an-DRÓ-pof), Konstantin Chernenko (kons-tan-TÍN tcher-NÉN-ko), Lênin (LÊ-nin), Josef Stalin (JÓ-zef ISTÁ-lin), Nikita Khrushchev (ni-KÍ-ta khrus-TCHÓF), Holodomor (ro-lo-do-MÓR), Alexander Dubček (a-le-KSAN-der DÚB-tchek), Sputnik (ISPÚT-nik), Iuri Gagarin (Í-u-ri ga-GÁ-rin), Politburo (po-lit-BÚ-ro), Margaret Thatcher (MÁR-ga-ret TÉ-tcher), Gosplan (gos-PLÁN), perestroika (pe-res-TRÓI-ka), glasnost (GLÁS-nost), Chernobyl (tcher-NÓ-bil), Pripyat (PRÍ-piat), Mathias Rust (ma-TÍ-as RÚST), Reykjavik (RÊI-quia-vik), Ronald Reagan (RÔ-nald RÊI-gan), Solidariedade, Günter Schabowski (GÚN-ter xa-BÓF-ski), Leipzig (LÁIP-tsig), Bornholmer (BÓRN-rol-mer), Harald Jäger (RÁ-ralt IÉ-guer), Sinatra (si-NÁ-tra), My Way (MÁI UÊI), Václav Havel (VÁ-tslaf RÁ-vel), Nicolae Ceaușescu (ni-co-LÁ-e tchau-CHÉS-cu), Timișoara (ti-mi-CHUÁ-ra), László Tőkés (LÁS-lô TÊ-kêch), Securitate (se-cu-ri-TÁ-te), Nagorno-Karabakh (na-GÓR-no ka-ra-BÁKH), Tbilisi (tbi-LÍ-si), Vilnius (VÍL-nius), Eduard Shevardnadze (e-du-ÁRD che-var-NÁD-ze), Foros (FÓ-ros), Guennadi Ianaiev (gue-NÁ-di ia-NÁ-ief), Tchaikovsky (tchai-KÓF-ski), Dmitri Komar (DMÍ-tri KÔ-mar), Vladimir Usov (vla-DÍ-mir Ú-sof), Ilia Kritchevski (I-lia kri-TCHÉF-ski), Félix Dzerjinski (FÉ-liks dzer-JÍN-ski), Leonid Kravchuk (le-o-NÍD krav-TCHÚK), Stanislau Shushkevich (is-ta-nis-LÁU chuch-KIÉ-vitch), George Bush (DJÓRDJ BÚCH), Alma-Ata (ÁL-ma a-TÁ), Vladimir Putin (vla-DÍ-mir PÚ-tin).
+
+Este trecho: tom de crescendo, como uma onda que ganha força; 'Moscou não manda tanques.' repetida sempre do mesmo jeito, seca e marcante; a noite de nove de novembro narrada como suspense de cinema, devagar; 'pelo que eu sei, imediatamente. Sem demora.' como citação hesitante; a abertura do muro com emoção contida; a Romênia mais sombria e séria; a frase final do capítulo com peso.
+----- fim do style -----
+
+TEXTO DO BLOCO 10 (copie daqui, cerca de 438 palavras):
+===== BLOCO 10 =====
+No posto da rua Bornholmer, o oficial de plantão, Harald Jäger, liga para os chefes. Ninguém decide nada. A multidão cresce e grita: abram o portão! Ele tem duas escolhas: <short pause> atirar ou abrir. <short pause>
+
+Pouco antes da meia-noite, ele abre a cancela.
+
+Milhares de pessoas atravessam. Estranhos se abraçam, choram, sobem no muro. Dos dois lados de Berlim, as pessoas trazem martelos e começam a quebrar o concreto com as próprias mãos.
+
+O Muro de Berlim cai naquela noite. Não por uma explosão. <short pause> Por um erro numa entrevista coletiva. <long pause>
+
+Depois disso, é efeito dominó. No dia seguinte, o líder comunista da Bulgária é derrubado pelo próprio partido. Na Tchecoslováquia, uma passeata de estudantes é reprimida, e a repressão leva centenas de milhares às ruas. Em pouco mais de um mês, o dramaturgo Václav Havel, que tinha estado preso, vira presidente. Sem uma morte. Por isso, chamam aquilo de Revolução de Veludo.
+
+Só um ditador resiste. Nicolae Ceaușescu, na Romênia.
+
+Ceaușescu governa a Romênia há quase vinte e cinco anos. Para pagar a dívida externa do país, ele exporta quase tudo o que a Romênia produz. Em casa, falta comida, falta aquecimento no inverno, e a luz é cortada à noite. Enquanto isso, ele constrói em Bucareste um dos maiores palácios do mundo. E a polícia secreta, a Securitate, vigia todo mundo.
+
+Em dezesseis de dezembro, na cidade de Timișoara, o governo tenta expulsar de casa um pastor protestante, László Tőkés, que criticava o regime. Os fiéis fazem um cordão humano em volta da casa dele. O protesto cresce, e os soldados atiram na multidão.
+
+Ceaușescu acha que consegue abafar tudo. Em vinte e um de dezembro, ele convoca uma grande manifestação em Bucareste, para mostrar que o povo está com ele. Fala de uma sacada, diante de dezenas de milhares de pessoas.
+
+No meio do discurso, a multidão começa a vaiar. Ao vivo, na televisão, o país inteiro vê a cara de espanto de Ceaușescu. Ele levanta a mão, tenta continuar falando. <short pause> A transmissão é cortada. <short pause>
+
+Mas já é tarde. No dia seguinte, o exército muda de lado. Ceaușescu e a mulher, Elena, fogem de helicóptero do teto da sede do partido. São capturados horas depois.
+
+No dia vinte e cinco de dezembro, Natal, os dois são julgados por um tribunal militar improvisado. O julgamento dura cerca de uma hora. Eles são fuzilados no mesmo dia.
+
+A revolução romena deixa mais de mil mortos. É a única do bloco soviético que termina em sangue.
+
+Em janeiro de mil novecentos e oitenta e nove, todos esses países eram comunistas e leais a Moscou.
+
+<short pause> Em doze meses, nenhum deles era mais. <long pause>
+===== FIM DO BLOCO 10 =====
+
+
+----- STYLE DO BLOCO 11 (copie daqui) -----
+Narrador brasileiro de documentário histórico, português do Brasil, sotaque neutro, sem sotaque de Portugal (fale 'di', 'tchi' e 'dji' como no Brasil, vogais finais fechadas: 'dez di abril', 'novicentos'). Voz masculina grave, encorpada e envolvente, próxima do microfone, como quem conta uma história para uma pessoa só. Ritmo pausado (cerca de 150 palavras por minuto), dicção clara, nunca robótico e nunca com cara de anúncio. Respeite as reticências como pausas de suspense e as marcas <short pause> e <long pause>. Leia SOMENTE o texto fornecido, palavra por palavra, sem acrescentar nenhuma frase, saudação ou despedida. Datas e números por extenso, falados com calma. Siglas: URSS (u-érre-ésse-ésse), KGB (cá-gê-bê), ONU (Ô-nu). Nomes estrangeiros: Mikhail Gorbachev (mi-ka-ÍL gor-ba-TCHÓF), Boris Yeltsin (BÓ-ris IÉL-tsin), Leonid Brejnev (le-o-NÍD BRÉJ-nef), Iuri Andropov (Í-u-ri an-DRÓ-pof), Konstantin Chernenko (kons-tan-TÍN tcher-NÉN-ko), Lênin (LÊ-nin), Josef Stalin (JÓ-zef ISTÁ-lin), Nikita Khrushchev (ni-KÍ-ta khrus-TCHÓF), Holodomor (ro-lo-do-MÓR), Alexander Dubček (a-le-KSAN-der DÚB-tchek), Sputnik (ISPÚT-nik), Iuri Gagarin (Í-u-ri ga-GÁ-rin), Politburo (po-lit-BÚ-ro), Margaret Thatcher (MÁR-ga-ret TÉ-tcher), Gosplan (gos-PLÁN), perestroika (pe-res-TRÓI-ka), glasnost (GLÁS-nost), Chernobyl (tcher-NÓ-bil), Pripyat (PRÍ-piat), Mathias Rust (ma-TÍ-as RÚST), Reykjavik (RÊI-quia-vik), Ronald Reagan (RÔ-nald RÊI-gan), Solidariedade, Günter Schabowski (GÚN-ter xa-BÓF-ski), Leipzig (LÁIP-tsig), Bornholmer (BÓRN-rol-mer), Harald Jäger (RÁ-ralt IÉ-guer), Sinatra (si-NÁ-tra), My Way (MÁI UÊI), Václav Havel (VÁ-tslaf RÁ-vel), Nicolae Ceaușescu (ni-co-LÁ-e tchau-CHÉS-cu), Timișoara (ti-mi-CHUÁ-ra), László Tőkés (LÁS-lô TÊ-kêch), Securitate (se-cu-ri-TÁ-te), Nagorno-Karabakh (na-GÓR-no ka-ra-BÁKH), Tbilisi (tbi-LÍ-si), Vilnius (VÍL-nius), Eduard Shevardnadze (e-du-ÁRD che-var-NÁD-ze), Foros (FÓ-ros), Guennadi Ianaiev (gue-NÁ-di ia-NÁ-ief), Tchaikovsky (tchai-KÓF-ski), Dmitri Komar (DMÍ-tri KÔ-mar), Vladimir Usov (vla-DÍ-mir Ú-sof), Ilia Kritchevski (I-lia kri-TCHÉF-ski), Félix Dzerjinski (FÉ-liks dzer-JÍN-ski), Leonid Kravchuk (le-o-NÍD krav-TCHÚK), Stanislau Shushkevich (is-ta-nis-LÁU chuch-KIÉ-vitch), George Bush (DJÓRDJ BÚCH), Alma-Ata (ÁL-ma a-TÁ), Vladimir Putin (vla-DÍ-mir PÚ-tin).
+
+Este trecho: tom sério e tenso de crise política; Yeltsin apresentado com energia; a parte das prateleiras vazias com cansaço na voz; a morte em Vilnius com gravidade e respeito; os números do referendo claros e pausados; 'Ela nunca acontece.' baixo, como gancho de suspense.
+----- fim do style -----
+
+TEXTO DO BLOCO 11 (copie daqui, cerca de 303 palavras):
+===== BLOCO 11 =====
+Capítulo sete. A casa racha por dentro. <long pause>
+
+Até aqui, o que caiu foram os aliados. A União Soviética, em si, continua de pé.
+
+Mas a mesma pergunta começa a ser feita dentro dela. Se a Polônia pode sair, por que a Lituânia não pode?
+
+Em onze de março de mil novecentos e noventa, a Lituânia declara independência. É a primeira república a fazer isso. <short pause> Moscou não manda tanques. Mas corta o petróleo e o gás. Por meses, os lituanos andam de bicicleta e se esquentam como podem.
+
+No Cáucaso, a coisa é mais violenta. Armênios e azerbaijanos já estão em guerra pela região de Nagorno-Karabakh. Na Geórgia, em abril de mil novecentos e oitenta e nove, soldados soviéticos tinham atacado uma manifestação em Tbilisi com pás e gás. Vinte e uma pessoas morreram.
+
+E na maior das repúblicas, a própria Rússia, surge um rival para Gorbachev.
+
+O nome dele é Boris Yeltsin. Ex-chefe do Partido em Moscou. Grande, barulhento e popular. Gorbachev tinha tirado Yeltsin da cúpula do partido anos antes, por criticar as reformas como lentas demais. Agora, Yeltsin volta como líder do parlamento russo.
+
+Em julho de mil novecentos e noventa, no meio do congresso do Partido Comunista, Yeltsin anuncia que está saindo do partido. Levanta e atravessa o salão, na frente de todos, ao vivo.
+
+Enquanto isso, a economia afunda. O plano antigo já não funciona, e o novo ainda não começou. As prateleiras ficam vazias como nunca. Em muitas cidades, a carne, o açúcar e a vodca passam a ser vendidos com cupons de racionamento.
+
+Em outubro de mil novecentos e noventa, Gorbachev ganha o Prêmio Nobel da Paz. No Ocidente, ele é um herói. Em casa, é cada vez mais odiado. Os conservadores acham que ele está destruindo o país. Os reformistas acham que ele é lento demais.
+===== FIM DO BLOCO 11 =====
+
+
+----- STYLE DO BLOCO 12 (copie daqui) -----
+Narrador brasileiro de documentário histórico, português do Brasil, sotaque neutro, sem sotaque de Portugal (fale 'di', 'tchi' e 'dji' como no Brasil, vogais finais fechadas: 'dez di abril', 'novicentos'). Voz masculina grave, encorpada e envolvente, próxima do microfone, como quem conta uma história para uma pessoa só. Ritmo pausado (cerca de 150 palavras por minuto), dicção clara, nunca robótico e nunca com cara de anúncio. Respeite as reticências como pausas de suspense e as marcas <short pause> e <long pause>. Leia SOMENTE o texto fornecido, palavra por palavra, sem acrescentar nenhuma frase, saudação ou despedida. Datas e números por extenso, falados com calma. Siglas: URSS (u-érre-ésse-ésse), KGB (cá-gê-bê), ONU (Ô-nu). Nomes estrangeiros: Mikhail Gorbachev (mi-ka-ÍL gor-ba-TCHÓF), Boris Yeltsin (BÓ-ris IÉL-tsin), Leonid Brejnev (le-o-NÍD BRÉJ-nef), Iuri Andropov (Í-u-ri an-DRÓ-pof), Konstantin Chernenko (kons-tan-TÍN tcher-NÉN-ko), Lênin (LÊ-nin), Josef Stalin (JÓ-zef ISTÁ-lin), Nikita Khrushchev (ni-KÍ-ta khrus-TCHÓF), Holodomor (ro-lo-do-MÓR), Alexander Dubček (a-le-KSAN-der DÚB-tchek), Sputnik (ISPÚT-nik), Iuri Gagarin (Í-u-ri ga-GÁ-rin), Politburo (po-lit-BÚ-ro), Margaret Thatcher (MÁR-ga-ret TÉ-tcher), Gosplan (gos-PLÁN), perestroika (pe-res-TRÓI-ka), glasnost (GLÁS-nost), Chernobyl (tcher-NÓ-bil), Pripyat (PRÍ-piat), Mathias Rust (ma-TÍ-as RÚST), Reykjavik (RÊI-quia-vik), Ronald Reagan (RÔ-nald RÊI-gan), Solidariedade, Günter Schabowski (GÚN-ter xa-BÓF-ski), Leipzig (LÁIP-tsig), Bornholmer (BÓRN-rol-mer), Harald Jäger (RÁ-ralt IÉ-guer), Sinatra (si-NÁ-tra), My Way (MÁI UÊI), Václav Havel (VÁ-tslaf RÁ-vel), Nicolae Ceaușescu (ni-co-LÁ-e tchau-CHÉS-cu), Timișoara (ti-mi-CHUÁ-ra), László Tőkés (LÁS-lô TÊ-kêch), Securitate (se-cu-ri-TÁ-te), Nagorno-Karabakh (na-GÓR-no ka-ra-BÁKH), Tbilisi (tbi-LÍ-si), Vilnius (VÍL-nius), Eduard Shevardnadze (e-du-ÁRD che-var-NÁD-ze), Foros (FÓ-ros), Guennadi Ianaiev (gue-NÁ-di ia-NÁ-ief), Tchaikovsky (tchai-KÓF-ski), Dmitri Komar (DMÍ-tri KÔ-mar), Vladimir Usov (vla-DÍ-mir Ú-sof), Ilia Kritchevski (I-lia kri-TCHÉF-ski), Félix Dzerjinski (FÉ-liks dzer-JÍN-ski), Leonid Kravchuk (le-o-NÍD krav-TCHÚK), Stanislau Shushkevich (is-ta-nis-LÁU chuch-KIÉ-vitch), George Bush (DJÓRDJ BÚCH), Alma-Ata (ÁL-ma a-TÁ), Vladimir Putin (vla-DÍ-mir PÚ-tin).
+
+Este trecho: tom sério e tenso de crise política; Yeltsin apresentado com energia; a parte das prateleiras vazias com cansaço na voz; a morte em Vilnius com gravidade e respeito; os números do referendo claros e pausados; 'Ela nunca acontece.' baixo, como gancho de suspense.
+----- fim do style -----
+
+TEXTO DO BLOCO 12 (copie daqui, cerca de 252 palavras):
+===== BLOCO 12 =====
+Pressionado pelos dois lados, Gorbachev dá uma guinada para a linha-dura. Põe conservadores em cargos-chave do governo, na polícia e no exército. Em dezembro, o ministro das Relações Exteriores, Eduard Shevardnadze, o principal aliado dele nas reformas, renuncia no meio do parlamento, com um aviso: <short pause> uma ditadura está chegando. <short pause>
+
+Um mês depois, em janeiro de mil novecentos e noventa e um, tropas soviéticas atacam a torre de televisão de Vilnius, a capital da Lituânia. Catorze civis morrem, a maioria desarmada, tentando proteger o prédio com o corpo.
+
+Gorbachev diz que não deu a ordem. Até hoje, isso é discutido.
+
+Para tentar salvar a União, ele faz uma pergunta direta ao povo. Em dezessete de março de mil novecentos e noventa e um, acontece um referendo. A pergunta é se a população quer manter a União Soviética, como uma federação renovada, de repúblicas iguais.
+
+Seis repúblicas boicotam a votação. Mas no resto do país, oitenta por cento das pessoas vão votar. E cerca de setenta e seis por cento dizem sim.
+
+<short pause> A maioria dos soviéticos queria continuar junta. <short pause>
+
+Três meses depois, em doze de junho, a Rússia faz a primeira eleição direta para presidente da sua história. Boris Yeltsin vence com cinquenta e sete por cento dos votos.
+
+Agora há dois presidentes em Moscou. Gorbachev, da União Soviética, que nunca foi eleito pelo povo. <short pause> E Yeltsin, da Rússia, que foi.
+
+Gorbachev prepara um novo tratado, que daria muito mais poder às repúblicas. A assinatura está marcada para vinte de agosto.
+
+<short pause> Ela nunca acontece. <long pause>
+===== FIM DO BLOCO 12 =====
+
+
+----- STYLE DO BLOCO 13 (copie daqui) -----
+Narrador brasileiro de documentário histórico, português do Brasil, sotaque neutro, sem sotaque de Portugal (fale 'di', 'tchi' e 'dji' como no Brasil, vogais finais fechadas: 'dez di abril', 'novicentos'). Voz masculina grave, encorpada e envolvente, próxima do microfone, como quem conta uma história para uma pessoa só. Ritmo pausado (cerca de 150 palavras por minuto), dicção clara, nunca robótico e nunca com cara de anúncio. Respeite as reticências como pausas de suspense e as marcas <short pause> e <long pause>. Leia SOMENTE o texto fornecido, palavra por palavra, sem acrescentar nenhuma frase, saudação ou despedida. Datas e números por extenso, falados com calma. Siglas: URSS (u-érre-ésse-ésse), KGB (cá-gê-bê), ONU (Ô-nu). Nomes estrangeiros: Mikhail Gorbachev (mi-ka-ÍL gor-ba-TCHÓF), Boris Yeltsin (BÓ-ris IÉL-tsin), Leonid Brejnev (le-o-NÍD BRÉJ-nef), Iuri Andropov (Í-u-ri an-DRÓ-pof), Konstantin Chernenko (kons-tan-TÍN tcher-NÉN-ko), Lênin (LÊ-nin), Josef Stalin (JÓ-zef ISTÁ-lin), Nikita Khrushchev (ni-KÍ-ta khrus-TCHÓF), Holodomor (ro-lo-do-MÓR), Alexander Dubček (a-le-KSAN-der DÚB-tchek), Sputnik (ISPÚT-nik), Iuri Gagarin (Í-u-ri ga-GÁ-rin), Politburo (po-lit-BÚ-ro), Margaret Thatcher (MÁR-ga-ret TÉ-tcher), Gosplan (gos-PLÁN), perestroika (pe-res-TRÓI-ka), glasnost (GLÁS-nost), Chernobyl (tcher-NÓ-bil), Pripyat (PRÍ-piat), Mathias Rust (ma-TÍ-as RÚST), Reykjavik (RÊI-quia-vik), Ronald Reagan (RÔ-nald RÊI-gan), Solidariedade, Günter Schabowski (GÚN-ter xa-BÓF-ski), Leipzig (LÁIP-tsig), Bornholmer (BÓRN-rol-mer), Harald Jäger (RÁ-ralt IÉ-guer), Sinatra (si-NÁ-tra), My Way (MÁI UÊI), Václav Havel (VÁ-tslaf RÁ-vel), Nicolae Ceaușescu (ni-co-LÁ-e tchau-CHÉS-cu), Timișoara (ti-mi-CHUÁ-ra), László Tőkés (LÁS-lô TÊ-kêch), Securitate (se-cu-ri-TÁ-te), Nagorno-Karabakh (na-GÓR-no ka-ra-BÁKH), Tbilisi (tbi-LÍ-si), Vilnius (VÍL-nius), Eduard Shevardnadze (e-du-ÁRD che-var-NÁD-ze), Foros (FÓ-ros), Guennadi Ianaiev (gue-NÁ-di ia-NÁ-ief), Tchaikovsky (tchai-KÓF-ski), Dmitri Komar (DMÍ-tri KÔ-mar), Vladimir Usov (vla-DÍ-mir Ú-sof), Ilia Kritchevski (I-lia kri-TCHÉF-ski), Félix Dzerjinski (FÉ-liks dzer-JÍN-ski), Leonid Kravchuk (le-o-NÍD krav-TCHÚK), Stanislau Shushkevich (is-ta-nis-LÁU chuch-KIÉ-vitch), George Bush (DJÓRDJ BÚCH), Alma-Ata (ÁL-ma a-TÁ), Vladimir Putin (vla-DÍ-mir PÚ-tin).
+
+Este trecho: thriller político: tom tenso, ritmo de suspense, frases curtas; 'Ele está preso.' seco; o balé na TV com estranheza; 'As mãos de Ianaiev tremem.' devagar, quase sussurrado; Yeltsin no tanque com energia e coragem; os nomes dos três jovens lidos com respeito, devagar; 'Em três dias, eles acabaram com ela.' com peso.
+----- fim do style -----
+
+TEXTO DO BLOCO 13 (copie daqui, cerca de 265 palavras):
+===== BLOCO 13 =====
+Capítulo oito. Três dias de agosto. <long pause>
+
+Dezoito de agosto de mil novecentos e noventa e um.
+
+Gorbachev está de férias com a família numa casa de veraneio em Foros, na Crimeia, à beira do mar Negro. No fim da tarde, chega uma visita que ele não esperava. Homens do próprio governo dele.
+
+Eles exigem que Gorbachev declare estado de emergência ou passe o poder ao vice. Gorbachev se recusa. Os telefones da casa são cortados. <short pause> Ele está preso. <short pause>
+
+Na manhã seguinte, dezenove de agosto, os soviéticos ligam a televisão e, em vez do jornal, encontram balé. O Lago dos Cisnes, de Tchaikovsky, passando sem parar, canal após canal.
+
+Até que vem o anúncio. Um grupo de oito homens assume o país. Entre eles, o chefe da KGB, o ministro da Defesa e o vice-presidente Guennadi Ianaiev. Eles dizem que Gorbachev está doente e não pode governar.
+
+<short pause> Tanques entram em Moscou. <short pause>
+
+À tarde, os líderes do golpe dão uma entrevista coletiva. As câmeras mostram o detalhe que ninguém esquece. <short pause> <whispers> As mãos de Ianaiev tremem. </whispers> <short pause>
+
+Do outro lado da cidade, Boris Yeltsin corre para a Casa Branca, o prédio do parlamento russo. Do lado de fora, há tanques. Yeltsin sai do prédio, sobe em cima de um deles e lê uma declaração. Chama o golpe de ilegal e pede uma greve geral.
+
+A foto de Yeltsin em cima do tanque roda o mundo.
+
+Dezenas de milhares de moscovitas vão para a Casa Branca. Montam barricadas com ônibus, bondes, bancos de praça, o que tiver. Alguns tanques mudam de lado e viram os canhões para defender o prédio.
+===== FIM DO BLOCO 13 =====
+
+
+----- STYLE DO BLOCO 14 (copie daqui) -----
+Narrador brasileiro de documentário histórico, português do Brasil, sotaque neutro, sem sotaque de Portugal (fale 'di', 'tchi' e 'dji' como no Brasil, vogais finais fechadas: 'dez di abril', 'novicentos'). Voz masculina grave, encorpada e envolvente, próxima do microfone, como quem conta uma história para uma pessoa só. Ritmo pausado (cerca de 150 palavras por minuto), dicção clara, nunca robótico e nunca com cara de anúncio. Respeite as reticências como pausas de suspense e as marcas <short pause> e <long pause>. Leia SOMENTE o texto fornecido, palavra por palavra, sem acrescentar nenhuma frase, saudação ou despedida. Datas e números por extenso, falados com calma. Siglas: URSS (u-érre-ésse-ésse), KGB (cá-gê-bê), ONU (Ô-nu). Nomes estrangeiros: Mikhail Gorbachev (mi-ka-ÍL gor-ba-TCHÓF), Boris Yeltsin (BÓ-ris IÉL-tsin), Leonid Brejnev (le-o-NÍD BRÉJ-nef), Iuri Andropov (Í-u-ri an-DRÓ-pof), Konstantin Chernenko (kons-tan-TÍN tcher-NÉN-ko), Lênin (LÊ-nin), Josef Stalin (JÓ-zef ISTÁ-lin), Nikita Khrushchev (ni-KÍ-ta khrus-TCHÓF), Holodomor (ro-lo-do-MÓR), Alexander Dubček (a-le-KSAN-der DÚB-tchek), Sputnik (ISPÚT-nik), Iuri Gagarin (Í-u-ri ga-GÁ-rin), Politburo (po-lit-BÚ-ro), Margaret Thatcher (MÁR-ga-ret TÉ-tcher), Gosplan (gos-PLÁN), perestroika (pe-res-TRÓI-ka), glasnost (GLÁS-nost), Chernobyl (tcher-NÓ-bil), Pripyat (PRÍ-piat), Mathias Rust (ma-TÍ-as RÚST), Reykjavik (RÊI-quia-vik), Ronald Reagan (RÔ-nald RÊI-gan), Solidariedade, Günter Schabowski (GÚN-ter xa-BÓF-ski), Leipzig (LÁIP-tsig), Bornholmer (BÓRN-rol-mer), Harald Jäger (RÁ-ralt IÉ-guer), Sinatra (si-NÁ-tra), My Way (MÁI UÊI), Václav Havel (VÁ-tslaf RÁ-vel), Nicolae Ceaușescu (ni-co-LÁ-e tchau-CHÉS-cu), Timișoara (ti-mi-CHUÁ-ra), László Tőkés (LÁS-lô TÊ-kêch), Securitate (se-cu-ri-TÁ-te), Nagorno-Karabakh (na-GÓR-no ka-ra-BÁKH), Tbilisi (tbi-LÍ-si), Vilnius (VÍL-nius), Eduard Shevardnadze (e-du-ÁRD che-var-NÁD-ze), Foros (FÓ-ros), Guennadi Ianaiev (gue-NÁ-di ia-NÁ-ief), Tchaikovsky (tchai-KÓF-ski), Dmitri Komar (DMÍ-tri KÔ-mar), Vladimir Usov (vla-DÍ-mir Ú-sof), Ilia Kritchevski (I-lia kri-TCHÉF-ski), Félix Dzerjinski (FÉ-liks dzer-JÍN-ski), Leonid Kravchuk (le-o-NÍD krav-TCHÚK), Stanislau Shushkevich (is-ta-nis-LÁU chuch-KIÉ-vitch), George Bush (DJÓRDJ BÚCH), Alma-Ata (ÁL-ma a-TÁ), Vladimir Putin (vla-DÍ-mir PÚ-tin).
+
+Este trecho: thriller político: tom tenso, ritmo de suspense, frases curtas; 'Ele está preso.' seco; o balé na TV com estranheza; 'As mãos de Ianaiev tremem.' devagar, quase sussurrado; Yeltsin no tanque com energia e coragem; os nomes dos três jovens lidos com respeito, devagar; 'Em três dias, eles acabaram com ela.' com peso.
+----- fim do style -----
+
+TEXTO DO BLOCO 14 (copie daqui, cerca de 232 palavras):
+===== BLOCO 14 =====
+Na madrugada do dia vinte e um, num túnel perto da Casa Branca, uma coluna de blindados tenta passar pelas barricadas. Na confusão, três jovens morrem. <short pause> Dmitri Komar... Vladimir Usov... e Ilia Kritchevski. <short pause>
+
+São as únicas mortes do golpe. E são o fim dele. Os soldados não vão atirar no próprio povo.
+
+Na manhã do dia vinte e um, as tropas começam a sair de Moscou. Alguns dos golpistas tentam fugir. Um deles tira a própria vida.
+
+Gorbachev volta para Moscou na madrugada seguinte, de avião, pálido, de suéter. Ele diz que o golpe fracassou porque o povo agora é diferente.
+
+E não é só o povo. O país também é outro. Os golpistas queriam salvar a União Soviética. <short pause> Em três dias, eles acabaram com ela. <short pause>
+
+Em Moscou, uma multidão derruba a estátua de Félix Dzerjinski, o fundador da polícia secreta, em frente ao prédio da KGB.
+
+No parlamento russo, na frente das câmeras, Yeltsin obriga Gorbachev a ler em voz alta a ata da reunião em que os ministros dele apoiaram o golpe. E depois assina, ali mesmo, o decreto que suspende o Partido Comunista na Rússia.
+
+Gorbachev ainda é presidente. <short pause> Mas o poder agora é de Yeltsin.
+
+Nas semanas seguintes, as repúblicas declaram independência uma atrás da outra. A Ucrânia, a Bielorrússia, a Moldávia, o Azerbaijão, o Uzbequistão, o Quirguistão. Em setembro, Moscou reconhece a independência dos três países bálticos.
+===== FIM DO BLOCO 14 =====
+
+
+----- STYLE DO BLOCO 15 (copie daqui) -----
+Narrador brasileiro de documentário histórico, português do Brasil, sotaque neutro, sem sotaque de Portugal (fale 'di', 'tchi' e 'dji' como no Brasil, vogais finais fechadas: 'dez di abril', 'novicentos'). Voz masculina grave, encorpada e envolvente, próxima do microfone, como quem conta uma história para uma pessoa só. Ritmo pausado (cerca de 150 palavras por minuto), dicção clara, nunca robótico e nunca com cara de anúncio. Respeite as reticências como pausas de suspense e as marcas <short pause> e <long pause>. Leia SOMENTE o texto fornecido, palavra por palavra, sem acrescentar nenhuma frase, saudação ou despedida. Datas e números por extenso, falados com calma. Siglas: URSS (u-érre-ésse-ésse), KGB (cá-gê-bê), ONU (Ô-nu). Nomes estrangeiros: Mikhail Gorbachev (mi-ka-ÍL gor-ba-TCHÓF), Boris Yeltsin (BÓ-ris IÉL-tsin), Leonid Brejnev (le-o-NÍD BRÉJ-nef), Iuri Andropov (Í-u-ri an-DRÓ-pof), Konstantin Chernenko (kons-tan-TÍN tcher-NÉN-ko), Lênin (LÊ-nin), Josef Stalin (JÓ-zef ISTÁ-lin), Nikita Khrushchev (ni-KÍ-ta khrus-TCHÓF), Holodomor (ro-lo-do-MÓR), Alexander Dubček (a-le-KSAN-der DÚB-tchek), Sputnik (ISPÚT-nik), Iuri Gagarin (Í-u-ri ga-GÁ-rin), Politburo (po-lit-BÚ-ro), Margaret Thatcher (MÁR-ga-ret TÉ-tcher), Gosplan (gos-PLÁN), perestroika (pe-res-TRÓI-ka), glasnost (GLÁS-nost), Chernobyl (tcher-NÓ-bil), Pripyat (PRÍ-piat), Mathias Rust (ma-TÍ-as RÚST), Reykjavik (RÊI-quia-vik), Ronald Reagan (RÔ-nald RÊI-gan), Solidariedade, Günter Schabowski (GÚN-ter xa-BÓF-ski), Leipzig (LÁIP-tsig), Bornholmer (BÓRN-rol-mer), Harald Jäger (RÁ-ralt IÉ-guer), Sinatra (si-NÁ-tra), My Way (MÁI UÊI), Václav Havel (VÁ-tslaf RÁ-vel), Nicolae Ceaușescu (ni-co-LÁ-e tchau-CHÉS-cu), Timișoara (ti-mi-CHUÁ-ra), László Tőkés (LÁS-lô TÊ-kêch), Securitate (se-cu-ri-TÁ-te), Nagorno-Karabakh (na-GÓR-no ka-ra-BÁKH), Tbilisi (tbi-LÍ-si), Vilnius (VÍL-nius), Eduard Shevardnadze (e-du-ÁRD che-var-NÁD-ze), Foros (FÓ-ros), Guennadi Ianaiev (gue-NÁ-di ia-NÁ-ief), Tchaikovsky (tchai-KÓF-ski), Dmitri Komar (DMÍ-tri KÔ-mar), Vladimir Usov (vla-DÍ-mir Ú-sof), Ilia Kritchevski (I-lia kri-TCHÉF-ski), Félix Dzerjinski (FÉ-liks dzer-JÍN-ski), Leonid Kravchuk (le-o-NÍD krav-TCHÚK), Stanislau Shushkevich (is-ta-nis-LÁU chuch-KIÉ-vitch), George Bush (DJÓRDJ BÚCH), Alma-Ata (ÁL-ma a-TÁ), Vladimir Putin (vla-DÍ-mir PÚ-tin).
+
+Este trecho: tom de despedida, solene e melancólico; a cena da cabana na floresta como uma conspiração tranquila; 'Gorbachev é um presidente sem país.' com peso; o discurso final de Gorbachev com respeito; 'No alto do Kremlin, a bandeira vermelha desce.' lento e baixo; a última frase do capítulo como um epitáfio.
+----- fim do style -----
+
+TEXTO DO BLOCO 15 (copie daqui, cerca de 312 palavras):
+===== BLOCO 15 =====
+Capítulo nove. O último Natal. <long pause>
+
+Primeiro de dezembro de mil novecentos e noventa e um.
+
+A Ucrânia, a segunda maior república, com mais de cinquenta milhões de pessoas, faz o seu próprio referendo. Mais de noventa por cento votam pela independência.
+
+Sem a Ucrânia, a União Soviética não faz mais sentido. <short pause> Nem para os russos. <short pause>
+
+Sete dias depois, em oito de dezembro, três homens se encontram numa cabana de caça, no meio de uma floresta na Bielorrússia, perto da fronteira com a Polônia. Boris Yeltsin, da Rússia. Leonid Kravchuk, da Ucrânia. Stanislau Shushkevich, da Bielorrússia.
+
+Exatamente os três países que, em mil novecentos e vinte e dois, tinham fundado a União Soviética.
+
+Eles assinam um documento que diz que a URSS deixa de existir. No lugar dela, criam uma associação frouxa de países, a Comunidade dos Estados Independentes.
+
+Depois, pegam o telefone. Shushkevich liga para Gorbachev. Quase ao mesmo tempo, Yeltsin liga para o presidente dos Estados Unidos, George Bush.
+
+Gorbachev fica furioso. Diz que três homens não podem dissolver um país inteiro.
+
+Mas ninguém mais está ouvindo. Em vinte e um de dezembro, em Alma-Ata, no Cazaquistão, onze das quinze repúblicas assinam o acordo.
+
+<short pause> Gorbachev é um presidente sem país. <long pause>
+
+E então chega o dia vinte e cinco de dezembro.
+
+Às sete da noite, ele aparece na televisão. Diz que deixa o cargo. Diz que o país tinha tudo, mas vivia muito pior que os países desenvolvidos. Que a sociedade estava sufocando. E que, apesar de tudo, o povo agora era livre.
+
+Ao terminar, Gorbachev assina o decreto que entrega o comando das armas nucleares. A maleta nuclear vai para Yeltsin.
+
+<short pause> No alto do Kremlin, a bandeira vermelha desce. <long pause>
+
+No dia seguinte, o parlamento soviético se reúne pela última vez e vota a própria dissolução.
+
+A União Soviética morre aos sessenta e nove anos. Sem guerra. <short pause> Sem invasão. <short pause> Quase sem tiros. <long pause>
+===== FIM DO BLOCO 15 =====
+
+
+----- STYLE DO BLOCO 16 (copie daqui) -----
+Narrador brasileiro de documentário histórico, português do Brasil, sotaque neutro, sem sotaque de Portugal (fale 'di', 'tchi' e 'dji' como no Brasil, vogais finais fechadas: 'dez di abril', 'novicentos'). Voz masculina grave, encorpada e envolvente, próxima do microfone, como quem conta uma história para uma pessoa só. Ritmo pausado (cerca de 150 palavras por minuto), dicção clara, nunca robótico e nunca com cara de anúncio. Respeite as reticências como pausas de suspense e as marcas <short pause> e <long pause>. Leia SOMENTE o texto fornecido, palavra por palavra, sem acrescentar nenhuma frase, saudação ou despedida. Datas e números por extenso, falados com calma. Siglas: URSS (u-érre-ésse-ésse), KGB (cá-gê-bê), ONU (Ô-nu). Nomes estrangeiros: Mikhail Gorbachev (mi-ka-ÍL gor-ba-TCHÓF), Boris Yeltsin (BÓ-ris IÉL-tsin), Leonid Brejnev (le-o-NÍD BRÉJ-nef), Iuri Andropov (Í-u-ri an-DRÓ-pof), Konstantin Chernenko (kons-tan-TÍN tcher-NÉN-ko), Lênin (LÊ-nin), Josef Stalin (JÓ-zef ISTÁ-lin), Nikita Khrushchev (ni-KÍ-ta khrus-TCHÓF), Holodomor (ro-lo-do-MÓR), Alexander Dubček (a-le-KSAN-der DÚB-tchek), Sputnik (ISPÚT-nik), Iuri Gagarin (Í-u-ri ga-GÁ-rin), Politburo (po-lit-BÚ-ro), Margaret Thatcher (MÁR-ga-ret TÉ-tcher), Gosplan (gos-PLÁN), perestroika (pe-res-TRÓI-ka), glasnost (GLÁS-nost), Chernobyl (tcher-NÓ-bil), Pripyat (PRÍ-piat), Mathias Rust (ma-TÍ-as RÚST), Reykjavik (RÊI-quia-vik), Ronald Reagan (RÔ-nald RÊI-gan), Solidariedade, Günter Schabowski (GÚN-ter xa-BÓF-ski), Leipzig (LÁIP-tsig), Bornholmer (BÓRN-rol-mer), Harald Jäger (RÁ-ralt IÉ-guer), Sinatra (si-NÁ-tra), My Way (MÁI UÊI), Václav Havel (VÁ-tslaf RÁ-vel), Nicolae Ceaușescu (ni-co-LÁ-e tchau-CHÉS-cu), Timișoara (ti-mi-CHUÁ-ra), László Tőkés (LÁS-lô TÊ-kêch), Securitate (se-cu-ri-TÁ-te), Nagorno-Karabakh (na-GÓR-no ka-ra-BÁKH), Tbilisi (tbi-LÍ-si), Vilnius (VÍL-nius), Eduard Shevardnadze (e-du-ÁRD che-var-NÁD-ze), Foros (FÓ-ros), Guennadi Ianaiev (gue-NÁ-di ia-NÁ-ief), Tchaikovsky (tchai-KÓF-ski), Dmitri Komar (DMÍ-tri KÔ-mar), Vladimir Usov (vla-DÍ-mir Ú-sof), Ilia Kritchevski (I-lia kri-TCHÉF-ski), Félix Dzerjinski (FÉ-liks dzer-JÍN-ski), Leonid Kravchuk (le-o-NÍD krav-TCHÚK), Stanislau Shushkevich (is-ta-nis-LÁU chuch-KIÉ-vitch), George Bush (DJÓRDJ BÚCH), Alma-Ata (ÁL-ma a-TÁ), Vladimir Putin (vla-DÍ-mir PÚ-tin).
+
+Este trecho: tom reflexivo e maduro, de fechamento de documentário; a lista dos quinze países em ritmo regular, sem pressa; a parte dos anos noventa mais grave; a resposta à pergunta 'o que matou a União Soviética?' em crescendo, cada causa com uma pequena pausa; 'E a casa veio abaixo.' baixo e definitivo; a volta à bandeira como a abertura, solene.
+----- fim do style -----
+
+TEXTO DO BLOCO 16 (copie daqui, cerca de 386 palavras):
+===== BLOCO 16 =====
+Epílogo. <long pause>
+
+No lugar de um país, surgem quinze. <short pause>
+
+Rússia, Ucrânia, Bielorrússia, Moldávia, Estônia, Letônia, Lituânia, Geórgia, Armênia, Azerbaijão, Cazaquistão, Uzbequistão, Turcomenistão, Quirguistão e Tajiquistão.
+
+Para muita gente, foi a liberdade. Os bálticos, os poloneses, os tchecos, os alemães do Leste nunca quiseram estar ali.
+
+Para outros, foi o começo de uma década terrível. Na Rússia dos anos noventa, os preços disparam, as economias de uma vida inteira viram pó em poucos meses, empresas do Estado são vendidas por quase nada a um pequeno grupo de homens que ficam bilionários. A expectativa de vida dos homens russos despenca.
+
+Milhões de russos acordam, de um dia para o outro, vivendo em outro país. E as fronteiras traçadas no papel, quando tudo era um país só, viram motivo de guerra até hoje.
+
+Em dois mil e cinco, o presidente da Rússia, Vladimir Putin, ex-agente da KGB, chamou o fim da União Soviética de a maior catástrofe geopolítica do século.
+
+Mikhail Gorbachev viveu até dois mil e vinte e dois. Morreu aos noventa e um anos. No Ocidente, ele é lembrado como o homem que acabou com a Guerra Fria sem disparar um tiro. Na Rússia, muita gente lembra dele como o homem que perdeu o país.
+
+Ele mesmo dizia que nunca quis acabar com a União Soviética. <short pause> Quis consertá-la. <long pause>
+
+Então, o que matou a União Soviética? <long pause>
+
+<short pause> Não foi uma guerra. Não foi uma bomba. Não foi um único homem. <short pause>
+
+Foi uma economia que não conseguia dar ao povo o básico. Foi o petróleo que despencou. Foi uma guerra sem fim no Afeganistão. Foi Chernobyu, que mostrou o tamanho da mentira. Foi a liberdade de falar, que chegou antes da comida nas prateleiras. Foram mais de cem povos que nunca escolheram estar juntos. E foi um golpe que, para salvar o país, acabou de matá-lo.
+
+<short pause> Gorbachev abriu a porta achando que ia arejar a casa.
+
+<short pause> E a casa veio abaixo. <long pause>
+
+Vinte e cinco de dezembro de mil novecentos e noventa e um. Moscou.
+
+No alto do Kremlin, a bandeira vermelha desce do mastro pela última vez. <long pause>
+
+Se você chegou até aqui, me conta nos comentários. Na sua opinião, qual foi o golpe final na União Soviética?
+
+E se você gosta de história contada assim, do começo ao fim, se inscreve no canal. O próximo vídeo já está sendo preparado.
+
+---
+===== FIM DO BLOCO 16 =====

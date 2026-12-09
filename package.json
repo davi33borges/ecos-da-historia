@@ -1,0 +1,41 @@
+{
+  "name": "videos-3d",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts Video3D out/video.mp4",
+    "render:vertical": "remotion render src/index.ts Video3DVertical out/video-vertical.mp4",
+    "narrar": "node scripts/narrar.mjs roteiro.txt",
+    "video": "npm run narrar && npm run render",
+    "narrar:azure": "node scripts/narrar-azure.mjs",
+    "juntar": "node scripts/juntar-audios.mjs",
+    "render:roma": "remotion render src/index.ts Roma out/roma.mp4"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/captions": "^4.0.545",
+    "@remotion/cli": "^4.0.545",
+    "@remotion/google-fonts": "^4.0.545",
+    "@remotion/install-whisper-cpp": "^4.0.545",
+    "@remotion/media-utils": "^4.0.545",
+    "@remotion/three": "^4.0.545",
+    "microsoft-cognitiveservices-speech-sdk": "^1.53.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.545",
+    "three": "^0.187.0",
+    "undici": "^8.12.4"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "typescript": "^7.0.2"
+  }
+}

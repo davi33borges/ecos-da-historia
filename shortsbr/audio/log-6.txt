@@ -1,0 +1,25 @@
+    0.1 min  25 de abril de 1984, Brasília.
+    0.2 min  Depois de 20 anos de ditadura, o Congresso vai decidir se o povo pode 
+    0.2 min  A proposta se chama Emenda Dante de Oliveira.
+    0.3 min  E, nos meses antes, o país inteiro foi as ruas por ela.
+    0.4 min  Na Candelária, no Rio, cerca de 1 milhão de pessoas.
+    0.4 min  No Anhangabaú, em São Paulo, mais de 1 milhão.
+    0.4 min  Todo mundo de amarelo.
+    0.5 min  Diretas já.
+    0.5 min  Mas a Emenda precisa de dois terços da Câmara, 320 votos.
+    0.6 min  No dia, o governo decreta medidas de emergência em Brasília.
+    0.7 min  Tropas nas ruas, rádios e TVs proibidas de transmitir ao vivo.
+    0.7 min  A votação vara à noite.
+    0.7 min  O resultado sai de madrugada.
+    0.8 min  298 votos a favor.
+    0.8 min  65 contra.
+    0.8 min  Faltaram 22.
+    0.9 min  E o detalhe que mais dói.
+    1.0 min  113 deputados simplesmente não apareceram.
+    1.0 min  Não votaram nem sim, nem não.
+    1.0 min  A Emenda caiu.
+    1.1 min  O presidente seguinte foi escolhido de novo, de forma indireta, sem o 
+    1.2 min  Mas aquela multidão amarela já tinha mudado o país.
+    1.2 min  A ditadura acabou no ano seguinte.
+    1.3 min  E o voto direto para o presidente voltou na constituição de 1988.
+ok: shortsbr/audio/whisper-6.json (182 palavras, 76s)

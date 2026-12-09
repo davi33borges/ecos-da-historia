@@ -1,0 +1,45 @@
+    0.1 min  Capítulo 1, O Imperador Que Foi Embora
+    0.1 min  1822
+    0.2 min  O Brasil é independente, e Dom Pedro I tem 24 anos.
+    0.2 min  Ele é popular, impulsivo e gosta de mandar.
+    0.3 min  No ano seguinte, uma assembleia se reúne para escrever a primeira Cons
+    0.4 min  mas os deputados querem limitar o poder do Imperador.
+    0.4 min  Dom Pedro não gosta.
+    0.5 min  Manda o exército cercar o prédio, fecha a assembleia e prende alguns d
+    0.6 min  Em 1824, ele mesmo entrega ao país uma Constituição pronta.
+    0.7 min  Nela existe um quarto poder, acima dos outros três.
+    0.7 min  O poder moderador.
+    0.9 min  Com ele, o Imperador pode dissolver a Câmara, escolher ministros e sen
+    0.9 min  Na prática, quem manda é ele.
+    0.9 min  Em Pernambuco, a reação vem rápido.
+    1.0 min  Rebeldes de várias províncias do Nordeste proclamam uma república sepa
+    1.1 min  a Confederação do Equador.
+    1.1 min  O governo esmaga o movimento.
+    1.2 min  Um dos líderes, um padre chamado Frecaneca, é condenado à forca.
+    1.2 min  Mas nenhum carrasco aceita enforcá-lo.
+    1.3 min  No fim, ele é afusilado.
+    1.3 min  E os problemas continuam.
+    1.4 min  No Sul, o Brasil entra em guerra por uma província chamada cisplatina.
+    1.4 min  A guerra é cara, impopular e termina mal.
+    1.5 min  A cisplatina vira um país independente.
+    1.5 min  O Uruguai.
+    1.6 min  Em casa, a vida do Imperador também é um escândalo público.
+    1.6 min  Ele mantém por anos uma amante famosa do Mitila de Castro,
+    1.7 min  a quem dá título de nobreza e casa perto do palácio.
+    1.8 min  A Imperatriz Leopoldina, aquela que tinha ajudado na independência,
+    1.8 min  morre em 1826, humilhada e doente.
+    1.9 min  E Dom Pedro continua de olho em Portugal.
+    2.0 min  Quando o pai dele morre, ele chega a ser aclamado rei de Portugal
+    2.0 min  e passa a coroa para a filha, ainda criança.
+    2.1 min  Para muitos brasileiros, ele parece mais preocupado com Lisboa do que 
+    2.1 min  7 de abril de 1831.
+    2.2 min  Depois de dias de protestos e brigas de rua no rio,
+    2.2 min  a tropa se junta ao povo contra o Imperador.
+    2.3 min  De madrugada, Dom Pedro assina um papel.
+    2.4 min  Abdica do trono em favor do filho.
+    2.4 min  O filho se chama Pedro, como o pai, e tem 5 anos de idade.
+    2.5 min  Dom Pedro primeiro volta para a Europa,
+    2.6 min  luta uma guerra contra o próprio irmão pelo trono de Portugal e vence.
+    2.6 min  Mas morre pouco depois, de tuberculose, aos 35 anos.
+    2.7 min  O menino que ficou no Brasil nunca mais vê o pai.
+ok: brasil2/audio/whisper-2.json (376 palavras, 170s)

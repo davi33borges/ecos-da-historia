@@ -1,0 +1,49 @@
+    0.1 min  Nas cidades, a República também é dura com os pobres.
+    0.1 min  No Rio de Janeiro, o governo quer uma capital moderna, como Paris.
+    0.2 min  Derruba cortiços inteiros, abre avenidas largas e empurra os moradores
+    0.3 min  Em 1904, o médico Oswaldo Cruz começa uma campanha de vacinação obriga
+    0.4 min  A gente entra ou nas casas sem explicar nada.
+    0.4 min  Na cidade explode.
+    0.5 min  Por uma semana, há barricadas, bondes queimados e tiros nas ruas.
+    0.5 min  É a revolta da vacina.
+    0.6 min  Em 1910, outra revolta.
+    0.6 min  Desta vez, no mar.
+    0.7 min  Na marinha, os marinheiros, na maioria negros e pobres, ainda eram cas
+    0.8 min  como no tempo da escravidão.
+    0.8 min  Depois de um marinheiro receber 250 chibatadas, eles se revoltam.
+    0.9 min  Tomam os navios de guerra mais modernos do país e apontam os canhões p
+    1.0 min  O líder é um marinheiro gaúcho, João Cândido, que é imprensa apelida d
+    1.1 min  O governo promete acabar com a chibata e dar anistia.
+    1.1 min  Os marinheiros se entregam.
+    1.2 min  Poucos dias depois, a anistia é esquecida.
+    1.3 min  Muitos são presos, mortos ou mandados para a Amazônia.
+    1.3 min  João Cândido sobrevive, mas é expulso da marinha e morre pobre.
+    1.4 min  No sul, entre o Paraná e Santa Catarina, a história de canudos se repe
+    1.5 min  Na região do contestado, camponeses expulsos das terras por uma ferrov
+    1.6 min  madeireiras seguem líderes religiosos, os monges.
+    1.7 min  O exército passa quatro anos combatendo e usa até aviões pela primeira
+    1.7 min  Enquanto isso, o Brasil muda de cara.
+    1.8 min  Chegam milhões de imigrantes, italianos, portugueses, espanhóis, alemã
+    1.9 min  Em 1908, atraca em Santos o navio Caçato Maru com os primeiros imigran
+    2.0 min  Nas cidades, nascem fábricas.
+    2.1 min  E com elas, operários, sindicatos, greves.
+    2.1 min  Em 1917, uma greve geral para São Paulo inteira.
+    2.3 min  Em 1922, cem anos depois da independência, um grupo de artistas e escr
+    2.3 min  de apresentações no Teatro Municipal de São Paulo.
+    2.4 min  Poemas, pinturas e músicas que não pareciam com nada que o público con
+    2.4 min  São vaiados.
+    2.5 min  Mas a semana de arte moderna muda a cultura brasileira, que passa a ol
+    2.6 min  país em vez de copiar a Europa.
+    2.6 min  No mesmo ano, a insatisfação chega aos quartéis.
+    2.7 min  No Rio, um pequeno grupo de soldados do Forte de Copacabana se revolta
+    2.8 min  para enfrentar sozinho as tropas do governo.
+    2.8 min  Quase todos morrem.
+    2.8 min  Ficaram conhecidos como os 18 do Forte.
+    2.9 min  É o começo do tenentismo.
+    3.0 min  Jovens oficiais, os tenentes, se revoltam outras vezes contra o govern
+    3.1 min  Uma coluna de rebeldes, comandada por Luís Carlos Prestes, atravessa o
+    3.1 min  e a cavalo por mais de dois anos, sem ser derrotada.
+    3.2 min  E em 1929, a Bolsa de Nova York quebra.
+    3.2 min  O mundo para de comprar café.
+    3.3 min  O preço despenca e a República do Café com Leite fica sem chão.
+ok: brasil2/audio/whisper-11.json (462 palavras, 182s)

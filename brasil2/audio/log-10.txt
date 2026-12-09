@@ -1,0 +1,29 @@
+    0.0 min  Capítulo 7 – A República dos Coronéis
+    0.2 min  A República começa com uma promessa de mudança, mas nos primeiros anos
+    0.3 min  Deodoro fecha o Congresso e acaba renunciando. O vice, Floriano Peixot
+    0.4 min  tanta dureza que ganha o apelido de Marechal de Ferro. Em 1893, a mari
+    0.5 min  passa meses bombardeando a capital a partir da Bahia. Ao mesmo tempo, 
+    0.6 min  Sul, explode uma guerra civil tão violenta que os prisioneiros eram mo
+    0.7 min  degolados. Floriano vence às duas. Depois, o poder passa para o civis,
+    0.8 min  fazendeiros de São Paulo e de Minas Gerais. Os dois estados mais ricos
+    0.9 min  presidência, ficou conhecido como a política do café com leite. E como
+    1.0 min  ganham as eleições? O voto não era secreto, mulheres não votavam. Quem
+    1.0 min  não sabia ler também não. E no interior, quem mandava era o coronel, o
+    1.1 min  poderoso da região. O eleitor votava na frente de todo o mundo, em que
+    1.2 min  mandava. Era o voto de cabresto. E quando isso não bastava, as atas er
+    1.3 min  simplesmente falsificadas. E quem ficava fora desse arranjo? A maior p
+    1.4 min  país. No sertão da Bahia, nos anos de 1890, um
+    1.5 min  milhares de seguidores num arraial à beira de um rio, Canudos. Eram se
+    1.6 min  ex-escravizados, indígenas, gente que fugia da seca e dos coronéis. Lá
+    1.7 min  plantavam, rezavam e dividiam o que tinham. Em pouco tempo, Canudos ti
+    1.8 min  casas. Para os fazendeiros e para a igreja, aquilo era perigoso. Para 
+    1.9 min  jornais do rio, Canudos virou um ninho de imunarquistas e inimigos da
+    2.0 min  República, o que não era verdade. O governo manda uma expedição milita
+    2.1 min  derrotada. Manda outra. Derrotada. A terceira, comandada por um corone
+    2.2 min  também é destruída. E o comandante é morto. A quarta expedição tem mil
+    2.3 min  de soldados e canhões. Em outubro de 1897, Canudos cai. As casas são
+    2.4 min  queimadas. Muitos prisioneiros, mesmo depois de se renderem, são
+    2.5 min  degolados. Um jornalista que acompanhou a guerra, Euclides da
+    2.6 min  Cunha, escreveu depois um livro sobre ela, Os Sertões. Ele chamou aqui
+    2.6 min  crime.
+ok: brasil2/audio/whisper-10.json (358 palavras, 139s)

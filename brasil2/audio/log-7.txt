@@ -1,0 +1,28 @@
+    0.0 min  Capítulo 5 O Fim da Escravidão
+    0.1 min  O fim não veio de uma vez, veio devagar, tão devagar que parecia de pr
+    0.2 min  Em 1871, o governo aprova a lei do ventre livre.
+    0.3 min  A partir dela, os filhos de mulheres escravizadas nascem livres.
+    0.4 min  Mas o senhor podia ficar com a criança e usar o trabalho dela até os 2
+    0.5 min  Em 1885, vem a lei dos sexagenários.
+    0.5 min  Liberta quem tem mais de 60 anos.
+    0.6 min  Pouquíssimas pessoas escravizadas chegavam a essa idade.
+    0.6 min  E mesmo essas ainda tinham que trabalhar mais alguns anos para o senho
+    0.7 min  Enquanto o governo andava devagar, outros brasileiros andavam depressa
+    0.8 min  Um deles tinha uma história difícil de acreditar.
+    0.9 min  Luiz Gama nasceu livre, em Salvador, filho de uma africana liberta.
+    0.9 min  Aos 10 anos, foi vendido como escravo pelo próprio pai para pagar dívi
+    1.0 min  Foi levado para São Paulo, aprendeu a ler já adolescente.
+    1.1 min  Conseguiu provar que tinha nascido livre e virou advogado sem diploma 
+    1.2 min  Usando as próprias leis do império, conseguiu a liberdade de centenas 
+    1.2 min  Havia outros.
+    1.3 min  André Rebolsas, engenheiro negro, amigo do imperador.
+    1.3 min  José do Patrocínio, jornalista, filho de uma mulher escravizada.
+    1.4 min  Joaquim Nabuco, político de família rica que fazia discursos contra a 
+    1.4 min  no Parlamento.
+    1.5 min  E havia gente comum.
+    1.6 min  No Ceará, os jangadeiros do Porto de Fortaleza se recusam a levar pess
+    1.6 min  os navios que as venderiam para o Sul.
+    1.7 min  O líder deles, Francisco José do Nascimento, ficou conhecido como Drag
+    1.8 min  Em 1884, o Ceará liberta todas as pessoas escravizadas da província, q
+    1.8 min  do resto do país.
+ok: brasil2/audio/whisper-7.json (262 palavras, 97s)

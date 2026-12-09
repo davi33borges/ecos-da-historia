@@ -1,0 +1,22 @@
+    0.1 min  O quadro mais famoso da independência mostra um príncipe num cavalo, d
+    0.1 min  cercado de soldados de uniforme de gala.
+    0.2 min  Só que quase nada ali aconteceu desse jeito.
+    0.3 min  7 de setembro de 1822, Dom Pedro está voltando de Santos para São Paul
+    0.4 min  Segundo uma testemunha, ele passa o dia com dor de barriga, parando vá
+    0.4 min  E não está num cavalo de raça.
+    0.5 min  Para subir a serra, viaja numa mula.
+    0.6 min  Perto de um riacho chamado Ipiranga, chegam dois mensageiros com carta
+    0.6 min  Lisboa quer tirar os poderes dele e mandá-lo de volta para Portugal.
+    0.7 min  A esposa, Leopoldina, e o ministro José Bonifácio pedem que ele rompa 
+    0.7 min  Dom Pedro lê as cartas.
+    0.8 min  Arranca do chapéu o laço com as cores de Portugal.
+    0.8 min  E declara o Brasil separado.
+    0.9 min  As testemunhas não concordam nem nas palavras exatas.
+    0.9 min  A frase que ficou foi, independência ou morte.
+    1.0 min  E o quadro.
+    1.1 min  Foi pintado por Pedro Américo 66 anos depois, em 1888.
+    1.2 min  O pintor não estava lá e trocou a mula por um cavalo de propósito, por
+    1.2 min  precisava de um cavalo.
+    1.3 min  No fim, a imagem que o Brasil guardou da própria independência foi inv
+    1.3 min  depois.
+ok: shortsbr/audio/whisper-2.json (198 palavras, 78s)

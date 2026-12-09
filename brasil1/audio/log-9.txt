@@ -1,0 +1,56 @@
+    0.0 min  Capítulo 8 O rei que fugiu para o Brasil
+    0.2 min  Novembro de 1807 Lisboa As tropas de Napoleão marcham em direção
+    0.2 min  à capital de Portugal.
+    0.2 min  O imperador francês tinha dado uma ordem.
+    0.3 min  Portugal precisava fechar os portos aos ingleses.
+    0.3 min  Portugal não obedeceu.
+    0.3 min  Quem governa o reino é o príncipe regente Dom João.
+    0.4 min  A mãe dele, a rainha Dona Maria I, estava doente, considerada louca.
+    0.5 min  E Dom João toma uma decisão que nenhum rei europeu tinha tomado antes.
+    0.6 min  Em vez de ficar e lutar ou de se render, ele leva o governo para a col
+    0.7 min  No dia 29 de Novembro, uma frota portuguesa protegida pela marinha ing
+    0.7 min  tédio.
+    0.8 min  Leva a família real, ministros, nobres, criados, documentos e o tesour
+    0.8 min  Milhares de pessoas.
+    0.8 min  As tropas francesas entram em Lisboa logo depois.
+    0.9 min  Em janeiro de 1808, a corte chega a Salvador.
+    1.0 min  E ali, Dom João assina a primeira grande mudança, a abertura dos porto
+    1.1 min  Depois de três séculos, o Brasil pode fazer comércio direto com outras
+    1.1 min  e não só com Portugal.
+    1.1 min  Na prática, principalmente com a Inglaterra.
+    1.2 min  Em março, a corte chega ao Rio de Janeiro.
+    1.2 min  A cidade não estava pronta para receber tanta gente.
+    1.3 min  Para alojar os nobres, o governo manda marcar casas da cidade com duas
+    1.4 min  PR, de príncipe regente.
+    1.4 min  Os donos tinham que sair.
+    1.4 min  E o povo logo traduziu as letras de outro jeito.
+    1.5 min  Ponha-se na rua.
+    1.5 min  Mas o Rio muda de pressa.
+    1.6 min  Em poucos anos ganha uma imprensa, o primeiro banco do Brasil, o Jardi
+    1.6 min  escolas de medicina, uma biblioteca, um teatro,
+    1.7 min  chegam artistas e cientistas estrangeiros.
+    1.7 min  Em 1816, desembarca um grupo de artistas franceses.
+    1.8 min  Um deles, Jean-Baptiste de Bre, passa 15 anos no Rio desenhando tudo.
+    1.9 min  A corte, as ruas, os vendedores.
+    1.9 min  E a violência da escravidão.
+    2.0 min  Muito do que a gente imagina do Brasil daquela época vem dos desenhos 
+    2.1 min  A cidade colonial vira a sede de um império espalhado pelo mundo.
+    2.1 min  Don João passa a morar num palácio na Quinta da Boa Vista, o Passo de 
+    2.2 min  O mesmo prédio que, 200 anos depois, seria o Museu Nacional.
+    2.3 min  Em 1815, o Brasil deixa oficialmente de ser colônia.
+    2.3 min  Vira um reino, unido a Portugal.
+    2.5 min  E em 1818, depois da morte da rainha, Don João é aclamado no Rio de Ja
+    2.5 min  Don João VI.
+    2.6 min  Pela primeira vez, um rei europeu é aclamado nas Américas.
+    2.6 min  Mas nem todo mundo está satisfeito.
+    2.7 min  Em 1817, Pernambuco se revolta, entre outras coisas, contra os imposto
+    2.8 min  Os rebeldes proclamam uma república, que dura uns dois meses, até ser 
+    2.9 min  E em Portugal, a raiva é ainda maior.
+    3.0 min  Napoleão já tinha sido derrotado há via anos, e o rei continuava no Br
+    3.0 min  Portugal se sentia a Colônia da Colônia.
+    3.1 min  Em 1820, estoura uma revolução na cidade do Porto.
+    3.2 min  Os revoltosos exigem a volta do rei, e muitos querem que o Brasil volt
+    3.3 min  Em abril de 1821, Don João VI embarca de volta para Lisboa.
+    3.4 min  Antes de partir, segundo a tradição, ele diz ao filho mais velho, que 
+    3.5 min  Se o Brasil tiver que se separar, que seja com você, e não com um dess
+ok: brasil1/audio/whisper-9.json (540 palavras, 594s)

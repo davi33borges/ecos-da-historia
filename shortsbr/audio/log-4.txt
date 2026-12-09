@@ -1,0 +1,14 @@
+    0.1 min  15 de novembro de 1889. A República do Brasil foi proclamada por um ho
+    0.2 min  Oficiais republicanos preparam um golpe contra o império, mas precisam
+    0.3 min  para liderar as tropas e escolhem o militar mais respeitado do país, o
+    0.5 min  Fonseca. O problema? Deodoro era amigo do imperador. Ele tem 62 anos e
+    0.6 min  doente, com falta de ar. Então, os conspiradores espalham um boato. O 
+    0.7 min  Deodoro. Na madrugada, ele se levanta, monta no cavalo e vai até o qua
+    0.8 min  centro do rio. Lá, derruba o chefe do governo, o visconde de Ouro Pret
+    0.9 min  relatos, ainda não fala em República, quer só trocar o Ministério. Aí 
+    1.0 min  boato. O imperador ia chamar para o governo Gaspar Silveira Martins, u
+    1.1 min  Deodoro. Os dois contam, tinham disputado o amor da mesma mulher. E De
+    1.2 min  Dois dias depois, o imperador e a família embarcam de madrugada para o
+    1.3 min  O Brasil virou república, por causa de dois boatos e de uma rivalidade
+    1.4 min  Um jornalista escreveu que o povo assistiu a tudo bestializado.
+ok: shortsbr/audio/whisper-4.json (203 palavras, 81s)

@@ -1,0 +1,33 @@
+    0.1 min  Sarney toma posse num país quebrado, com uma inflação de mais de 200% 
+    0.2 min  Em fevereiro de 1986, o governo lança o plano cruzado.
+    0.2 min  Muda a moeda e congela todos os preços.
+    0.3 min  No começo é uma euforia.
+    0.3 min  Gente comum vira fiscal do Sarney e fecha supermercados que remarcam o
+    0.4 min  Mas os produtos começam a assumir das prateleiras.
+    0.5 min  Logo depois da eleição de novembro, o plano desmorona.
+    0.5 min  A inflação volta ainda maior.
+    0.5 min  Mesmo assim, o país muda.
+    0.6 min  Em 1985, os analfabetos ganham o direito de votar.
+    0.7 min  Os partidos proibidos voltam à legalidade.
+    0.7 min  A censura acaba.
+    0.7 min  Primeiro de fevereiro de 1987.
+    0.8 min  Em Brasília começa a assembleia nacional constituinte.
+    0.9 min  559 deputados e senadores, eleitos pelo povo, vão escrever uma constit
+    1.0 min  E pela primeira vez, a população pode mandar propostas.
+    1.1 min  Mais de 100 emendas populares chegam ao Congresso com mais de 12 milhõ
+    1.2 min  Indígenas, trabalhadores rurais, mulheres, pessoas com deficiência, mo
+    1.2 min  todos ocupam os corredores.
+    1.3 min  5 de outubro de 1988.
+    1.4 min  O presidente da constituinte, Ulisses Guimarães, um deputado de 72 ano
+    1.4 min  a ditadura inteira na oposição, levanta o livro diante do plenário.
+    1.5 min  Ele achama de Constituição cidadã e diz que tem ódio e nojo à ditadura
+    1.6 min  A Constituição de 1988 diz que o presidente será eleito pelo voto dire
+    1.7 min  Jovens de 16 anos e analfabetos podem votar.
+    1.7 min  Tortura passa a ser crime inafiançável.
+    1.8 min  Racismo também.
+    1.8 min  Cria um sistema único de saúde, público e para todos.
+    1.9 min  Garante aos povos indígenas o direito às terras que ocupam.
+    1.9 min  Proíbe a censura.
+    2.1 min  No ano seguinte, em 1989, pela primeira vez em 29 anos, os brasileiros
+    2.1 min  escolher o presidente.
+ok: brasil3/audio/whisper-15.json (275 palavras, 127s)

@@ -1,0 +1,30 @@
+    0.1 min  Jango promete as reformas de base, reforma agrária, para dividir as gr
+    0.2 min  reforma urbana, reforma do ensino, voto para os analfabetos.
+    0.2 min  Para uns era justiça, para outros era o comunismo chegando.
+    0.3 min  Era a guerra fria e fazia só cinco anos da revolução em Cuba.
+    0.4 min  13 de março de 1964, em frente à Central do Brasil no Rio, Jango faz u
+    0.5 min  para cerca de 200 mil pessoas.
+    0.5 min  Anuncia a desapropriação de terras e a estatização de refinarias.
+    0.6 min  Seis dias depois, a resposta vem de São Paulo.
+    0.7 min  Centenas de milhares de pessoas, muitas delas católicas e da classe mé
+    0.7 min  centro da cidade contra o comunismo e contra o governo.
+    0.8 min  É a marcha da família com Deus pela liberdade.
+    0.8 min  No fim do mês, marinheiros se rebelam no Rio.
+    0.9 min  Jango não os pune.
+    0.9 min  Para muitos oficiais, a hierarquia militar estava sendo quebrada.
+    1.0 min  E nos bastidores, a conspiração já estava pronta.
+    1.1 min  Empresários, políticos, oficiais e o governo dos Estados Unidos,
+    1.1 min  que tinha navios prontos para apoiar o golpe, se fosse preciso.
+    1.2 min  31 de março de 1964, o general Olímpio Morão Filho
+    1.2 min  sai de juiz de fora com suas tropas, rumo ao Rio.
+    1.3 min  Se o nome parece familiar, não é à toa.
+    1.4 min  Em 1937, foi ele quem escreveu o falso plano Cohen,
+    1.4 min  que serviu de desculpa para a ditadura de Vargas.
+    1.4 min  Quase ninguém resiste.
+    1.5 min  Na madrugada de 2 de abril, com Jango ainda no Brasil,
+    1.6 min  o presidente do Senado declara que o cargo de presidente está vago.
+    1.6 min  Jango vai para o exílio no Uruguai, e nunca mais volta vivo ao país.
+    1.7 min  Muitos dos que apoiaram o golpe achavam que os militares iam arrumar a
+    1.7 min  e devolver o poder em pouco tempo.
+    1.8 min  Eles ficariam 21 anos.
+ok: brasil3/audio/whisper-6.json (285 palavras, 121s)

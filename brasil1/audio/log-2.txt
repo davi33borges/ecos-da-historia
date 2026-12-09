@@ -1,0 +1,49 @@
+    0.1 min  No litoral, outros povos deixaram uma marca diferente.
+    0.2 min  Durante milhares de anos, eles comeram mariscos, ostras e peixes, e fo
+    0.2 min  no mesmo lugar.
+    0.2 min  Com o tempo, esses montes viraram morros.
+    0.3 min  São sambaquis.
+    0.4 min  Alguns têm mais de 30 metros de altura, como um prédio de dez andares 
+    0.4 min  Dentro deles, os arqueólogos encontram ferramentas, fogueiras e sepult
+    0.5 min  Não era só lixo.
+    0.5 min  Era também um lugar onde os mortos eram enterrados.
+    0.6 min  No norte, na ilha de Marajó, na fós do Amazonas, floresceu uma das cul
+    0.6 min  da América do Sul.
+    0.8 min  Entre os anos 400 e 1400, o povo marajoara construiu aterros enormes p
+    0.8 min  cheias e fez uma cerâmica pintada que até hoje impressiona.
+    0.9 min  Urnas funerárias, vasos e estatuetas cobertos de desenhos geométricos.
+    1.0 min  E a própria floresta amazônica guarda uma surpresa.
+    1.1 min  Durante muito tempo, se achou que ela era uma mata entocada, quase vaz
+    1.2 min  Mas nas últimas décadas, quando o desmatamento derrubou as árvores no 
+    1.3 min  desenhos gigantes, valas em forma de círculos e quadrados perfeitos, c
+    1.4 min  Já foram encontrados mais de 400 desses geoglifos, feitos há centenas 
+    1.4 min  de anos.
+    1.5 min  Em vários pontos da Amazônia, os arqueólogos também acham a chamada te
+    1.6 min  escuro e fértil criado por povos que misturavam carvão, restos de comi
+    1.6 min  durante séculos.
+    1.7 min  Não era uma floresta vazia, era uma floresta cultivada.
+    1.8 min  No Alto Xingu, no Mato Grosso, os arqueólogos encontraram ainda outra 
+    1.9 min  de aldeias grandes, cercadas por valas, ligadas umas às outras por est
+    1.9 min  com pontes e praças.
+    2.0 min  Elas foram ocupadas séculos antes da chegada dos europeus, e os descen
+    2.0 min  como os cuicuros, vivem lá até hoje.
+    2.1 min  Quando os europeus chegaram, viviam no território que hoje é o Brasil,
+    2.1 min  pessoas.
+    2.2 min  Ninguém sabe o número exato.
+    2.2 min  As estimativas vão de 2 a mais de 5 milhões.
+    2.3 min  Eles formavam centenas de povos diferentes, falando centenas de língua
+    2.4 min  No litoral, a maioria era de povos tupis, como os tupinambás.
+    2.5 min  Viviam em aldeias de grandes casas compridas, plantavam mandioca, pesc
+    2.5 min  com os vizinhos.
+    2.6 min  Para os grupos que não falavam tupi, os portugueses usavam uma palavra
+    2.6 min  um apelido, tapuyas.
+    2.7 min  Os tupinambás eram temidos pelos inimigos por um ritual.
+    2.8 min  Em certas guerras, os prisioneiros eram mortos numa grande cerimônia e
+    2.8 min  era comida.
+    2.9 min  Não era fome, era uma forma de vingança e de honrar a coragem do inimi
+    3.0 min  A gente conhece esse ritual em parte por causa de um alemão chamado Ha
+    3.0 min  foi capturado pelos tupinambás e escapou e escreveu um livro contando 
+    3.1 min  Esses povos não chamavam a terra de Brasil.
+    3.1 min  Esse nome ainda não existia.
+    3.2 min  E no ano de 1500, no horizonte do mar, apareceram as velas.
+ok: brasil1/audio/whisper-2.json (466 palavras, 255s)

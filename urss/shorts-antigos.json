@@ -1,0 +1,182 @@
+[
+ {
+  "id": "roma-anibal",
+  "video": "videos/2026-11-18 - A História de Roma em 8 Minutos - Ascensão e Queda/A História de Roma em 8 Minutos - Ascensão e Queda.mp4",
+  "captions": "public/captions.json",
+  "tag": "ROMA · 216 a.C.",
+  "titulo": "Aníbal atravessou os ALPES com elefantes",
+  "ini": "Ano 218 a.C.",
+  "fim": "Mas quase nunca perde guerras.",
+  "fix": {}
+ },
+ {
+  "id": "roma-cesar",
+  "video": "videos/2026-11-18 - A História de Roma em 8 Minutos - Ascensão e Queda/A História de Roma em 8 Minutos - Ascensão e Queda.mp4",
+  "captions": "public/captions.json",
+  "tag": "ROMA · 44 a.C.",
+  "titulo": "César NUNCA disse \"até tu, Brutus\"",
+  "ini": "O mais ambicioso deles se chama",
+  "fim": "Conseguiram exatamente o contrário.",
+  "fix": {
+   "Galha": "Gália"
+  }
+ },
+ {
+  "id": "roma-nuncacaiu",
+  "video": "videos/2026-11-18 - A História de Roma em 8 Minutos - Ascensão e Queda/A História de Roma em 8 Minutos - Ascensão e Queda.mp4",
+  "captions": "public/captions.json",
+  "tag": "ROMA · 476",
+  "titulo": "Roma nunca caiu de verdade",
+  "ini": "E em 476, o chefe germânico",
+  "fim": "você ainda vive dentro dela",
+  "fix": {
+   "Julho César": "Júlio César",
+   "Augustulo,": "Augústulo,"
+  }
+ },
+ {
+  "id": "stal-ratos",
+  "video": "videos/2026-11-20 - Stalingrado - a batalha que quebrou Hitler/Stalingrado - a batalha que quebrou Hitler.mp4",
+  "captions": "public/stalingrado/captions.json",
+  "tag": "STALINGRADO · 1942",
+  "titulo": "A \"guerra de ratos\" de Stalingrado",
+  "ini": "Quem defende o centro da cidade",
+  "fim": "direto para a batalha.",
+  "fix": {
+   "Chukhov": "Chuikov",
+   "Chukhov,": "Chuikov,",
+   "paz.": "pás.",
+   "Chukhov.": "Chuikov."
+  }
+ },
+ {
+  "id": "stal-pavlov",
+  "video": "videos/2026-11-20 - Stalingrado - a batalha que quebrou Hitler/Stalingrado - a batalha que quebrou Hitler.mp4",
+  "captions": "public/stalingrado/captions.json",
+  "tag": "STALINGRADO · 1942",
+  "titulo": "O prédio que resistiu 2 MESES",
+  "ini": "Em setembro, um pequeno grupo",
+  "fim": "a guerra também se luta com histórias.",
+  "fix": {}
+ },
+ {
+  "id": "stal-paulus",
+  "video": "videos/2026-11-20 - Stalingrado - a batalha que quebrou Hitler/Stalingrado - a batalha que quebrou Hitler.mp4",
+  "captions": "public/stalingrado/captions.json",
+  "tag": "STALINGRADO · 1943",
+  "titulo": "Hitler promoveu o general para ele MORRER",
+  "ini": "Em janeiro, os soviéticos oferecem a rendição.",
+  "fim": "Alguns apenas em 1955.",
+  "fix": {
+   "Paulos": "Paulus",
+   "encolha": "encolhe a",
+   "se amontou a um": "se amontoam"
+  }
+ },
+ {
+  "id": "diad-fantasma",
+  "video": "videos/2026-11-26 - Dia D - as primeiras 24 horas/Dia D - as primeiras 24 horas.mp4",
+  "captions": "public/diad/captions.json",
+  "tag": "DIA D · 1944",
+  "titulo": "O exército FALSO que enganou Hitler",
+  "ini": "Os aliados decidem que a melhor arma",
+  "fim": "A Normandia seria só uma distração.",
+  "fix": {
+   "Tanks": "Tanques",
+   "Calé,": "Calais,",
+   "fortitude.": "Fortitude.",
+   "alimenta a Berlim": "alimenta Berlim"
+  }
+ },
+ {
+  "id": "diad-bilhete",
+  "video": "videos/2026-11-26 - Dia D - as primeiras 24 horas/Dia D - as primeiras 24 horas.mp4",
+  "captions": "public/diad/captions.json",
+  "tag": "DIA D · 1944",
+  "titulo": "O bilhete que Eisenhower nunca leu",
+  "ini": "A data escolhida é 5 de junho.",
+  "fim": "E o Rommel viaja para casa.",
+  "fix": {
+   "Se perder em essa": "Se perderem essa"
+  }
+ },
+ {
+  "id": "diad-grilo",
+  "video": "videos/2026-11-26 - Dia D - as primeiras 24 horas/Dia D - as primeiras 24 horas.mp4",
+  "captions": "public/diad/captions.json",
+  "tag": "DIA D · 1944",
+  "titulo": "O BRINQUEDO que salvou paraquedistas",
+  "ini": "Noite de 5 para 6 de junho.",
+  "fim": "enquanto a batalha acontece lá embaixo.",
+  "fix": {
+   "Núvens,": "Nuvens,",
+   "anti -aéreo,": "antiaéreo,",
+   "Saint -Méé -Église,": "Sainte-Mère-Église,"
+  }
+ },
+ {
+  "id": "tit-avisos",
+  "video": "videos/2026-11-30 - O Titanic - o que realmente afundou o navio/O Titanic - o que realmente afundou o navio.mp4",
+  "captions": "public/titanic/captions.json",
+  "tag": "TITANIC · 1912",
+  "titulo": "O aviso que NUNCA chegou à ponte",
+  "ini": "Jack Phillips está atolado de mensagens",
+  "fim": "desliga o rádio e vai dormir.",
+  "fix": {
+   "em prudência,": "imprudência,",
+   "olhos, não a lua.": "olhos: não há lua.",
+   "sexto": "cesto"
+  }
+ },
+ {
+  "id": "tit-botes",
+  "video": "videos/2026-11-30 - O Titanic - o que realmente afundou o navio/O Titanic - o que realmente afundou o navio.mp4",
+  "captions": "public/titanic/captions.json",
+  "tag": "TITANIC · 1912",
+  "titulo": "Por que os botes do Titanic saíram VAZIOS",
+  "ini": "Agora, a regra antiga vira uma tragédia.",
+  "fim": "num labirinto de corredores e escadas.",
+  "fix": {
+   "de jeito diferentes.": "de jeitos diferentes.",
+   "Murdock": "Murdoch"
+  }
+ },
+ {
+  "id": "tit-foguetes",
+  "video": "videos/2026-11-30 - O Titanic - o que realmente afundou o navio/O Titanic - o que realmente afundou o navio.mp4",
+  "captions": "public/titanic/captions.json",
+  "tag": "TITANIC · 1912",
+  "titulo": "O navio que viu os foguetes e NÃO veio",
+  "ini": "Enquanto isso, no horizonte, os oficiais",
+  "fim": "são motivo de debate.",
+  "fix": {
+   "vêm": "veem",
+   "Califórnia,": "Californian,",
+   "Califórnia": "Californian",
+   "Vigia": "vigia",
+   "A visão é um capitão,": "Avisam o capitão,"
+  }
+ },
+ {
+  "id": "tit-final",
+  "video": "videos/2026-11-30 - O Titanic - o que realmente afundou o navio/O Titanic - o que realmente afundou o navio.mp4",
+  "captions": "public/titanic/captions.json",
+  "tag": "TITANIC · 1912",
+  "titulo": "Os últimos minutos do Titanic",
+  "ini": "Perto das duas da manhã",
+  "fim": "O Titanic desaparece.",
+  "fix": {
+   "d 'água.": "d'água.",
+   "calmar": "acalmar",
+   "Bright.": "Bride.",
+   "por ser.": "por si.",
+   "passam à noite": "passam a noite",
+   "poupa": "popa",
+   "Nalfragio": "naufrágio",
+   "Aprou a fundo a primeiro.": "A proa afunda primeiro.",
+   "por céu.": "pro céu.",
+   "22h20": "2h20",
+   "manhã,": "manhã"
+  }
+ }
+]

@@ -1,0 +1,36 @@
+    0.0 min  Capítulo 2, O País Sem Rei
+    0.2 min  Um menino de 5 anos não governa ninguém, então, até ele crescer, o Bra
+    0.3 min  por regentes, políticos escolhidos para mandar no lugar do imperador, 
+    0.4 min  E são quase 10 anos em que o país parece que vai se desmanchar.
+    0.4 min  No Pará, em 1835, explode a Cabanagem.
+    0.6 min  Indígenas, negros e mestizos pobres que moravam em Cabanas na beira do
+    0.6 min  A repressão é brutal.
+    0.7 min  Estima-se que dezenas de milhares de pessoas morreram, talvez um terço
+    0.7 min  da província.
+    0.8 min  Na Bahia, a Sabinada, no Maranhão, a Balaiada, e no Rio Grande do Sul,
+    0.9 min  longa de todas, a Farroupilha.
+    1.0 min  Os grandes criadores de gado gaúchos, irritados com os impostos sobre 
+    1.0 min  república separada.
+    1.0 min  A guerra dura 10 anos.
+    1.1 min  Do lado dos rebeldes, luta até um italiano que depois ficaria famoso n
+    1.2 min  Garibaldi, ao lado de uma brasileira de Santa Catarina, Anitta.
+    1.3 min  E em Salvador, numa madrugada de janeiro de 1835, acontece uma revolta
+    1.3 min  de todas.
+    1.4 min  Centenas de africanos escravizados e libertos, a maioria muçulmanos, s
+    1.5 min  Eles eram chamados de malez.
+    1.5 min  Muitos sabiam ler e escrever em árabe, e tinham planejado tudo em segr
+    1.6 min  A revolta é derrotada em poucas horas, mas assusta tanto os senhores d
+    1.7 min  que, por anos, africanos em Salvador passam a ser vigiados, revistados
+    1.8 min  Para apagar esses incêndios, o governo cria uma guarda nacional e mand
+    1.9 min  pras províncias, muitas vezes comandadas por um militar que vai aparec
+    1.9 min  nesta história.
+    2.0 min  Luiz Alves de Lima e Silva, o futuro duque de Caxias.
+    2.0 min  Ele derrota a balaiada e, anos depois, negocia o fim da farrupilha.
+    2.1 min  Mas, enquanto isso, os políticos do Rio chegam a uma conclusão.
+    2.2 min  Pro país não se partir, era preciso um imperador de novo.
+    2.3 min  E o único que existia era um adolescente.
+    2.4 min  Em 1840, o Parlamento faz uma manobra que a lei não previa.
+    2.4 min  Declara que Pedro, com 14 anos, já é maior de idade.
+    2.5 min  É o chamado golpe da maioridade.
+    2.6 min  No ano seguinte, aos 15 anos, ele é coroado Dom Pedro II.
+ok: brasil2/audio/whisper-3.json (360 palavras, 140s)

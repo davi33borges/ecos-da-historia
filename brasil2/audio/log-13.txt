@@ -1,0 +1,25 @@
+    0.1 min  10 de novembro de 1937. Vargas fecha o Congresso, cancela as eleições 
+    0.2 min  escrita sem ninguém votar. Começa o Estado Novo. Uma ditadura.
+    0.3 min  Os partidos são proibidos. Jornais, rádios, livros e até músicas de ca
+    0.4 min  censura. Oppositores são presos e torturados. Numa cerimônia no Rio, a
+    0.5 min  estados são queimadas em público, para mostrar que agora só existe um 
+    0.6 min  central. E um departamento de propaganda espalha a imagem
+    0.7 min  de Vargas como o pai dos pobres. E é aí que a história fica complicada
+    0.8 min  mesma ditadura cria o salário mínimo e a justiça do trabalho, e garant
+    0.9 min  e jornada de oito horas. Em 1943, tudo isso é reunido na CLT, a Consol
+    1.0 min  Leis do Trabalho. Pela primeira vez, milhões de trabalhadores das cida
+    1.0 min  direitos garantidos por lei. Mas os sindicatos ficam presos ao governo
+    1.1 min  greve vira crime. Lá fora, começa a Segunda Guerra Mundial. Por alguns
+    1.2 min  Vargas negocia com os dois lados, até conseguidos Estados Unidos dinhe
+    1.3 min  construir a primeira grande siderúrgica do país, em volta redonda. Em 
+    1.4 min  1942, submarinos alemães afundam vários navios brasileiros na costa da
+    1.5 min  Bahia e de Sergipe, centenas de pessoas morrem. O povo vai às ruas e o
+    1.6 min  declara a guerra ao eixo. Em 1944, mais de 25 mil soldados brasileiros
+    1.7 min  Itália. É a força expedicionária brasileira. No inverno, na neve, eles
+    1.7 min  tomam o morro que os americanos não tinham conseguido tomar. Monte Cas
+    1.9 min  quase 500 brasileiros morrem na Itália. E aí aparece a contradição. O
+    2.0 min  Brasil manda soldados para lutar contra ditaduras na Europa, sendo ele
+    2.1 min  ditadura. Quando os soldados voltam em 1945, a pergunta está em todo l
+    2.2 min  29 de outubro de 1945. Os generais cercam o palácio. E Getúlio Vargas,
+    2.3 min  chegado com tropas, sai do mesmo jeito. Deposto pelo exército.
+ok: brasil2/audio/whisper-13.json (315 palavras, 118s)

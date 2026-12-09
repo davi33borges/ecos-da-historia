@@ -1,0 +1,45 @@
+    0.1 min  Capítulo 3 – O Império do Café
+    0.1 min  O novo imperador é quase o contrário do pai.
+    0.2 min  Tímido, sério, estudioso, leu o tempo todo, aprendi várias línguas,
+    0.3 min  gosta de astronomia, de fotografia, de ciência.
+    0.3 min  Conta-se que, numa exposição nos Estados Unidos,
+    0.4 min  foi um dos primeiros a experimentar o telefone.
+    0.5 min  Casa-se com uma princesa italiana, Teresa Cristina.
+    0.5 min  E vai governar o Brasil por quase 50 anos.
+    0.6 min  O Brasil que ele governa vive de uma planta, o café.
+    0.7 min  A partir dos anos de 1830, o café vira o principal produto que o Brasi
+    0.8 min  As plantações sobem pelos morros do Vale do Paraíba, entre o Rio e São
+    0.8 min  Os fazendeiros ficam tão ricos que ganham títulos de inobresa.
+    0.9 min  Virão barões, os barões do café.
+    1.0 min  E quem planta, cole e carrega esse café?
+    1.0 min  Pessoas escravizadas.
+    1.1 min  Desde 1831, existe uma lei que proibia trazer africanos escravizados p
+    1.1 min  mas ninguém cumpria.
+    1.2 min  Era uma lei, como se dizia na época, só para inglês ver.
+    1.2 min  Nas duas décadas seguintes, centenas de milhares de africanos
+    1.3 min  chegam ilegalmente, desembarcados em praias descondidas, longe da fisc
+    1.4 min  Quem pressiona de verdade é a Inglaterra.
+    1.5 min  A Marinha Britânica passa a perseguir e a fundar navios negreiros, até
+    1.6 min  Em 1850, o governo sede e aprova a lei Eusebio de Queiroz.
+    1.6 min  Dessa vez, o tráfico acaba de fato.
+    1.7 min  Mas, duas semanas depois, saiu outra lei, muito menos lembrada.
+    1.7 min  A lei de terras.
+    1.8 min  A partir dela, terra no Brasil só pode ser conseguida comprando.
+    1.8 min  Quem não tem dinheiro, não tem terra.
+    1.9 min  Isso vai pesar décadas depois, quando centenas de milhares de pessoas
+    1.9 min  forem libertadas sem nada nas mãos.
+    2.0 min  Com o fim do tráfico, os fazendeiros começam a procurar outros trabalh
+    2.1 min  Logo, começam a chegar os primeiros imigrantes europeus.
+    2.2 min  O dinheiro que antes ia para o tráfico procura outro destino
+    2.2 min  e aparece um empresário que parecia de outro século,
+    2.3 min  Irineu Evangelista de Souza, o barão de Mauá.
+    2.3 min  Ele monta estaleiros, bancos, fábricas
+    2.4 min  e constrói a primeira ferrovia do Brasil, em 1854.
+    2.5 min  Mas, num país de fazendeiros e escravizados, quase ninguém acompanha.
+    2.5 min  Anos depois, Mauá vai a falência.
+    2.6 min  O imperador viaja, recebe cientistas, financia artistas.
+    2.7 min  O rio ganha iluminação a gás, mais ferrovias, o telégrafo.
+    2.7 min  Por fora, o império parece um país moderno.
+    2.8 min  Mas a base de tudo continua sendo a mesma.
+    2.9 min  E é nesse momento que o Brasil entra numa guerra que ninguém imaginava
+ok: brasil2/audio/whisper-4.json (403 palavras, 168s)

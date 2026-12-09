@@ -1,0 +1,14 @@
+    0.1 min  30 de abril de 1981, Rio de Janeiro. No rio Centro, um show pelo dia d
+    0.3 min  Muitos jovens, artistas contrários à ditadura. No estacionamento, um c
+    0.4 min  Dentro dele, dois militares do exército, a paisana, um sargento e um c
+    0.5 min  Pouco depois das 9 da noite, uma bomba explode dentro do carro, no col
+    0.6 min  O sargento Guilherme do Rosário morre na hora. O capitão Wilson Machad
+    0.6 min  Outra bomba explode perto da casa de força que levava energia ao pavil
+    0.7 min  Se a luz tivesse apagado no meio do show, com milhares de pessoas no e
+    0.8 min  Segundo as investigações, feitas anos depois, o plano era culpar grupo
+    0.9 min  Mas a bomba explodiu antes, nas mãos de quem ia usá-la.
+    1.0 min  Mesmo assim, o inquérito militar daquele ano concluiu que os dois eram
+    1.1 min  Só muito depois, novas investigações apontaram o contrário. A bomba er
+    1.2 min  Meses depois, o general Goberi, um dos homens mais poderosos do govern
+    1.3 min  E o regime nunca mais conseguiu esconder de onde vinham as bombas.
+ok: shortsbr/audio/whisper-5.json (205 palavras, 82s)

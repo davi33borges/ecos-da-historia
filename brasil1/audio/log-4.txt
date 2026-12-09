@@ -1,0 +1,54 @@
+    0.0 min  Capítulo 3 – A Terra Dividida
+    0.2 min  Durante 30 anos, o Brasil é um litoral enorme e quase sem portugueses.
+    0.2 min  E outros europeus percebem.
+    0.3 min  Navios franceses começam a aparecer na costa para carregar pal Brasil 
+    0.3 min  fazendo aliança com os povos indígenas.
+    0.4 min  Alguns europeus também ficam por aqui, por acaso.
+    0.5 min  Um náufrago português chamado Diogo Álvares vai parar na Bahia e é aco
+    0.6 min  Ganha deles o apelido de Caramuru e se casa com a filha de um chefe, P
+    0.7 min  Em São Paulo, outro português, João Ramalho, vive entre os indígenas e
+    0.7 min  do Cacique Tibirissá.
+    0.8 min  Esses homens viram intérpretes e pontes entre os dois mundos, e os fil
+    0.8 min  estão entre os primeiros brasileiros.
+    0.9 min  Portugal reage.
+    1.0 min  Em 1530, manda uma expedição comandada por Martinha Afonso de Souza pa
+    1.0 min  os franceses e ocupar a terra.
+    1.1 min  Dois anos depois, ele funda São Vicente, no litoral do que hoje é São 
+    1.1 min  É a primeira vila do Brasil.
+    1.2 min  Mas o rei não tem dinheiro para colonizar sozinho um território desse 
+    1.2 min  A solução é dividir.
+    1.3 min  Em 1534, o litoral é cortado em faixas enormes, de leste a oeste, as c
+    1.4 min  Cada uma entregue a um nobre, o donatário, que tem que ocupar, protege
+    1.5 min  a terra com o próprio dinheiro.
+    1.5 min  Em troca, a capitania passa de pai para filho.
+    1.6 min  Quase todas fracassam.
+    1.6 min  Alguns donatários nem chegam a vir ao Brasil.
+    1.7 min  Outros perdem tudo em naufrágeos ou em guerras com os indígenas.
+    1.7 min  Só duas prosperam de verdade.
+    1.8 min  São Vicente, no Sul, e Pernambuco, no Nordeste.
+    1.9 min  Então, em 1549, o rei muda de ideia e manda um governador para comanda
+    2.0 min  Tomé de Souza chega a Bahia com cerca de mil pessoas e funda uma cidad
+    2.0 min  Salvador.
+    2.1 min  Por mais de 200 anos, Salvador vai ser a capital do Brasil.
+    2.2 min  Com Tomé de Souza chegam também os primeiros padres jesuítas, liderado
+    2.3 min  Eles veem para converter os indígenas ao catolicismo.
+    2.4 min  Reunem aldeias inteiras em povoados, ensinam a doutrina, aprendem as l
+    2.5 min  Em 1554, os jesuítas Nobriga e José de Ancheeta fundam um colégio no a
+    2.5 min  Em volta dele, vai nascer a cidade de São Paulo.
+    2.6 min  Os franceses ainda não desistiram.
+    2.7 min  Em 1555, um almirante chamado Villeganyon se instala numa ilha da Bahi
+    2.7 min  e cria uma colônia, a França Antártica.
+    2.8 min  Os portugueses levam anos para expulsá-los.
+    2.9 min  Em 1565, Stácio de Sa funda uma nova cidade na entrada da Bahia para g
+    2.9 min  o Rio de Janeiro.
+    3.0 min  Mas nesses mesmos anos, acontece uma tragédia silenciosa.
+    3.1 min  Os europeus trouxeram doenças que nunca tinham existido na América.
+    3.1 min  Variula, sarampo, gripe.
+    3.2 min  Os povos indígenas não tinham nenhuma defesa contra elas.
+    3.3 min  Nos anos 60 do século XVI, uma epidemia de variula mata dezenas de mil
+    3.3 min  na Bahia.
+    3.3 min  As aldeias se esvaziam.
+    3.4 min  Junto com as doenças, vieram a guerra e a escravidão.
+    3.5 min  Ao longo dos séculos seguintes, a população indígena vai cair de milhõ
+    3.5 min  centenas de milhares.
+ok: brasil1/audio/whisper-4.json (504 palavras, 292s)

@@ -1,0 +1,25 @@
+    0.1 min  7 de abril de 1831, Rio de Janeiro.
+    0.2 min  Dom Pedro I, o Homem da Independência, abdica do trono e volta para a 
+    0.2 min  E deixa para trás o herdeiro, um menino de cinco anos.
+    0.2 min  Pedro de Alcântara.
+    0.3 min  A mãe já tinha morrido.
+    0.3 min  Agora, o pai vai embora.
+    0.4 min  Ele cresce no palácio cercado de professores, estudando do amanhecer a
+    0.5 min  Pela Constituição, só poderia governar aos 18 anos.
+    0.5 min  Até lá, o Brasil fica nas mãos de regentes.
+    0.5 min  E esses anos são um caos.
+    0.6 min  Revoltas explodem pelo país.
+    0.7 min  A Cabanagem no Pará, a Sabinada na Bahia, a Balaiada no Maranhão, a Fa
+    0.7 min  Muita gente teme que o Brasil se partem pedaços.
+    0.8 min  Então, em 1840, políticos liberais têm uma ideia.
+    0.9 min  Esse menino assumisse antes da hora.
+    0.9 min  Perguntam a ele se quer governar.
+    0.9 min  E, segundo a tradição, ele responde.
+    1.0 min  Quero já.
+    1.0 min  23 de julho de 1840.
+    1.1 min  O Parlamento declara a maioridade de Pedro.
+    1.1 min  Ele tem 14 anos.
+    1.2 min  Um ano depois, é coroado Dom Pedro II, Imperador do Brasil.
+    1.3 min  O menino, que ficou sozinho aos cinco anos, governou o país por quase 
+    1.3 min  Até ser derrubado, já velho, em 1889.
+ok: shortsbr/audio/whisper-3.json (189 palavras, 80s)

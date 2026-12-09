@@ -1,0 +1,20 @@
+    0.0 min  1978
+    0.1 min  No ABC Paulista, o cinturão das fábricas de automóveis em volta de São
+    0.3 min  param. É a primeira grande greve em dez anos. No ano seguinte, as asse
+    0.3 min  de milhares de operários num estádio de futebol. O líder delas é um me
+    0.4 min  nordestino chamado Luiz Inácio da Siowa, o Lula.
+    0.6 min  No primeiro dia de 1979, o AI-5 deixa de valer. Assume o quinto e últi
+    0.7 min  Em agosto, o Congresso aprova a lei da Anistia. Presos políticos são s
+    0.8 min  voltam. Nos aeroportos, famílias se reencontram depois de 15 anos. Mas
+    0.9 min  Ela também perdoa aos agentes do Estado que tinham torturado e matado.
+    1.0 min  por esses crimes. No fim do ano, a arena e o MDB acabam, e novos parti
+    1.1 min  Mas a linha dura não desiste. Bancas que vendem jornais de oposição sã
+    1.2 min  explodem em jornais e na sede da ordem dos advogados, onde uma secretá
+    1.3 min  de 1981. No rio Centro, no rio, milhares de jovens assistem a um show 
+    1.4 min  em homenagem ao dia do trabalho. No estacionamento, uma bomba explode 
+    1.5 min  de um sargento do exército. Ele morre. O capitão ao lado fica gravamen
+    1.6 min  para o show. E o inquérito militar conclui que os dois tinham sido vít
+    1.8 min  E a economia afunda. A dívida externa explode. A inflação passa de 100
+    1.9 min  ao ano. Em 1982, pela primeira vez desde 1965, o povo vota direto para
+    2.0 min  ganha nos estados mais ricos do país.
+ok: brasil3/audio/whisper-13.json (280 palavras, 127s)

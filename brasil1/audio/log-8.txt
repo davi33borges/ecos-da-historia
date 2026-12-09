@@ -1,0 +1,42 @@
+    0.0 min  Capítulo 7 – Os Rebeldes
+    0.2 min  No fim do século XVIII, o ouro de Minas começa a acabar, mas Portugal 
+    0.2 min  os mineiros estão escondendo o ouro, e o governo prepara a derrama, um
+    0.3 min  impostos atrasados de uma vez só.
+    0.4 min  Em Vila Rica, um grupo de homens ricos e cultos começa a se reunir em 
+    0.5 min  Poetas, padres, militares, donos de Minas, eles leram sobre a independ
+    0.5 min  Unidos, que tinha acabado de acontecer, e planejam fazer algo parecido
+    0.6 min  No dia da derrama, se revoltar e criar uma república em Minas.
+    0.7 min  O mais animado do grupo não é rico.
+    0.8 min  É um alféris, um oficial de patente baixa, que também tinha prática em
+    0.8 min  Por isso, o apelido Tiradentes, o nome dele é Joaquim José da Silva Xa
+    0.9 min  O plano nunca sai do papel.
+    1.0 min  Em 1789, um dos envolvidos, Joaquim Silvério dos Reis, que devia muito
+    1.0 min  denuncia todo mundo ao governador.
+    1.1 min  Em troca, ganha o perdão das suas dívidas.
+    1.1 min  Os conspiradores são presos.
+    1.2 min  O processo dura quase três anos.
+    1.2 min  O poeta Claudio Manuel da Costa aparece morto na prisão.
+    1.3 min  O poeta Thomas Antônio Gonzaga é mandado para a África.
+    1.4 min  Vários são condenados à morte, mas a rainha troca a pena da maioria po
+    1.4 min  Só um não é perdoado, o de patente mais baixa, o que tinha assumido a 
+    1.6 min  No dia 21 de abril, de 1792, Tiradentes é enforcado no Rio de Janeiro.
+    1.6 min  O corpo é cortado em pedaços, que são expostos pelo caminho até Minas.
+    1.7 min  A cabeça fica num poste em Vila Rica, para que ninguém mais pensasse e
+    1.8 min  E aqui vai um detalhe que a escola quase nunca conta.
+    1.8 min  Você conhece o rosto de Tiradentes.
+    1.9 min  Barbalonga, cabelo comprido, parecido com as imagens de Jesus Cristo.
+    2.0 min  Esse rosto foi criado muito depois, quando a República precisava de um
+    2.0 min  Não existe nenhum retrato dele feito em vida.
+    2.1 min  Ninguém sabe como ele era.
+    2.1 min  E o dia da morte dele, 21 de abril, virou feriado nacional.
+    2.2 min  Poucos anos depois, em 1798, outra revolta é planejada.
+    2.3 min  Desta vez, em Salvador.
+    2.3 min  A conjuração baiana.
+    2.4 min  Papéis aparecem colados nos muros da cidade.
+    2.4 min  Pedem uma República, igualdade entre as pessoas e o fim da escravidão.
+    2.5 min  Desta vez, os rebeldes não são ricos.
+    2.6 min  São alfajates, soldados, artesãos, a maioria negros e mulados.
+    2.6 min  A punição é ainda mais dura.
+    2.7 min  Quatro deles são enforcados em praça pública em Salvador.
+    2.8 min  Lucas Dantas, Manuel Faustino, Luiz Gonzaga das Virgens e João de Deus
+ok: brasil1/audio/whisper-8.json (415 palavras, 216s)

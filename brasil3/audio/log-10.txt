@@ -1,0 +1,24 @@
+    0.1 min  Entre 1968 e 1973, a economia do Brasil cresce, em média, mais de 10% 
+    0.2 min  O governo chama isso de milagre brasileiro.
+    0.3 min  Com dinheiro emprestado de fora, o governo constrói obras enormes.
+    0.4 min  A Ponte Rio Niterói, a Rodovia Transamazônica, que devia cortar a flor
+    0.4 min  hidrelétricas, usinas, aeroportos.
+    0.5 min  A classe média compra o primeiro carro, a televisão, o apartamento.
+    0.7 min  E em junho de 1970, no México, a seleção de Pelé, Tostão, Gerson, Jair
+    0.7 min  vira tricampeão do mundo.
+    0.8 min  É a primeira copa transmitida ao vivo pela televisão para o país.
+    0.8 min  O governo usa a vitória na propaganda.
+    0.9 min  Nos carros, um adesivo disse, Brasil ame-o ou deixe-o.
+    1.0 min  Mas o milagre tinha um lado que não aparecia na propaganda.
+    1.0 min  O salário mínimo perde valor, e os sindicatos não podem fazer greve.
+    1.1 min  A riqueza cresce, mas fica concentrada no alto.
+    1.2 min  O ministro da fazenda, Delfineto, costuma ser lembrado por uma ideia.
+    1.2 min  Era preciso primeiro fazer o bolo crescer, para depois dividir.
+    1.3 min  Na década do milagre, o Brasil se torna um dos países mais desiguais d
+    1.4 min  E a transamazônica nunca ficou pronta como prometido.
+    1.4 min  Grande parte dela continua de terra até hoje.
+    1.6 min  Em outubro de 1973, os países árabes cortam a venda de petróleo e o pr
+    1.6 min  O Brasil importava a maior parte do petróleo que usava.
+    1.6 min  O milagre acaba.
+    1.7 min  E a conta dos empréstimos continua lá, crescendo.
+ok: brasil3/audio/whisper-10.json (234 palavras, 122s)

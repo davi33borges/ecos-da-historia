@@ -1,0 +1,200 @@
+<title>Painel de Narração</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap">
+<style>
+/* Layout: uma coluna de blocos numerados, cabeçalho fixo com o progresso; o bloco seguinte a gravar fica em destaque. */
+:root {
+  --bg: #f6f3ee; --card: #fffdf9; --fg: #241d16; --muted: #7a6c5c; --line: #e4dccf;
+  --accent: #9c2a22; --accent-fg: #fff8f0; --gold: #b08a43; --ok: #2f7a4a; --ok-bg: #e7f2ea;
+  --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --sans: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #17130f; --card: #211b16; --fg: #f1e8da; --muted: #a8998a; --line: #3a3129;
+  --accent: #d0574c; --accent-fg: #1a0f0c; --gold: #d4ad62; --ok: #6cc58e; --ok-bg: #1e3326; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #17130f; --card: #211b16; --fg: #f1e8da; --muted: #a8998a; --line: #3a3129;
+  --accent: #d0574c; --accent-fg: #1a0f0c; --gold: #d4ad62; --ok: #6cc58e; --ok-bg: #1e3326; color-scheme: dark }
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--fg); font-family: var(--sans); font-size: 15px; line-height: 1.5; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg) }
+.wrap { max-width: 860px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0 48px }
+header { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); padding-block: 18px 14px; display: grid; gap: 10px }
+.eyebrow { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); font-weight: 600 }
+h1 { font-family: var(--serif); font-weight: 700; font-size: clamp(26px, 5vw, 36px); line-height: 1.05; margin: 0; text-wrap: balance }
+.row { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center }
+select { font: inherit; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--fg) }
+.prog { flex: 1 1 220px; min-width: 0; display: grid; gap: 4px }
+.prog-txt { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums }
+.prog-txt b { color: var(--fg) }
+.bar { height: 8px; border-radius: 99px; background: var(--line); overflow: hidden }
+.bar i { display: block; height: 100%; width: 0; background: var(--ok); transition: width .3s }
+.btn { font: inherit; font-size: 14px; font-weight: 600; border-radius: 8px; padding: 8px 14px; cursor: pointer; border: 1px solid var(--line); background: var(--card); color: var(--fg); white-space: nowrap }
+.btn:hover { border-color: var(--gold) }
+.btn:focus-visible, input:focus-visible, summary:focus-visible, select:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px }
+.btn.pri { background: var(--accent); color: var(--accent-fg); border-color: var(--accent) }
+.btn.feito { background: var(--ok-bg); color: var(--ok); border-color: var(--ok) }
+.dica { font-size: 13px; color: var(--muted); margin: 0 }
+.dica b { color: var(--fg) }
+.status { font-size: 12px; color: var(--muted) }
+ol { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 12px }
+.bloco { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; scroll-margin-top: 170px }
+.bloco.atual { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) }
+.bloco.ok { opacity: .62 }
+.num { font-family: var(--serif); font-weight: 700; font-size: 40px; line-height: 1; color: var(--gold); font-variant-numeric: tabular-nums; min-width: 1.4em; text-align: center }
+.bloco.ok .num { color: var(--ok) }
+.corpo { min-width: 0; display: grid; gap: 10px }
+.cab { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline }
+.cap { font-weight: 600 }
+.meta { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums }
+.selo { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; font-weight: 700; color: var(--accent) }
+.bloco.ok .selo { color: var(--ok) }
+.acoes { display: flex; flex-wrap: wrap; gap: 8px; align-items: center }
+.chk { display: inline-flex; gap: 8px; align-items: center; font-weight: 600; font-size: 14px; cursor: pointer; margin-left: auto; padding: 6px 4px }
+.chk input { width: 20px; height: 20px; accent-color: var(--ok); cursor: pointer }
+details summary { cursor: pointer; font-size: 13px; color: var(--muted) }
+pre { white-space: pre-wrap; word-break: break-word; font-family: var(--mono); font-size: 12.5px; line-height: 1.55; background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; margin: 8px 0 0; max-height: 340px; overflow: auto }
+pre .tag { color: var(--accent) }
+.toast { position: fixed; left: 50%; bottom: calc(20px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); background: var(--fg); color: var(--bg); padding: 8px 16px; border-radius: 99px; font-size: 14px; font-weight: 600; opacity: 0; pointer-events: none; transition: opacity .2s }
+.toast.on { opacity: 1 }
+textarea.fallback { position: fixed; left: -9999px; top: 0 }
+@media (max-width: 520px) { .chk { margin-left: 0 } .num { font-size: 30px } }
+@media (prefers-reduced-motion: reduce) { .bar i, .toast { transition: none } }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Ecos da História · narração no AI Studio</div>
+    <h1 id="titulo">Painel de Narração</h1>
+    <div class="row">
+      <select id="video" aria-label="Vídeo" hidden></select>
+      <div class="prog">
+        <div class="prog-txt" id="progTxt"></div>
+        <div class="bar"><i id="barra"></i></div>
+      </div>
+      <button class="btn pri" id="irProximo" type="button">Ir para o próximo</button>
+    </div>
+    <p class="dica">Speaker <b>Charon</b>. Em cada bloco: cole o <b>style</b>, cole a <b>narração</b>, gere, ouça até o fim e baixe. Se a voz inventar uma frase ou ler uma marca em voz alta, gere de novo. <span class="status" id="status"></span></p>
+  </header>
+  <ol id="lista"></ol>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const VIDEOS = /*DADOS*/[];
+let atual = VIDEOS[0];
+let feitos = {};            // { "1": true, ... } do vídeo atual
+let db = null, unsub = null, gravando = Promise.resolve();
+const $ = (id) => document.getElementById(id);
+
+function chaveLocal(slug) { return "narracao-feitos-" + slug; }
+function lerLocal(slug) { try { return JSON.parse(localStorage.getItem(chaveLocal(slug)) || "{}"); } catch { return {}; } }
+function gravarLocal(slug, v) { try { localStorage.setItem(chaveLocal(slug), JSON.stringify(v)); } catch {} }
+
+function toast(msg) {
+  const t = $("toast"); t.textContent = msg; t.classList.add("on");
+  clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove("on"), 1600);
+}
+
+function copiar(texto, rotulo, botao) {
+  const ok = () => { toast(rotulo + " copiado"); botao.classList.add("feito"); setTimeout(() => botao.classList.remove("feito"), 1800); };
+  const reserva = () => {
+    const ta = document.createElement("textarea"); ta.className = "fallback"; ta.value = texto;
+    document.body.appendChild(ta); ta.select();
+    let deu = false; try { deu = document.execCommand("copy"); } catch {}
+    ta.remove();
+    deu ? ok() : toast("Não deu para copiar. Abra o texto e copie à mão.");
+  };
+  try { navigator.clipboard.writeText(texto).then(ok, reserva); } catch { reserva(); }
+}
+
+function realce(txt) {
+  const esc = txt.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  return esc.replace(/&lt;\/?[a-z ]+&gt;/g, (m) => '<span class="tag">' + m + "</span>");
+}
+
+function proximo() { return atual.blocos.find((b) => !feitos[b.n]); }
+
+function render() {
+  $("titulo").textContent = atual.titulo;
+  const total = atual.blocos.length, n = atual.blocos.filter((b) => feitos[b.n]).length;
+  const prox = proximo();
+  $("progTxt").innerHTML = "";
+  const b = document.createElement("b"); b.textContent = n + " de " + total;
+  $("progTxt").append(b, document.createTextNode(n === total ? " blocos narrados. Tudo pronto: pode me avisar!" : " blocos narrados" + (prox ? " · próximo: bloco " + prox.n : "")));
+  $("barra").style.width = (100 * n / total) + "%";
+  $("irProximo").hidden = !prox;
+
+  const lista = $("lista"); lista.innerHTML = "";
+  let cap = "";
+  for (const bl of atual.blocos) {
+    const parte = bl.cap ? (cap = bl.cap) : (cap ? cap + " (continuação)" : "Abertura");
+    const li = document.createElement("li");
+    li.className = "bloco" + (feitos[bl.n] ? " ok" : "") + (prox && prox.n === bl.n ? " atual" : "");
+    li.id = "bloco-" + bl.n;
+    li.innerHTML = `
+      <div class="num">${bl.n}</div>
+      <div class="corpo">
+        <div class="cab"><span class="cap"></span><span class="meta">${bl.palavras} palavras · cerca de ${Math.max(1, Math.round(bl.palavras / 150))} min</span>
+          <span class="selo">${feitos[bl.n] ? "Narrado" : (prox && prox.n === bl.n ? "Próximo" : "")}</span></div>
+        <div class="acoes">
+          <button class="btn" type="button" data-c="style">1 · Copiar style</button>
+          <button class="btn pri" type="button" data-c="text">2 · Copiar narração</button>
+          <label class="chk"><input type="checkbox" id="feito-${atual.slug}-${bl.n}" ${feitos[bl.n] ? "checked" : ""}> Narrado</label>
+        </div>
+        <details><summary>Ver o style e a narração</summary><pre class="st"></pre><pre class="tx"></pre></details>
+      </div>`;
+    li.querySelector(".cap").textContent = parte;
+    li.querySelector(".st").textContent = bl.style;
+    li.querySelector(".tx").innerHTML = realce(bl.text);
+    li.querySelector('[data-c="style"]').addEventListener("click", (e) => copiar(bl.style, "Style do bloco " + bl.n, e.currentTarget));
+    li.querySelector('[data-c="text"]').addEventListener("click", (e) => copiar(bl.text, "Narração do bloco " + bl.n, e.currentTarget));
+    li.querySelector("input").addEventListener("change", (e) => marcar(bl.n, e.target.checked));
+    lista.appendChild(li);
+  }
+}
+
+function marcar(n, v) {
+  feitos = { ...feitos, [n]: v };
+  if (!v) delete feitos[n];
+  gravarLocal(atual.slug, feitos);
+  render();
+  if (v) { const p = proximo(); if (p) setTimeout(() => $("bloco-" + p.n)?.scrollIntoView({ behavior: "smooth", block: "start" }), 150); }
+  if (db) {
+    const corpo = { feitos: { ...feitos }, atualizado: new Date().toISOString() }, slug = atual.slug;
+    gravando = gravando.then(() => db.doc("progresso/" + slug).set(corpo))
+      .then(() => { $("status").textContent = "Progresso salvo."; })
+      .catch(() => { $("status").textContent = "Não salvou na nuvem; ficou guardado neste navegador."; });
+  }
+}
+
+function abrir(video) {
+  atual = video;
+  feitos = lerLocal(video.slug);
+  render();
+  if (unsub) { unsub(); unsub = null; }
+  if (!db) return;
+  const timer = setTimeout(() => { $("status").textContent = "Ainda carregando o progresso salvo…"; }, 10000);
+  unsub = db.doc("progresso/" + video.slug).onSnapshot((snap) => {
+    if (!snap.metadata.fromCache) { clearTimeout(timer); $("status").textContent = ""; }
+    if (snap.exists && video === atual) {
+      const f = snap.data().feitos || {};
+      feitos = { ...f }; gravarLocal(video.slug, feitos); render();
+    }
+  }, () => { clearTimeout(timer); $("status").textContent = "Progresso só neste navegador."; });
+}
+
+$("irProximo").addEventListener("click", () => { const p = proximo(); if (p) $("bloco-" + p.n).scrollIntoView({ behavior: "smooth", block: "start" }); });
+if (VIDEOS.length > 1) {
+  const sel = $("video"); sel.hidden = false;
+  VIDEOS.forEach((v, i) => { const o = document.createElement("option"); o.value = i; o.textContent = v.titulo; sel.appendChild(o); });
+  sel.addEventListener("change", () => abrir(VIDEOS[+sel.value]));
+}
+abrir(VIDEOS[0]);
+(async () => {
+  try { db = await window.claude?.use?.("db"); } catch { db = null; }
+  if (db) abrir(atual); else $("status").textContent = "Progresso guardado neste navegador.";
+})();
+</script>

@@ -1,0 +1,32 @@
+    0.1 min  Rio de Janeiro, 17 de novembro de 1889, quase duas horas da madrugada.
+    0.3 min  Um homem de 63 anos, de barba toda branca, é acordado no Palácio da Ci
+    0.3 min  fora, soldados.
+    0.3 min  Ele recebe a ordem de deixar o país.
+    0.4 min  Não amanhã.
+    0.4 min  Agora.
+    0.5 min  Segundo quem estava lá, ele reclama, diz que não é um fugitivo para sa
+    0.5 min  um dito no meio da noite.
+    0.5 min  Não adianta.
+    0.7 min  Ele, a mulher, a filha, o genro e os netos são levados até o cais e em
+    0.7 min  navio, rumo à Europa.
+    0.8 min  Esse homem é Dom Pedro II, imperador do Brasil por quase 50 anos, e el
+    0.9 min  expulso do único país em que já tinha vivido.
+    1.0 min  Oito dias antes, a corte ainda dançava.
+    1.1 min  Numa ilhazinha na Bahia de Guanabara, a ilha fiscal, o governo deu o m
+    1.1 min  do império.
+    1.2 min  Milhares de convidados, banda, luzes, comida até de madrugada.
+    1.2 min  Foi o último baile da monarquia.
+    1.3 min  E quase ninguém ali sabia disso.
+    1.4 min  Como um país inteiro troca de regime em uma manhã sem guerra, sem mult
+    1.4 min  o que acontece com ele depois?
+    1.5 min  Esta é a história do Brasil, do Império Avargas, a segunda parte da sé
+    1.7 min  Na primeira parte, a gente viu o Brasil nascer em 1822, como um impéri
+    1.7 min  pelo filho do rei de Portugal.
+    1.8 min  Agora, a gente vai atravessar 123 anos.
+    1.9 min  Na ordem que as coisas aconteceram, um imperador que abdica, um menino
+    2.0 min  aos 14 anos, um país quase se partindo em revoltas, o café, a guerra m
+    2.1 min  da história da América do Sul, o fim da escravidão, o golpe da repúbli
+    2.2 min  sertões, as revoltas nas cidades, e um gaúcho que governou o Brasil po
+    2.2 min  E no final, fica uma pergunta.
+    2.3 min  Em todas essas mudanças, onde estava o povo?
+ok: brasil2/audio/whisper-1.json (304 palavras, 146s)

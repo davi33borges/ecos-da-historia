@@ -1,0 +1,151 @@
+VÍDEO: Dia D: as primeiras 24 horas (3 blocos, cerca de 8 min 30 s)
+
+COMO GERAR
+1. Abra aistudio.google.com/generate-speech (sem chave de API = grátis). Speaker: CHARON.
+2. Para cada bloco: apague o que estiver no campo "Style" e cole o STYLE inteiro do bloco (entre as linhas -----).
+3. Cole o TEXTO do bloco (entre as linhas =====) no campo de texto, gere, ouça e baixe.
+4. Deixe na pasta Downloads (bloco 1, depois 2, depois 3). Se um trecho sair errado, gere de novo só aquele bloco.
+5. IMPORTANTE: ouça o final de cada bloco. Se a voz inventar frases que não estão no texto (no Stalingrado ela inventou uma despedida), gere o bloco de novo.
+
+
+----- STYLE DO BLOCO 1 (copie daqui) -----
+Narrador brasileiro de documentário histórico, português do Brasil, sotaque neutro, sem sotaque de Portugal. Voz masculina grave, encorpada e envolvente, próxima do microfone, como quem conta uma história para uma pessoa só. Ritmo pausado (cerca de 150 palavras por minuto), dicção clara, nunca robótico e nunca com cara de anúncio. Respeite as reticências como pausas de suspense e as marcas <short pause> e <long pause>. Leia SOMENTE o texto fornecido, sem acrescentar nenhuma frase. Datas e números por extenso, falados com calma. Nomes estrangeiros: Erwin Rommel (ÉR-vin RÓ-mel), Dwight Eisenhower (DUÁIT ÁI-zen-rauer), George Patton (DJÓRDJ PÉ-ton), Juan Pujol (rruán pu-JÓL), Garbo (GÁR-bo), James Stagg (DJÊIMS ISTÉG), Calais (ca-LÉ), Fortitude (FÓR-ti-tud), Normandia (nor-man-DÍ-a).
+
+Este trecho é a abertura e o planejamento.
+- Primeiro parágrafo: começa baixo e misterioso, como quem revela um segredo; "vai ser o dia mais longo" dito devagar, com peso.
+- "Ele estava certo. Só errou num detalhe.": leve ironia; "no aniversário da esposa" quase sorrindo, depois de uma pausa.
+- "Esta é a história do Dia D. As primeiras vinte e quatro horas.": título firme, cada palavra separada.
+- Contexto (segundo front, Muralha do Atlântico): tom claro de professor que prende a atenção; leve humor em "aspargos de Rommel".
+- "Onde eles vão desembarcar?": pergunta com suspense real.
+- A mentira (Operação Fortitude): tom de quem conta um truque genial, curiosidade crescente; ênfase em "que não existe" e "chegam a condecorá-lo".
+- A tempestade: tenso e sério; "Vamos." curto e decidido.
+- O bilhete de Eisenhower: mais baixo e humano, respeitoso.
+- Final do bloco ("E Rommel viaja para casa."): ironia leve, pausa antes.
+----- fim do style -----
+
+TEXTO DO BLOCO 1 (copie daqui):
+===== BLOCO 1 =====
+Abril de mil novecentos e quarenta e quatro. <short pause> Na costa da França, o marechal alemão Erwin Rommel olha para o mar e diz ao seu ajudante: as primeiras vinte e quatro horas da invasão vão decidir tudo. Para os aliados e para a Alemanha... <long pause> vai ser o dia mais longo.
+
+Ele estava certo. Só errou num detalhe. <short pause> Quando esse dia chegou, Rommel não estava na praia. Estava em casa, na Alemanha... <short pause> no aniversário da esposa.
+
+Esta é a história do Dia D. <short pause> As primeiras vinte e quatro horas.
+
+<long pause>
+
+Desde mil novecentos e quarenta e um, a União Soviética luta sozinha contra o grosso do exército alemão. Stálin cobra dos aliados um segundo front, um ataque pelo oeste. Depois de Stalingrado, a Alemanha recua no leste... mas continua dona da Europa Ocidental.
+
+Para impedir uma invasão pelo mar, Hitler manda construir a Muralha do Atlântico: milhares de quilômetros de bunkers, canhões e obstáculos, do norte da Noruega até a fronteira da Espanha. Rommel enche as praias de minas e de estacas de aço. Os soldados chamam as estacas de aspargos de Rommel.
+
+A pergunta que todo mundo faz em Berlim é uma só. <short pause> Onde eles vão desembarcar?
+
+<long pause>
+
+Os aliados decidem que a melhor arma da invasão vai ser uma mentira. É a Operação Fortitude.
+
+No sul da Inglaterra, eles montam um exército inteiro... <short pause> que não existe. Tanques de borracha inflável, aviões de madeira, acampamentos vazios e um tráfego de rádio falso, com milhares de mensagens inventadas. No comando, o general americano mais temido pelos alemães: George Patton.
+
+E um espião espanhol, Juan Pujol, apelidado de Garbo, alimenta Berlim com informações falsas. Os alemães confiam tanto nele que chegam a condecorá-lo. A mensagem é sempre a mesma: o ataque principal vai ser em Calais, o ponto mais perto da Inglaterra. A Normandia... seria só uma distração.
+
+<long pause>
+
+A data escolhida é cinco de junho. Mas no dia quatro, uma tempestade toma o Canal da Mancha. Ondas altas, vento forte, nuvens baixas. Desembarcar assim seria suicídio.
+
+O comandante supremo dos aliados, o general americano Dwight Eisenhower, ouve o chefe dos meteorologistas, o escocês James Stagg. Ele prevê uma brecha: uma pausa curta na tempestade, no dia seis. Se perderem essa janela, a próxima só viria semanas depois.
+
+Eisenhower decide. <short pause> Vamos.
+
+<breath> E então ele escreve um bilhete, que guarda no bolso. Se a invasão fracassar, a culpa é só dele. Esse bilhete nunca precisou ser lido.
+
+Do outro lado, os alemães olham o mesmo céu e concluem que ninguém atacaria com aquele tempo. Vários comandantes deixam seus postos. <short pause> E Rommel viaja para casa.
+=====
+
+
+----- STYLE DO BLOCO 2 (copie daqui) -----
+Narrador brasileiro de documentário histórico, português do Brasil, sotaque neutro, sem sotaque de Portugal. Voz masculina grave, encorpada e envolvente, próxima do microfone, como quem conta uma história para uma pessoa só. Ritmo pausado (cerca de 150 palavras por minuto), dicção clara, nunca robótico e nunca com cara de anúncio. Respeite as reticências como pausas de suspense e as marcas <short pause> e <long pause>. Leia SOMENTE o texto fornecido, sem acrescentar nenhuma frase. Datas e números por extenso, falados com calma. Nomes estrangeiros: Sainte-Mère-Église (sant-MÉR-e-GLÍZ), John Steele (DJÓN IS-TÍL), Pegasus Bridge (PÉ-ga-sus BRÍDJ), Caen (CÃ), Utah (IÚ-tá), Omaha (Ô-ma-rrá), Gold (GÔLD), Sword (SÓRD), Juno (DJÚ-no), Hitler (RRÍT-ler).
+
+Este trecho é a noite e a manhã da invasão.
+- Paraquedistas: tom noturno, tenso e próximo; "Quase nada sai como planejado." firme.
+- O grilo de metal: tom quase brincalhão, curioso; "Um clique... e a resposta, dois cliques." bem pausado.
+- John Steele na torre da igreja: suspense, um pouco mais baixo; "fingindo estar morto" devagar.
+- Pegasus Bridge: ritmo mais rápido, de ação; "A invasão começou." com peso, depois de uma pausa.
+- O amanhecer: espanto, como quem vê o mar coberto de navios; ênfase em "quase sete mil embarcações".
+- Hitler dormindo: ironia contida; "E essa ordem demora." seco.
+- Pedido de like e inscrição: muda para uma voz calorosa, sorrindo, falando direto com o espectador como um amigo; natural, sem soar como propaganda; volta ao suspense em "a praia de Omaha".
+- Omaha: grave, pesado, ritmo de tragédia; "tudo o que podia dar errado dá errado" lento; "Mas aos poucos" com esperança que cresce; o número final dito com respeito.
+----- fim do style -----
+
+TEXTO DO BLOCO 2 (copie daqui):
+===== BLOCO 2 =====
+Noite de cinco para seis de junho. Mais de mil aviões cruzam o canal levando paraquedistas americanos e britânicos. A missão é tomar pontes, cruzamentos e estradas atrás das praias antes do amanhecer.
+
+Quase nada sai como planejado. Nuvens, fogo antiaéreo, pilotos desviando. Muitos paraquedistas caem longe do alvo, alguns a quilômetros, outros dentro de pântanos inundados. Para se reconhecerem no escuro, os americanos usam um brinquedo: um grilo de metal. <short pause> Um clique... <short pause> e a resposta, dois cliques.
+
+Na vila de Sainte-Mère-Église, o paraquedas do soldado John Steele fica preso na torre da igreja. Ele passa horas pendurado, fingindo estar morto, enquanto a batalha acontece lá embaixo.
+
+E perto de meia-noite e quinze, planadores britânicos pousam em silêncio a poucos metros de uma ponte sobre o canal de Caen. Em cerca de dez minutos, a ponte é tomada. Ela fica conhecida como Pegasus Bridge. <long pause> A invasão começou.
+
+<long pause>
+
+Quando o dia clareia, os soldados alemães na costa veem uma coisa que nunca tinham visto. O mar está coberto de navios. São quase sete mil embarcações, a maior frota de invasão da história.
+
+O ataque se divide em cinco praias, com nomes de código: Utah e Omaha para os americanos, Gold e Sword para os britânicos, Juno para os canadenses.
+
+E na Alemanha... Hitler está dormindo. Ninguém tem coragem de acordá-lo. As divisões de blindados que poderiam empurrar os aliados de volta para o mar só podem se mover com a ordem dele. <short pause> E essa ordem demora. Os tanques só são liberados à tarde.
+
+<breath> E se você está gostando desta história, deixa o seu like. Isso ajuda muito o canal a chegar em mais gente. E se ainda não é inscrito, se inscreve no Ecos da História. <short pause> Porque agora... vem a praia de Omaha.
+
+<long pause>
+
+Seis e meia da manhã. Na praia de Omaha, tudo o que podia dar errado... dá errado. O bombardeio aéreo cai longe demais, atrás da praia. Muitos tanques anfíbios afundam antes de chegar à areia. E os soldados descem dos barcos no meio de um fogo cruzado, vindo de penhascos que ninguém conseguiu calar.
+
+Muitos se afogam com o peso do equipamento. Os que chegam à areia se escondem atrás dos obstáculos, sem ter para onde ir. Por algumas horas, os comandantes chegam a pensar em retirar as tropas.
+
+<short pause> Mas aos poucos, pequenos grupos de soldados, muitas vezes sem oficial, começam a subir as encostas por conta própria. No fim do dia, Omaha está tomada. <short pause> A um preço terrível: cerca de dois mil e quatrocentos americanos mortos, feridos ou desaparecidos, só ali.
+=====
+
+
+----- STYLE DO BLOCO 3 (copie daqui) -----
+Narrador brasileiro de documentário histórico, português do Brasil, sotaque neutro, sem sotaque de Portugal. Voz masculina grave, encorpada e envolvente, próxima do microfone, como quem conta uma história para uma pessoa só. Ritmo pausado (cerca de 150 palavras por minuto), dicção clara, nunca robótico e nunca com cara de anúncio. Respeite as reticências como pausas de suspense e as marcas <short pause> e <long pause>. Leia SOMENTE o texto fornecido, sem acrescentar nenhuma frase e sem despedidas extras. Datas e números por extenso, falados com calma. Nomes estrangeiros: Utah (IÚ-tá), Omaha (Ô-ma-rrá), Theodore Roosevelt Júnior (TÍ-o-dor RRÔU-ze-velt JÚ-nior), Rangers (RÊIN-djers), Pointe du Hoc (PUÉNT du ÓC), Juno (DJÚ-no), Gold (GÔLD), Sword (SÓRD), Bill Millin (BÍL MÍ-lin), Caen (CÃ), Calais (ca-LÉ), Fortitude (FÓR-ti-tud), Rommel (RÓ-mel).
+
+Este trecho é a tarde, o fim do dia e o encerramento.
+- Utah e Roosevelt Júnior: admiração, quase sorrindo; "a guerra começa daqui mesmo" com firmeza e orgulho.
+- Pointe du Hoc: ação e suspense na escalada; reviravolta em "os canhões tinham sido levados"; satisfação em "e os inutilizam".
+- Juno, Gold e Sword: ritmo de vitória que cresce; o gaiteiro Bill Millin com carinho e emoção, como uma cena de filme.
+- O fim do dia: solene; o número de soldados dito com espanto contido; as baixas com respeito, mais devagar.
+- "Mas os aliados estão em terra. E não vão sair.": firme, com peso.
+- Por que importa: reflexivo; "Onze meses depois do Dia D, ela se rende." claro.
+- Frase final ("E foi nele que começou o fim."): bem devagar, como fecho de documentário.
+- Encerramento do canal: muda de energia, voz calorosa e animada, sorrindo, falando direto com o espectador; despedida "Até o próximo capítulo" acolhedora e tranquila, e PARE aí.
+----- fim do style -----
+
+TEXTO DO BLOCO 3 (copie daqui):
+===== BLOCO 3 =====
+Em Utah, a correnteza leva os barcos para cerca de dois quilômetros do ponto previsto. E isso salva vidas, porque ali a defesa é mais fraca. O general Theodore Roosevelt Júnior, filho de um ex-presidente, cinquenta e seis anos, de bengala, é o único general a desembarcar na primeira onda. Ao ver o erro, ele decide: <short pause> a guerra começa daqui mesmo.
+
+Entre as duas praias americanas, os Rangers escalam com cordas e escadas os penhascos de Pointe du Hoc, sob tiros, para destruir uma bateria de canhões. Lá em cima, descobrem que os canhões tinham sido levados. <short pause> Eles os encontram escondidos no interior... e os inutilizam.
+
+Em Juno, os canadenses enfrentam uma das defesas mais duras e, mesmo assim, são os que mais avançam terra adentro naquele dia. Em Gold e em Sword, os britânicos abrem caminho. E em Sword, um soldado desembarca sem fuzil, só com uma gaita de foles. <short pause> É o gaiteiro escocês Bill Millin, tocando sob o fogo, a pedido do seu comandante.
+
+<long pause>
+
+Quando a noite de seis de junho cai, cerca de cento e cinquenta e seis mil soldados aliados estão na França, pelo mar e pelo ar.
+
+O preço é alto. Os aliados têm cerca de dez mil baixas no Dia D, entre mortos, feridos e desaparecidos. Pesquisas recentes contam mais de quatro mil mortos. Do lado alemão, os números são incertos e as estimativas variam muito.
+
+E nem tudo foi conquistado. A cidade de Caen, que devia cair no primeiro dia, só seria tomada mais de um mês depois. As cabeças de praia ainda não estão unidas. <short pause> Mas os aliados estão em terra. <short pause> E não vão sair.
+
+<long pause>
+
+Por semanas, os alemães continuam esperando o ataque principal em Calais, presos à mentira de Fortitude. Enquanto isso, os aliados desembarcam mais homens, tanques e suprimentos todos os dias.
+
+Em agosto, Paris é libertada. E com o exército soviético avançando pelo leste e os aliados pelo oeste, a Alemanha fica presa entre dois fronts. Onze meses depois do Dia D, ela se rende.
+
+Rommel tinha razão. Aquele foi o dia mais longo. <long pause> E foi nele que começou o fim.
+
+<long pause>
+
+E agora, eu quero saber de você. <short pause> Qual história você quer ver no próximo capítulo? Escreve aqui nos comentários. Se essa história te prendeu até aqui, deixa o seu like, se inscreve no Ecos da História e ativa o sininho, pra não perder nenhum capítulo. <short pause> Toda semana, uma nova história que mudou o mundo.
+
+Até o próximo capítulo.
+=====

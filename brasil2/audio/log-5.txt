@@ -1,0 +1,35 @@
+    0.0 min  Capítulo 4 – A Guerra
+    0.2 min  No fim de 1864, o Brasil se mete numa briga política no Uruguai e inva
+    0.2 min  um dos lados.
+    0.3 min  Do outro lado do Rio, alguém vê nisso uma ameaça.
+    0.3 min  É Francisco Solano López, o presidente do Paraguai.
+    0.5 min  O Paraguai era um país pequeno, sem saída para o mar, mas com o exérci
+    0.5 min  da região.
+    0.6 min  Solano López reage e invade o Mato Grosso, e depois uma província da A
+    0.7 min  Em maio de 1865, Brasil, Argentina e Uruguai assinam um acordo contra 
+    0.7 min  Aliança.
+    0.8 min  Todos acham que a guerra vai durar alguns meses, vai durar mais de 5 a
+    0.9 min  Em junho de 1865, a Marinha Brasileira vence a batalha naval do Riachu
+    0.9 min  fica cercado pelos rios.
+    1.1 min  Em maio de 1866 vem a batalha de Tuyuti, dezenas de milhares de soldad
+    1.2 min  É considerada a maior batalha campal da história da América do Sul.
+    1.2 min  Mas a guerra em perra.
+    1.3 min  Na frente há uma fortaleza enorme, o Maetá, que trava o avanço dos ali
+    1.3 min  de dois anos.
+    1.4 min  Os soldados morrem mais de doença do que de bala.
+    1.4 min  Collera, desenteria, fome.
+    1.5 min  O Brasil não tinha soldados suficientes.
+    1.5 min  Então o governo chama voluntários, os voluntários da pátria.
+    1.6 min  No começo muitos vão por vontade própria, depois vão à força.
+    1.7 min  E acontece uma coisa que diz muito sobre o país.
+    1.8 min  Senhores ricos mandam para a guerra homens que eles escravizavam, no l
+    1.8 min  filhos.
+    1.8 min  Em troca, esses homens ganham a liberdade.
+    1.9 min  Se sobreviverem para aproveitá-la.
+    1.9 min  Milhares de negros lutam pelo império que ainda mantinha escravizada a
+    2.0 min  Em 1866, Caxias assume o comando das tropas brasileiras.
+    2.1 min  Reorganiza o exército, usa até balões para observar o inimigo.
+    2.2 min  E em 1868, o Maetá finalmente cai.
+    2.3 min  Em janeiro de 1869, os aliados entram em Asunção, a capital do Paragua
+    2.5 min  Para muitos a guerra tinha acabado, mas Solano Lopes foge para o inter
+ok: brasil2/audio/whisper-5.json (328 palavras, 132s)

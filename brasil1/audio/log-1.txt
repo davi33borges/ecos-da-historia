@@ -1,0 +1,41 @@
+    0.1 min  Rio de Janeiro, 2 de setembro de 2018, uma noite de domingo.
+    0.2 min  No meio da quinta da Boa Vista, um palácio antigo começa a pegar fogo.
+    0.2 min  É o Museu Nacional, o museu mais antigo do Brasil.
+    0.3 min  Em poucas horas, as chamas tomam os três andares.
+    0.3 min  Lá dentro, havia cerca de 20 milhões de peças.
+    0.5 min  Múmias, meteoritos, fósseis, documentos, gravações de línguas indígena
+    0.5 min  E numa gaveta, guardado com cuidado, estava o crânio de uma mulher.
+    0.6 min  Ela tinha uns 20 anos quando morreu.
+    0.6 min  Os cientistas deram a ela um nome, Luzia.
+    0.7 min  E Luzia viveu aqui, onde hoje é Minas Gerais, a cerca de 11 mil anos.
+    0.8 min  Quando o fogo apaga, sobra só a casca do prédio.
+    0.9 min  Por semanas, ninguém sabe se Luzia virou cinza.
+    0.9 min  Naquele palácio tinha sido a casa de um rei que fugiu da Europa para o
+    1.1 min  E foi naquela cidade, quase 200 anos antes, que uma princesa assinou p
+    1.1 min  No mesmo dia do ano, 2 de setembro.
+    1.2 min  Esta é a história do Brasil, antes de cabral e até a independência.
+    1.3 min  Na parte que a escola contou com pressa.
+    1.4 min  Neste vídeo, a gente vai atravessar mais de 10 mil anos na ordem em qu
+    1.4 min  Os povos que já estavam aqui, a chegada dos portugueses,
+    1.5 min  o açúcar, a escravidão, o ouro, as revoltas, um rei fugindo de Napoleã
+    1.6 min  e o dia em que um príncipe com dor de barriga declarou a independência
+    1.6 min  E no final, fica uma pergunta.
+    1.7 min  O Brasil ficou independente, mas independente para quem?
+    1.8 min  Capítulo 1
+    1.8 min  Antes de Cabral
+    1.9 min  Ninguém sabe exatamente quando os primeiros seres humanos chegaram ao 
+    2.0 min  A ideia mais aceita é que eles vieram da Ásia, atravessando para a Amé
+    2.0 min  e foram descendo o continente ao longo de milhares de anos.
+    2.1 min  Luzia é uma das provas mais antigas dessa chegada.
+    2.2 min  O crânio dela foi encontrado nos anos 70 numa caverna perto de Lagoa S
+    2.2 min  com cerca de 11 mil anos.
+    2.3 min  É um dos esqueletos humanos mais antigos das Américas.
+    2.3 min  Mas a quem defenda é uma data muito mais antiga.
+    2.4 min  No sul do Piauí, na Serra da Capivara, a arqueóloga Niedigdon
+    2.5 min  passou a vida estudando um abrigo de pedra chamado Pedra Furada.
+    2.5 min  Ela defendia que havia gente ali a dezenas de milhares de anos.
+    2.6 min  A maioria dos arqueólogos ainda duvida.
+    2.6 min  Mas ninguém discote o que ficou nas paredes da Serra.
+    2.7 min  Milhares de pinturas com caçadas, danças, animais e cenas de família
+    2.8 min  pintadas em vermelho há milhares de anos.
+ok: brasil1/audio/whisper-1.json (428 palavras, 186s)

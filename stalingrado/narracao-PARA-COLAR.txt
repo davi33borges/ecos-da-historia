@@ -1,0 +1,133 @@
+VÍDEO: Stalingrado: a batalha que quebrou Hitler (cerca de 11 min)
+
+COMO GERAR
+1. Abra aistudio.google.com/generate-speech -> Create new dialog (sem chave de API = grátis).
+2. Speaker: CHARON (está nos Favoritos).
+3. No campo de estilo ("Style"), cole SEMPRE este texto base:
+
+Narrador brasileiro de documentário histórico, português do Brasil sem sotaque. Voz grave e envolvente, ritmo pausado, suspense nos momentos dramáticos e pausas marcadas nas reticências.
+
+4. Para cada bloco, acrescente ao final do Style a linha "Neste trecho: ..." indicada logo acima do bloco.
+5. Copie só o texto entre as linhas ===== (as marcações <short pause>, <whispers> etc. vão junto, a voz entende).
+6. Gere, ouça e baixe. Pode deixar na pasta Downloads: eu copio na ordem (bloco-1 ... bloco-9).
+   Se algum bloco sair com erro de pronúncia ou corte, gere de novo só ele.
+
+
+Neste trecho: abertura de documentário, começa baixo e misterioso, cresce até "se rende", e diz o título com peso.
+===== BLOCO 1 =====
+Agosto de mil novecentos e quarenta e dois. <short pause> Uma cidade inteira às margens do rio Volga vira campo de batalha. Não em campos abertos... mas dentro de fábricas, porões, escadas e cozinhas. <short pause> Soldados disputam um andar de prédio. Às vezes, um único cômodo. Durante cinco meses, cada metro custa vidas. <long pause> E no fim, o exército mais temido do mundo faz algo que nunca tinha feito antes... <long pause> se rende.
+
+Esta é a história de Stalingrado. <short pause> A batalha que quebrou Hitler.
+=====
+
+
+Neste trecho: tom de contexto, firme e claro; leve suspense ao dizer "Stalingrado. A cidade de Stálin."
+===== BLOCO 2 =====
+Junho de mil novecentos e quarenta e um. A Alemanha invade a União Soviética com mais de três milhões de soldados. É a Operação Barbarossa. Em poucos meses, os alemães chegam às portas de Moscou. Mas o inverno russo chega antes da vitória... e a ofensiva trava.
+
+No ano seguinte, Hitler muda de alvo. Ele não quer mais só a capital. <short pause> Quer petróleo. Os poços do Cáucaso, no sul, abastecem a maior parte da máquina de guerra soviética. Sem esse petróleo, a União Soviética sufoca. Com ele, a Alemanha poderia lutar por muitos anos.
+
+O plano se chama Caso Azul. E no caminho, à beira do Volga, existe uma cidade industrial com um nome que é quase uma provocação... <long pause> Stalingrado. <short pause> A cidade de Stálin.
+=====
+
+
+Neste trecho: tom tenso e autoritário em "nem um passo atrás"; depois, grave e lento ao descrever o bombardeio.
+===== BLOCO 3 =====
+Stalingrado se estende por dezenas de quilômetros ao longo do rio. Tem fábricas de tratores, de armas, de aço. E o Volga é uma estrada por onde passam petróleo, grãos e soldados. Tomar a cidade corta essa estrada.
+
+No começo, Stalingrado era só um objetivo entre outros. Mas o nome pesava. Para Hitler, conquistar a cidade de Stálin seria humilhar o inimigo. Para Stálin, perdê-la era impensável.
+
+Em julho, Stálin assina a ordem número duzentos e vinte e sete. Ela fica conhecida por uma frase... <short pause> nem um passo atrás. Recuar sem ordem passa a ser tratado como traição.
+
+No dia vinte e três de agosto, a força aérea alemã despeja centenas de toneladas de bombas sobre Stalingrado. <breath> Em poucas horas, boa parte da cidade vira escombros e fogo. Milhares de civis morrem. No mesmo dia, tanques alemães chegam ao Volga, ao norte da cidade.
+=====
+
+
+Neste trecho: narre a reviravolta com curiosidade crescente; ênfase em "É uma fortaleza" e em "abraçar o inimigo".
+===== BLOCO 4 =====
+O comandante alemão é o general Friedrich Paulus, à frente do Sexto Exército, uma das forças mais poderosas da Alemanha. A expectativa é tomar a cidade em poucas semanas.
+
+Mas as bombas fizeram algo que ninguém previu. <short pause> Uma cidade destruída não é uma cidade aberta. É uma fortaleza. Cada pilha de tijolos vira trincheira. Cada porão, um esconderijo.
+
+Quem defende o centro da cidade é o Sexagésimo Segundo Exército soviético, comandado pelo general Vassili Tchuikov. Ele percebe uma coisa. Os alemães dominam o céu e a artilharia. Então os soviéticos precisam lutar tão perto do inimigo que os aviões alemães não possam bombardear sem acertar os próprios soldados.
+
+Tchuikov chama isso de... <short pause> abraçar o inimigo. As trincheiras ficam a poucos metros umas das outras. Às vezes, alemães e soviéticos ocupam andares diferentes do mesmo prédio.
+=====
+
+
+Neste trecho: sombrio e próximo, quase sussurrado em "guerra de ratos"; mais pesado na travessia do Volga.
+===== BLOCO 5 =====
+Os soldados alemães inventam um nome para esse combate... <whispers> guerra de ratos. </whispers> Luta-se com granadas, facas e pás. Nas fábricas, a linha de frente passa entre as máquinas. Na fábrica de tratores, tanques recém-montados saem da linha de produção direto para a batalha.
+
+Uma colina no meio da cidade, o Mamaiev Kurgan, troca de mãos várias vezes. E todas as noites, reforços atravessam o Volga em barcos, sob fogo constante. <short pause> Muitos morrem antes de pisar na margem.
+
+Em setembro, um pequeno grupo de soldados soviéticos ocupa um prédio de quatro andares de frente para uma praça. Um dos líderes é o sargento Iakov Pavlov. Eles cercam o prédio de minas, abrem buracos nas paredes para as metralhadoras e resistem por cerca de dois meses. Até hoje, o lugar é chamado de Casa de Pavlov.
+=====
+
+
+Neste trecho: tom de quem revela um segredo no mito do atirador; depois, caloroso e próximo, falando direto com o espectador no pedido de like e inscrição, sem soar como anúncio.
+===== BLOCO 6 =====
+E há outro herói famoso... o atirador Vassili Zaitsev, creditado com mais de duzentos inimigos abatidos em Stalingrado. Talvez você conheça o duelo dele com um atirador de elite alemão, do filme Círculo de Fogo. <short pause> Mas muitos historiadores duvidam que esse duelo tenha existido. Pode ter sido propaganda. <short pause> Porque a guerra também se luta com histórias.
+
+<breath> E se você está gostando desta história, deixa o seu like. Isso ajuda muito o canal a chegar em mais gente. E se ainda não é inscrito, se inscreve no Ecos da História, porque aqui toda história tem uma virada. <short pause> E a de Stalingrado... está prestes a acontecer.
+=====
+
+
+Neste trecho: suspense crescente até "do lado de fora"; depois, ritmo mais rápido e enérgico na Operação Urano; peso em "O caçador vira presa".
+===== BLOCO 7 =====
+Em novembro, os alemães controlam a maior parte da cidade. Aos soviéticos restam faixas de terra coladas no rio. Hitler chega a dizer, num discurso, que Stalingrado está praticamente tomada.
+
+Mas enquanto todos olham para dentro da cidade... <long pause> o golpe de verdade está sendo preparado do lado de fora.
+
+Os flancos do Sexto Exército são protegidos principalmente por tropas romenas, com poucos tanques e poucas armas antitanque. Os generais soviéticos Júkov e Vassilevski planejam, em segredo, um ataque gigantesco contra esses flancos.
+
+No dia dezenove de novembro, começa a Operação Urano. Primeiro ao norte, no dia seguinte ao sul, centenas de milhares de soldados soviéticos rompem as linhas romenas. Quatro dias depois, as duas pontas se encontram perto da cidade de Kalach.
+
+<long pause> O caçador vira presa. Entre duzentos e cinquenta e trezentos mil soldados do Eixo estão cercados dentro de Stalingrado.
+=====
+
+
+Neste trecho: frio e desolador; lento em "Trinta graus abaixo de zero" e em "A janela se fecha".
+===== BLOCO 8 =====
+Paulus quer tentar romper o cerco. Hitler proíbe. O Sexto Exército deve ficar onde está. Hermann Göring, chefe da força aérea, garante que vai abastecer os soldados pelo ar.
+
+A promessa é impossível. O exército cercado precisa de centenas de toneladas de suprimentos por dia. Os aviões entregam, em média, bem menos que isso. E o inverno chega. <short pause> Trinta graus abaixo de zero. Os soldados comem os cavalos. <short pause> Depois... o que encontram.
+
+Em dezembro, o marechal Erich von Manstein lança uma operação para abrir um corredor até os cercados. Suas tropas chegam a uns cinquenta quilômetros do bolsão... e param. O Sexto Exército não recebe ordem de sair ao encontro delas. <long pause> A janela se fecha.
+=====
+
+
+Neste trecho: o clímax; grave e contido na promoção de Paulus, pausa dramática antes de "Paulus se rende", tom de luto nos prisioneiros.
+===== BLOCO 9 =====
+Em janeiro, os soviéticos oferecem a rendição. Paulus recusa. O bolsão encolhe a cada dia. Feridos se amontoam em porões, sem remédio e sem comida.
+
+No dia trinta de janeiro de mil novecentos e quarenta e três, Hitler promove Paulus a marechal de campo. Não é um prêmio. Nenhum marechal alemão jamais tinha se rendido. A mensagem é clara... lute até o fim, ou morra antes de se render.
+
+<long pause> No dia seguinte... Paulus se rende. Dois dias depois, as últimas tropas no norte da cidade também param de lutar.
+
+Cerca de noventa e um mil soldados são feitos prisioneiros. A maioria nunca volta para casa. Segundo as estimativas mais citadas, só uns cinco mil retornam à Alemanha... <sigh> alguns apenas em mil novecentos e cinquenta e cinco.
+=====
+
+
+Neste trecho: reflexivo e solene; a frase final ("mudando o rumo do século vinte") devagar e com peso; o convite final animado e acolhedor, sorrindo na voz.
+===== BLOCO 10 =====
+Somando os dois lados, entre mortos, feridos e capturados, as estimativas passam de um milhão de baixas, e algumas chegam perto de dois milhões. Stalingrado está entre as batalhas mais sangrentas da história da humanidade.
+
+Na Alemanha, o governo decreta três dias de luto nacional. Desta vez, a propaganda não consegue esconder a derrota.
+
+Stalingrado não termina a guerra. Ainda viriam mais de dois anos de combates. Mas a partir dali, a direção muda. O exército alemão deixa de avançar para o leste... e começa a recuar. <short pause> Até Berlim.
+
+Hoje, a cidade se chama Volgogrado. No alto do Mamaiev Kurgan, a estátua de uma mulher com uma espada erguida olha para o rio. Ela se chama A Pátria-Mãe Chama.
+
+Uma batalha que começou por petróleo... virou uma luta por um nome... <long pause> e terminou mudando o rumo do século vinte.
+=====
+
+
+Neste trecho: encerramento de canal, caloroso, energia um pouco mais alta, falando direto com o espectador, sem pressa.
+===== BLOCO 11 =====
+E agora eu quero saber de você. <short pause> Se você quer ver o Dia D, a outra grande virada da Segunda Guerra, escreve aqui nos comentários: Dia D. Se o pedido for grande, ele é o próximo.
+
+Se essa história te prendeu até aqui, deixa o seu like, se inscreve no Ecos da História e ativa o sininho, pra não perder nenhum capítulo. <short pause> Toda semana, uma nova história que mudou o mundo.
+
+Até o próximo capítulo.
+=====

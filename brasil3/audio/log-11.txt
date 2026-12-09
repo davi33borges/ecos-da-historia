@@ -1,0 +1,23 @@
+    0.1 min  Enquanto os generais se revezavam no poder, uma outra mudança, mais si
+    0.1 min  o Brasil por dentro.
+    0.2 min  O país estava mudando de lugar.
+    0.2 min  Em 1950, de cada três brasileiros, dois moravam no campo.
+    0.3 min  Trinta anos depois era o contrário, dois em cada três moravam nas cida
+    0.4 min  Foi uma das maiores migrações da história do mundo, e aconteceu em uma
+    0.5 min  Milhões de nordestinos fogem da seca e da miséria e vão para o sudeste
+    0.6 min  Muitos viajam dias em caminhões de carga, sentados em tábuas nos chama
+    0.7 min  Em São Paulo, eles levantam os prédios, trabalham nas fábricas, abrem 
+    0.8 min  para morar perto do trabalho, constroem as próprias casas nas periferi
+    0.8 min  As favelas crescem junto com as cidades.
+    0.9 min  E uma caixa de imagens entra nas casas.
+    0.9 min  Em 1950, a primeira emissora de televisão do Brasil tinha começado a t
+    1.0 min  em São Paulo.
+    1.0 min  Duas décadas depois, a televisão já era o centro da sala de milhões de
+    1.1 min  As novelas, o futebol e o Jornal da Noite, passam a ser assistidos ao 
+    1.2 min  do Amazonas ao Rio Grande do Sul.
+    1.2 min  Pela primeira vez, o país inteiro via as mesmas imagens na mesma hora.
+    1.3 min  E a ditadura sabia disso.
+    1.3 min  A televisão era o melhor alto-falante do governo.
+    1.4 min  Esse Brasil novo, urbano, operário e conectado é o Brasil que, alguns 
+    1.5 min  depois, vai sair as ruas.
+ok: brasil3/audio/whisper-11.json (233 palavras, 102s)

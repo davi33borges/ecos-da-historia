@@ -1,0 +1,115 @@
+bloco 1 ok
+bloco 2 ok
+bloco 3 ok
+bloco 4 ok
+bloco 5 ok
+bloco 6 ok
+bloco 7 ok
+bloco 8 ok
+bloco 9 ok
+bloco 10 ok
+bloco 11 ok
+bloco 12 ok
+bloco 13 ok
+bloco 14 ok
+
+brasil2/audio/whisper-1.json -> BLOCO 1  (semelhança 93%; roteiro 320 palavras, áudio 304)
+   FALTOU: mil oitocentos e oitenta e nove
+   FALTOU: mil oitocentos e vinte e dois
+   FALTOU: cento e vinte e tres
+
+brasil2/audio/whisper-10.json -> BLOCO 10  (semelhança 95%; roteiro 374 palavras, áudio 357)
+   FALTOU: mil oitocentos e noventa e tres
+   FALTOU: mil oitocentos e noventa
+   FALTOU: pregador andarilho chamado antonio conselheiro junta
+   FALTOU: mil oitocentos e noventa e sete
+
+brasil2/audio/whisper-11.json -> BLOCO 11  (semelhança 95%; roteiro 484 palavras, áudio 462)
+   FALTOU: mil novecentos e quatro
+   FALTOU: mil novecentos e dez
+   FALTOU: mil novecentos e oito
+   FALTOU: mil novecentos e dezessete
+   FALTOU: mil novecentos e vinte e dois
+   FALTOU: mil novecentos e vinte e nove
+   SOBROU: a gente entra ou
+
+brasil2/audio/whisper-12.json -> BLOCO 12  (semelhança 92%; roteiro 412 palavras, áudio 380)
+   FALTOU: mil novecentos e trinta
+   FALTOU: mil novecentos e trinta
+   FALTOU: mil novecentos e trinta e dois
+   FALTOU: mil novecentos e trinta e quatro sai
+   FALTOU: mil novecentos e trinta e cinco
+   FALTOU: mil novecentos e trinta e oito
+   FALTOU: mil novecentos e trinta e sete
+
+brasil2/audio/whisper-13.json -> BLOCO 13  (semelhança 90%; roteiro 350 palavras, áudio 315)
+   FALTOU: mil novecentos e trinta e sete
+   FALTOU: mil novecentos e quarenta e tres
+   FALTOU: mil novecentos e quarenta e dois
+   FALTOU: mil novecentos e quarenta e quatro
+   FALTOU: mil novecentos e quarenta e cinco
+   FALTOU: mil novecentos e quarenta e cinco
+
+brasil2/audio/whisper-14.json -> BLOCO 14  (semelhança 94%; roteiro 320 palavras, áudio 306)
+   FALTOU: mil novecentos e trinta e nove
+   FALTOU: mil novecentos e sessenta e quatro
+   FALTOU: mil novecentos e oitenta e oito
+
+brasil2/audio/whisper-2.json -> BLOCO 2  (semelhança 93%; roteiro 400 palavras, áudio 376)
+   FALTOU: mil oitocentos e vinte e dois
+   FALTOU: mil oitocentos e vinte e quatro
+   FALTOU: mil oitocentos e vinte e seis
+   FALTOU: mil oitocentos e trinta e um
+
+brasil2/audio/whisper-3.json -> BLOCO 3  (semelhança 93%; roteiro 375 palavras, áudio 360)
+   FALTOU: mil oitocentos e trinta e cinco
+   FALTOU: mil oitocentos e trinta e cinco
+   FALTOU: mil oitocentos e quarenta
+
+brasil2/audio/whisper-4.json -> BLOCO 4  (semelhança 93%; roteiro 418 palavras, áudio 402)
+   FALTOU: mil oitocentos e trinta
+   FALTOU: mil oitocentos e trinta e um existia
+   FALTOU: mil oitocentos e cinquenta
+   FALTOU: mil oitocentos e cinquenta e quatro
+
+brasil2/audio/whisper-5.json -> BLOCO 5  (semelhança 90%; roteiro 359 palavras, áudio 327)
+   FALTOU: mil oitocentos e sessenta e quatro
+   FALTOU: mil oitocentos e sessenta e cinco
+   FALTOU: mil oitocentos e sessenta e cinco
+   FALTOU: mil oitocentos e sessenta e seis
+   FALTOU: mil oitocentos e sessenta e seis
+   FALTOU: mil oitocentos e sessenta e oito humaita
+   FALTOU: mil oitocentos e sessenta e nove
+
+brasil2/audio/whisper-6.json -> BLOCO 6  (semelhança 96%; roteiro 320 palavras, áudio 314)
+   FALTOU: mil oitocentos e sessenta e nove
+   FALTOU: mil oitocentos e setenta
+
+brasil2/audio/whisper-7.json -> BLOCO 7  (semelhança 94%; roteiro 279 palavras, áudio 262)
+   FALTOU: mil oitocentos e setenta e um
+   FALTOU: mil oitocentos e oitenta e cinco
+   FALTOU: mil oitocentos e oitenta e quatro
+
+brasil2/audio/whisper-8.json -> BLOCO 8  (semelhança 96%; roteiro 307 palavras, áudio 296)
+   FALTOU: mil oitocentos e oitenta
+   FALTOU: mil oitocentos e oitenta e oito
+   FALTOU: mil oitocentos e cinquenta
+
+brasil2/audio/whisper-9.json -> BLOCO 9  (semelhança 97%; roteiro 314 palavras, áudio 309)
+   FALTOU: mil oitocentos e oitenta e nove
+
+Resumo:
+  bloco 1: brasil2/audio/whisper-1.json
+  bloco 2: brasil2/audio/whisper-2.json
+  bloco 3: brasil2/audio/whisper-3.json
+  bloco 4: brasil2/audio/whisper-4.json
+  bloco 5: brasil2/audio/whisper-5.json
+  bloco 6: brasil2/audio/whisper-6.json
+  bloco 7: brasil2/audio/whisper-7.json
+  bloco 8: brasil2/audio/whisper-8.json
+  bloco 9: brasil2/audio/whisper-9.json
+  bloco 10: brasil2/audio/whisper-10.json
+  bloco 11: brasil2/audio/whisper-11.json
+  bloco 12: brasil2/audio/whisper-12.json
+  bloco 13: brasil2/audio/whisper-13.json
+  bloco 14: brasil2/audio/whisper-14.json

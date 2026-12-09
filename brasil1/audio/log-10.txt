@@ -1,0 +1,52 @@
+    0.1 min  Capítulo 9, Independência ou Morte
+    0.2 min  O filho que fica é Dom Pedro. Tem 20 poucos anos, é impulsivo, adora c
+    0.3 min  Ao lado dele está a mulher, a princesa Leopoldina. Ela veio da Áustria
+    0.5 min  É culta, fala várias línguas e estuda plantas e minerais, e vai ter um
+    0.7 min  Em Lisboa, as Cortes, o Parlamento Português, mandam ordens cada vez m
+    0.8 min  Em 9 de janeiro de 1822, Dom Pedro recebe um pedido com milhares de as
+    1.0 min  Ao lado dele, como o principal conselheiro, está José Bonifácio, um ci
+    1.2 min  Em agosto, Dom Pedro viaja para São Paulo para acalmar uma briga polít
+    1.3 min  Leopoldina reúne o Conselho de Ministros. Ela e José Bonifácio decidem
+    1.4 min  Leopoldina assina a decisão do Conselho e manda cartas ao marido pedin
+    1.5 min  Um mensageiro corre por dias até encontrar Dom Pedro, sete de setembro
+    1.7 min  Dom Pedro está voltando de Santos perto de um riacho chamado Ipiranga,
+    1.8 min  Também não está num cavalo de raça. Para subir a serra, viajava numa m
+    1.9 min  E, segundo os relatos, arranca do chapéu laço com as cores de Portugal
+    2.0 min  As testemunhas não concordam nem nas palavras exatas. A frase que fico
+    2.1 min  Em São Paulo, Pedro é aclamado como imperador. No Rio, é coroado em um
+    2.2 min  Mas isso é só o começo de uma guerra de independência que dura quase t
+    2.4 min  As províncias do Pará, do Maranhão, do Piauí e da Bahia ainda são leai
+    2.5 min  No início de 1823, 2.400 soldados europeus desembarcam em Salvador e a
+    2.6 min  É nessa guerra que surge a figura de Maria Quitérria, que se disfarça 
+    2.7 min  Ela combate os portugueses no recomcavo baiano com bravura admirável.
+    2.8 min  Mais tarde, é descoberta, mas continua na luta e é promovida a cadete.
+    2.9 min  A vitória do Brasil na guerra é garantida principalmente por uma marin
+    2.9 min  sob o comando do Lorde Thomas Cochran da Escócia e de outros mercenári
+    3.0 min  Portugal, enfim, reconhece a independência do Brasil em 1825,
+    3.1 min  em troca de uma gorda indenização de 2 milhões de libras.
+    3.2 min  O quadro famoso, com Dom Pedro num cavalo, de espada para o alto,
+    3.3 min  cercado de soldados em uniforme de gala, foi pintado por Pedro Américo
+    3.3 min  A cena de verdade foi bem mais simples.
+    3.4 min  Em outubro, Dom Pedro é aclamado imperador.
+    3.5 min  Em dezembro, é coroado, Dom Pedro I, imperador do Brasil.
+    3.6 min  O novo país ganha uma bandeira desenhada com a ajuda de Debre, um losa
+    3.7 min  A explicação mais repetida é que o verde era a cor da família de Dom P
+    3.7 min  e o amarelo, a da família de Leopoldina, o Sabisburgo.
+    3.8 min  A República ia mudar o centro da bandeira muitos anos depois, mas o ve
+    3.9 min  Mas a independência não foi só um grito.
+    4.0 min  Em várias províncias, as tropas portuguesas não aceitam e a guerra,
+    4.0 min  no Pará, no Maranhão, no Piauí e principalmente na Bahia.
+    4.1 min  Em Salvador, ainda em fevereiro daquele ano, soldados portugueses inva
+    4.2 min  e a abadeça, Joana Angélica, é morta tentando impedir a entrada.
+    4.3 min  No interior baiano, uma jovem chamada Maria Quitérria corta o cabelo,
+    4.3 min  veste roupas de homem e se alista como soldado.
+    4.4 min  Ela luta tão bem que quando a descoberta, deixam que continue,
+    4.5 min  virar a primeira mulher a combater num exército brasileiro.
+    4.5 min  O governo contrata até um almirante inglês, Lorde Cochran, para comand
+    4.6 min  Em 2 de julho de 1823, as tropas portuguesas deixam Salvador.
+    4.7 min  Até hoje, na Bahia, o 2 de julho é a grande data da independência.
+    4.8 min  Em 1825, Portugal finalmente reconhece o Brasil como país independente
+    4.8 min  mas com uma condição.
+    4.9 min  O Brasil paga a Portugal 2 milhões de libras esterdinas.
+    5.0 min  E para pagar, o Brasil pega dinheiro emprestado na Inglaterra.
+ok: brasil1/audio/whisper-10.json (773 palavras, 631s)

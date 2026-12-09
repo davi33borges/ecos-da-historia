@@ -1,0 +1,4335 @@
+[
+  {
+    "text": "Capítulo",
+    "startMs": 0,
+    "endMs": 440,
+    "timestampMs": 220,
+    "confidence": 0.745
+  },
+  {
+    "text": " 7",
+    "startMs": 440,
+    "endMs": 800,
+    "timestampMs": 620,
+    "confidence": 0.942
+  },
+  {
+    "text": " –",
+    "startMs": 800,
+    "endMs": 1440,
+    "timestampMs": 1120,
+    "confidence": 0.124
+  },
+  {
+    "text": " 11",
+    "startMs": 1440,
+    "endMs": 1820,
+    "timestampMs": 1630,
+    "confidence": 0.629
+  },
+  {
+    "text": " dias",
+    "startMs": 1820,
+    "endMs": 2280,
+    "timestampMs": 2050,
+    "confidence": 0.761
+  },
+  {
+    "text": " de",
+    "startMs": 2280,
+    "endMs": 2460,
+    "timestampMs": 2370,
+    "confidence": 0.996
+  },
+  {
+    "text": " agosto",
+    "startMs": 2460,
+    "endMs": 2900,
+    "timestampMs": 2680,
+    "confidence": 0.896
+  },
+  {
+    "text": " No",
+    "startMs": 3560,
+    "endMs": 3920,
+    "timestampMs": 3740,
+    "confidence": 0.588
+  },
+  {
+    "text": " verão",
+    "startMs": 3920,
+    "endMs": 4240,
+    "timestampMs": 4080,
+    "confidence": 0.994
+  },
+  {
+    "text": " de",
+    "startMs": 4240,
+    "endMs": 4420,
+    "timestampMs": 4330,
+    "confidence": 0.997
+  },
+  {
+    "text": " 2021,",
+    "startMs": 4420,
+    "endMs": 5260,
+    "timestampMs": 4840,
+    "confidence": 0.998
+  },
+  {
+    "text": " enquanto",
+    "startMs": 5820,
+    "endMs": 6200,
+    "timestampMs": 6010,
+    "confidence": 0.943
+  },
+  {
+    "text": " os",
+    "startMs": 6200,
+    "endMs": 6460,
+    "timestampMs": 6330,
+    "confidence": 0.996
+  },
+  {
+    "text": " americanos",
+    "startMs": 6460,
+    "endMs": 7060,
+    "timestampMs": 6760,
+    "confidence": 0.991
+  },
+  {
+    "text": " fazem",
+    "startMs": 7060,
+    "endMs": 7380,
+    "timestampMs": 7220,
+    "confidence": 0.993
+  },
+  {
+    "text": " as",
+    "startMs": 7380,
+    "endMs": 7580,
+    "timestampMs": 7480,
+    "confidence": 0.997
+  },
+  {
+    "text": " malas,",
+    "startMs": 7580,
+    "endMs": 8020,
+    "timestampMs": 7800,
+    "confidence": 0.994
+  },
+  {
+    "text": " o",
+    "startMs": 8500,
+    "endMs": 8600,
+    "timestampMs": 8550,
+    "confidence": 0.992
+  },
+  {
+    "text": " Talibã",
+    "startMs": 8600,
+    "endMs": 9000,
+    "timestampMs": 8800,
+    "confidence": 0.576
+  },
+  {
+    "text": " avança.",
+    "startMs": 9000,
+    "endMs": 9640,
+    "timestampMs": 9320,
+    "confidence": 0.976
+  },
+  {
+    "text": " Muitas",
+    "startMs": 10380,
+    "endMs": 10680,
+    "timestampMs": 10530,
+    "confidence": 0.981
+  },
+  {
+    "text": " cidades",
+    "startMs": 10680,
+    "endMs": 11040,
+    "timestampMs": 10860,
+    "confidence": 0.998
+  },
+  {
+    "text": " caem",
+    "startMs": 11040,
+    "endMs": 11420,
+    "timestampMs": 11230,
+    "confidence": 0.989
+  },
+  {
+    "text": " quase",
+    "startMs": 11420,
+    "endMs": 11760,
+    "timestampMs": 11590,
+    "confidence": 0.99
+  },
+  {
+    "text": " sem",
+    "startMs": 11760,
+    "endMs": 12120,
+    "timestampMs": 11940,
+    "confidence": 0.996
+  },
+  {
+    "text": " combate.",
+    "startMs": 12120,
+    "endMs": 12560,
+    "timestampMs": 12340,
+    "confidence": 0.992
+  },
+  {
+    "text": " Soldados",
+    "startMs": 13080,
+    "endMs": 13500,
+    "timestampMs": 13290,
+    "confidence": 0.989
+  },
+  {
+    "text": " afegãos",
+    "startMs": 13500,
+    "endMs": 14020,
+    "timestampMs": 13760,
+    "confidence": 0.793
+  },
+  {
+    "text": " sem",
+    "startMs": 14020,
+    "endMs": 14380,
+    "timestampMs": 14200,
+    "confidence": 0.84
+  },
+  {
+    "text": " salário",
+    "startMs": 14380,
+    "endMs": 14840,
+    "timestampMs": 14610,
+    "confidence": 0.998
+  },
+  {
+    "text": " aviam",
+    "startMs": 14840,
+    "endMs": 15080,
+    "timestampMs": 14960,
+    "confidence": 0.74
+  },
+  {
+    "text": " meses",
+    "startMs": 15080,
+    "endMs": 15560,
+    "timestampMs": 15320,
+    "confidence": 0.992
+  },
+  {
+    "text": " e",
+    "startMs": 15560,
+    "endMs": 16040,
+    "timestampMs": 15800,
+    "confidence": 0.885
+  },
+  {
+    "text": " sem",
+    "startMs": 16040,
+    "endMs": 16200,
+    "timestampMs": 16120,
+    "confidence": 0.709
+  },
+  {
+    "text": " apoio",
+    "startMs": 16200,
+    "endMs": 16560,
+    "timestampMs": 16380,
+    "confidence": 0.995
+  },
+  {
+    "text": " aéreo",
+    "startMs": 16560,
+    "endMs": 17080,
+    "timestampMs": 16820,
+    "confidence": 0.99
+  },
+  {
+    "text": " se",
+    "startMs": 17080,
+    "endMs": 17360,
+    "timestampMs": 17220,
+    "confidence": 0.942
+  },
+  {
+    "text": " rendem",
+    "startMs": 17360,
+    "endMs": 17800,
+    "timestampMs": 17580,
+    "confidence": 0.997
+  },
+  {
+    "text": " ou",
+    "startMs": 17800,
+    "endMs": 18080,
+    "timestampMs": 17940,
+    "confidence": 0.982
+  },
+  {
+    "text": " trocam",
+    "startMs": 18080,
+    "endMs": 18460,
+    "timestampMs": 18270,
+    "confidence": 0.996
+  },
+  {
+    "text": " de",
+    "startMs": 18460,
+    "endMs": 18620,
+    "timestampMs": 18540,
+    "confidence": 0.998
+  },
+  {
+    "text": " lado.",
+    "startMs": 18620,
+    "endMs": 18900,
+    "timestampMs": 18760,
+    "confidence": 0.989
+  },
+  {
+    "text": " Em",
+    "startMs": 19880,
+    "endMs": 20080,
+    "timestampMs": 19980,
+    "confidence": 0.995
+  },
+  {
+    "text": " 6",
+    "startMs": 20080,
+    "endMs": 20260,
+    "timestampMs": 20170,
+    "confidence": 0.953
+  },
+  {
+    "text": " de",
+    "startMs": 20260,
+    "endMs": 20440,
+    "timestampMs": 20350,
+    "confidence": 0.998
+  },
+  {
+    "text": " agosto,",
+    "startMs": 20440,
+    "endMs": 20760,
+    "timestampMs": 20600,
+    "confidence": 0.987
+  },
+  {
+    "text": " cai",
+    "startMs": 21020,
+    "endMs": 21280,
+    "timestampMs": 21150,
+    "confidence": 0.468
+  },
+  {
+    "text": " a",
+    "startMs": 21280,
+    "endMs": 21360,
+    "timestampMs": 21320,
+    "confidence": 0.988
+  },
+  {
+    "text": " primeira",
+    "startMs": 21360,
+    "endMs": 21700,
+    "timestampMs": 21530,
+    "confidence": 0.941
+  },
+  {
+    "text": " capital",
+    "startMs": 21700,
+    "endMs": 22240,
+    "timestampMs": 21970,
+    "confidence": 0.972
+  },
+  {
+    "text": " de",
+    "startMs": 22240,
+    "endMs": 22380,
+    "timestampMs": 22310,
+    "confidence": 0.994
+  },
+  {
+    "text": " província.",
+    "startMs": 22380,
+    "endMs": 22900,
+    "timestampMs": 22640,
+    "confidence": 0.94
+  },
+  {
+    "text": " Em",
+    "startMs": 23360,
+    "endMs": 23540,
+    "timestampMs": 23450,
+    "confidence": 0.997
+  },
+  {
+    "text": " pouco",
+    "startMs": 23540,
+    "endMs": 23700,
+    "timestampMs": 23620,
+    "confidence": 0.98
+  },
+  {
+    "text": " mais",
+    "startMs": 23700,
+    "endMs": 23940,
+    "timestampMs": 23820,
+    "confidence": 0.998
+  },
+  {
+    "text": " de",
+    "startMs": 23940,
+    "endMs": 24140,
+    "timestampMs": 24040,
+    "confidence": 0.997
+  },
+  {
+    "text": " uma",
+    "startMs": 24140,
+    "endMs": 24320,
+    "timestampMs": 24230,
+    "confidence": 0.939
+  },
+  {
+    "text": " semana,",
+    "startMs": 24320,
+    "endMs": 24760,
+    "timestampMs": 24540,
+    "confidence": 0.993
+  },
+  {
+    "text": " caem",
+    "startMs": 25080,
+    "endMs": 25240,
+    "timestampMs": 25160,
+    "confidence": 0.977
+  },
+  {
+    "text": " quase",
+    "startMs": 25240,
+    "endMs": 25460,
+    "timestampMs": 25350,
+    "confidence": 0.998
+  },
+  {
+    "text": " todas.",
+    "startMs": 25460,
+    "endMs": 25820,
+    "timestampMs": 25640,
+    "confidence": 0.999
+  },
+  {
+    "text": " 15",
+    "startMs": 26740,
+    "endMs": 27080,
+    "timestampMs": 26910,
+    "confidence": 0.695
+  },
+  {
+    "text": " de",
+    "startMs": 27080,
+    "endMs": 27360,
+    "timestampMs": 27220,
+    "confidence": 0.949
+  },
+  {
+    "text": " agosto",
+    "startMs": 27360,
+    "endMs": 27660,
+    "timestampMs": 27510,
+    "confidence": 0.954
+  },
+  {
+    "text": " de",
+    "startMs": 27660,
+    "endMs": 27880,
+    "timestampMs": 27770,
+    "confidence": 0.985
+  },
+  {
+    "text": " 2021,",
+    "startMs": 27880,
+    "endMs": 28580,
+    "timestampMs": 28230,
+    "confidence": 0.99
+  },
+  {
+    "text": " os",
+    "startMs": 29400,
+    "endMs": 29620,
+    "timestampMs": 29510,
+    "confidence": 0.951
+  },
+  {
+    "text": " talibãs",
+    "startMs": 29620,
+    "endMs": 30180,
+    "timestampMs": 29900,
+    "confidence": 0.935
+  },
+  {
+    "text": " chegam",
+    "startMs": 30180,
+    "endMs": 30500,
+    "timestampMs": 30340,
+    "confidence": 0.988
+  },
+  {
+    "text": " às",
+    "startMs": 30500,
+    "endMs": 30680,
+    "timestampMs": 30590,
+    "confidence": 0.832
+  },
+  {
+    "text": " portas",
+    "startMs": 30680,
+    "endMs": 31100,
+    "timestampMs": 30890,
+    "confidence": 0.991
+  },
+  {
+    "text": " de",
+    "startMs": 31100,
+    "endMs": 31220,
+    "timestampMs": 31160,
+    "confidence": 0.989
+  },
+  {
+    "text": " Kabul.",
+    "startMs": 31220,
+    "endMs": 31440,
+    "timestampMs": 31330,
+    "confidence": 0.802
+  },
+  {
+    "text": " O",
+    "startMs": 32240,
+    "endMs": 32380,
+    "timestampMs": 32310,
+    "confidence": 0.993
+  },
+  {
+    "text": " presidente",
+    "startMs": 32380,
+    "endMs": 32740,
+    "timestampMs": 32560,
+    "confidence": 0.968
+  },
+  {
+    "text": " Ashraf",
+    "startMs": 32740,
+    "endMs": 33180,
+    "timestampMs": 32960,
+    "confidence": 0.897
+  },
+  {
+    "text": " Ghani",
+    "startMs": 33180,
+    "endMs": 33660,
+    "timestampMs": 33420,
+    "confidence": 0.808
+  },
+  {
+    "text": " entra",
+    "startMs": 33660,
+    "endMs": 34060,
+    "timestampMs": 33860,
+    "confidence": 0.986
+  },
+  {
+    "text": " num",
+    "startMs": 34060,
+    "endMs": 34220,
+    "timestampMs": 34140,
+    "confidence": 0.779
+  },
+  {
+    "text": " helicóptero",
+    "startMs": 34220,
+    "endMs": 34940,
+    "timestampMs": 34580,
+    "confidence": 0.973
+  },
+  {
+    "text": " e",
+    "startMs": 34940,
+    "endMs": 35160,
+    "timestampMs": 35050,
+    "confidence": 0.974
+  },
+  {
+    "text": " foge",
+    "startMs": 35160,
+    "endMs": 35540,
+    "timestampMs": 35350,
+    "confidence": 0.988
+  },
+  {
+    "text": " do",
+    "startMs": 35540,
+    "endMs": 35700,
+    "timestampMs": 35620,
+    "confidence": 0.986
+  },
+  {
+    "text": " país.",
+    "startMs": 35700,
+    "endMs": 35920,
+    "timestampMs": 35810,
+    "confidence": 0.98
+  },
+  {
+    "text": " À",
+    "startMs": 36780,
+    "endMs": 36940,
+    "timestampMs": 36860,
+    "confidence": 0.887
+  },
+  {
+    "text": " noite,",
+    "startMs": 36940,
+    "endMs": 37080,
+    "timestampMs": 37010,
+    "confidence": 0.999
+  },
+  {
+    "text": " combatentes",
+    "startMs": 37540,
+    "endMs": 38060,
+    "timestampMs": 37800,
+    "confidence": 0.985
+  },
+  {
+    "text": " do",
+    "startMs": 38060,
+    "endMs": 38260,
+    "timestampMs": 38160,
+    "confidence": 0.992
+  },
+  {
+    "text": " talibã",
+    "startMs": 38260,
+    "endMs": 38660,
+    "timestampMs": 38460,
+    "confidence": 0.801
+  },
+  {
+    "text": " posam",
+    "startMs": 38660,
+    "endMs": 39000,
+    "timestampMs": 38830,
+    "confidence": 0.975
+  },
+  {
+    "text": " para",
+    "startMs": 39000,
+    "endMs": 39180,
+    "timestampMs": 39090,
+    "confidence": 0.999
+  },
+  {
+    "text": " fotos",
+    "startMs": 39180,
+    "endMs": 39460,
+    "timestampMs": 39320,
+    "confidence": 0.987
+  },
+  {
+    "text": " sentados",
+    "startMs": 39460,
+    "endMs": 40120,
+    "timestampMs": 39790,
+    "confidence": 0.989
+  },
+  {
+    "text": " à",
+    "startMs": 40120,
+    "endMs": 40300,
+    "timestampMs": 40210,
+    "confidence": 0.779
+  },
+  {
+    "text": " mesa",
+    "startMs": 40300,
+    "endMs": 40580,
+    "timestampMs": 40440,
+    "confidence": 0.995
+  },
+  {
+    "text": " dele",
+    "startMs": 40580,
+    "endMs": 41020,
+    "timestampMs": 40800,
+    "confidence": 0.996
+  },
+  {
+    "text": " no",
+    "startMs": 41020,
+    "endMs": 41340,
+    "timestampMs": 41180,
+    "confidence": 0.814
+  },
+  {
+    "text": " palácio",
+    "startMs": 41340,
+    "endMs": 41780,
+    "timestampMs": 41560,
+    "confidence": 0.838
+  },
+  {
+    "text": " presidencial.",
+    "startMs": 41780,
+    "endMs": 42380,
+    "timestampMs": 42080,
+    "confidence": 0.976
+  },
+  {
+    "text": " Em",
+    "startMs": 43200,
+    "endMs": 43560,
+    "timestampMs": 43380,
+    "confidence": 0.992
+  },
+  {
+    "text": " Kabul,",
+    "startMs": 43560,
+    "endMs": 43820,
+    "timestampMs": 43690,
+    "confidence": 0.991
+  },
+  {
+    "text": " as",
+    "startMs": 44240,
+    "endMs": 44360,
+    "timestampMs": 44300,
+    "confidence": 0.997
+  },
+  {
+    "text": " mulheres",
+    "startMs": 44360,
+    "endMs": 44560,
+    "timestampMs": 44460,
+    "confidence": 1.0
+  },
+  {
+    "text": " correm",
+    "startMs": 44560,
+    "endMs": 45120,
+    "timestampMs": 44840,
+    "confidence": 0.982
+  },
+  {
+    "text": " para",
+    "startMs": 45120,
+    "endMs": 45280,
+    "timestampMs": 45200,
+    "confidence": 0.895
+  },
+  {
+    "text": " casa.",
+    "startMs": 45280,
+    "endMs": 45580,
+    "timestampMs": 45430,
+    "confidence": 0.908
+  },
+  {
+    "text": " Donos",
+    "startMs": 46220,
+    "endMs": 46600,
+    "timestampMs": 46410,
+    "confidence": 0.95
+  },
+  {
+    "text": " de",
+    "startMs": 46600,
+    "endMs": 46740,
+    "timestampMs": 46670,
+    "confidence": 0.994
+  },
+  {
+    "text": " salões",
+    "startMs": 46740,
+    "endMs": 47080,
+    "timestampMs": 46910,
+    "confidence": 0.978
+  },
+  {
+    "text": " de",
+    "startMs": 47080,
+    "endMs": 47220,
+    "timestampMs": 47150,
+    "confidence": 0.996
+  },
+  {
+    "text": " beleza",
+    "startMs": 47220,
+    "endMs": 47560,
+    "timestampMs": 47390,
+    "confidence": 0.978
+  },
+  {
+    "text": " pintam",
+    "startMs": 47560,
+    "endMs": 47980,
+    "timestampMs": 47770,
+    "confidence": 0.998
+  },
+  {
+    "text": " de",
+    "startMs": 47980,
+    "endMs": 48120,
+    "timestampMs": 48050,
+    "confidence": 0.994
+  },
+  {
+    "text": " branco",
+    "startMs": 48120,
+    "endMs": 48580,
+    "timestampMs": 48350,
+    "confidence": 0.992
+  },
+  {
+    "text": " os",
+    "startMs": 48580,
+    "endMs": 48760,
+    "timestampMs": 48670,
+    "confidence": 0.967
+  },
+  {
+    "text": " cartazes",
+    "startMs": 48760,
+    "endMs": 49340,
+    "timestampMs": 49050,
+    "confidence": 0.961
+  },
+  {
+    "text": " com",
+    "startMs": 49340,
+    "endMs": 49500,
+    "timestampMs": 49420,
+    "confidence": 0.991
+  },
+  {
+    "text": " rostos",
+    "startMs": 49500,
+    "endMs": 49960,
+    "timestampMs": 49730,
+    "confidence": 0.966
+  },
+  {
+    "text": " de",
+    "startMs": 49960,
+    "endMs": 50080,
+    "timestampMs": 50020,
+    "confidence": 0.999
+  },
+  {
+    "text": " mulheres.",
+    "startMs": 50080,
+    "endMs": 50420,
+    "timestampMs": 50250,
+    "confidence": 0.998
+  },
+  {
+    "text": " Estudantes",
+    "startMs": 50980,
+    "endMs": 51600,
+    "timestampMs": 51290,
+    "confidence": 0.662
+  },
+  {
+    "text": " queimam",
+    "startMs": 51600,
+    "endMs": 51960,
+    "timestampMs": 51780,
+    "confidence": 0.975
+  },
+  {
+    "text": " diplomas",
+    "startMs": 51960,
+    "endMs": 52540,
+    "timestampMs": 52250,
+    "confidence": 0.793
+  },
+  {
+    "text": " e",
+    "startMs": 52540,
+    "endMs": 52840,
+    "timestampMs": 52690,
+    "confidence": 0.98
+  },
+  {
+    "text": " documentos",
+    "startMs": 52840,
+    "endMs": 53480,
+    "timestampMs": 53160,
+    "confidence": 0.994
+  },
+  {
+    "text": " com",
+    "startMs": 53480,
+    "endMs": 53740,
+    "timestampMs": 53610,
+    "confidence": 0.973
+  },
+  {
+    "text": " medo",
+    "startMs": 53740,
+    "endMs": 54000,
+    "timestampMs": 53870,
+    "confidence": 0.984
+  },
+  {
+    "text": " de",
+    "startMs": 54000,
+    "endMs": 54200,
+    "timestampMs": 54100,
+    "confidence": 0.999
+  },
+  {
+    "text": " serem",
+    "startMs": 54200,
+    "endMs": 54420,
+    "timestampMs": 54310,
+    "confidence": 0.962
+  },
+  {
+    "text": " identificadas.",
+    "startMs": 54420,
+    "endMs": 55080,
+    "timestampMs": 54750,
+    "confidence": 0.977
+  },
+  {
+    "text": " Milhares",
+    "startMs": 56120,
+    "endMs": 56740,
+    "timestampMs": 56430,
+    "confidence": 0.982
+  },
+  {
+    "text": " de",
+    "startMs": 56740,
+    "endMs": 56860,
+    "timestampMs": 56800,
+    "confidence": 0.996
+  },
+  {
+    "text": " pessoas",
+    "startMs": 56860,
+    "endMs": 57200,
+    "timestampMs": 57030,
+    "confidence": 0.998
+  },
+  {
+    "text": " correm",
+    "startMs": 57200,
+    "endMs": 57560,
+    "timestampMs": 57380,
+    "confidence": 0.974
+  },
+  {
+    "text": " para",
+    "startMs": 57560,
+    "endMs": 57720,
+    "timestampMs": 57640,
+    "confidence": 0.829
+  },
+  {
+    "text": " o",
+    "startMs": 57720,
+    "endMs": 57880,
+    "timestampMs": 57800,
+    "confidence": 0.97
+  },
+  {
+    "text": " único",
+    "startMs": 57880,
+    "endMs": 58120,
+    "timestampMs": 58000,
+    "confidence": 0.992
+  },
+  {
+    "text": " lugar",
+    "startMs": 58120,
+    "endMs": 58560,
+    "timestampMs": 58340,
+    "confidence": 0.995
+  },
+  {
+    "text": " que",
+    "startMs": 58560,
+    "endMs": 58920,
+    "timestampMs": 58740,
+    "confidence": 0.989
+  },
+  {
+    "text": " ainda",
+    "startMs": 58920,
+    "endMs": 59080,
+    "timestampMs": 59000,
+    "confidence": 0.981
+  },
+  {
+    "text": " parecia",
+    "startMs": 59080,
+    "endMs": 59580,
+    "timestampMs": 59330,
+    "confidence": 0.955
+  },
+  {
+    "text": " uma",
+    "startMs": 59580,
+    "endMs": 59740,
+    "timestampMs": 59660,
+    "confidence": 0.969
+  },
+  {
+    "text": " saída,",
+    "startMs": 59740,
+    "endMs": 60120,
+    "timestampMs": 59930,
+    "confidence": 0.998
+  },
+  {
+    "text": " o",
+    "startMs": 60720,
+    "endMs": 60880,
+    "timestampMs": 60800,
+    "confidence": 0.985
+  },
+  {
+    "text": " aeroporto.",
+    "startMs": 60880,
+    "endMs": 61520,
+    "timestampMs": 61200,
+    "confidence": 0.984
+  },
+  {
+    "text": " No",
+    "startMs": 62500,
+    "endMs": 62620,
+    "timestampMs": 62560,
+    "confidence": 0.953
+  },
+  {
+    "text": " dia",
+    "startMs": 62620,
+    "endMs": 62760,
+    "timestampMs": 62690,
+    "confidence": 0.998
+  },
+  {
+    "text": " seguinte,",
+    "startMs": 62760,
+    "endMs": 63080,
+    "timestampMs": 62920,
+    "confidence": 0.999
+  },
+  {
+    "text": " um",
+    "startMs": 63600,
+    "endMs": 63680,
+    "timestampMs": 63640,
+    "confidence": 0.572
+  },
+  {
+    "text": " mundo",
+    "startMs": 63680,
+    "endMs": 63900,
+    "timestampMs": 63790,
+    "confidence": 0.999
+  },
+  {
+    "text": " assiste",
+    "startMs": 63900,
+    "endMs": 64340,
+    "timestampMs": 64120,
+    "confidence": 0.991
+  },
+  {
+    "text": " à",
+    "startMs": 64340,
+    "endMs": 64440,
+    "timestampMs": 64390,
+    "confidence": 0.504
+  },
+  {
+    "text": " imagens",
+    "startMs": 64440,
+    "endMs": 64820,
+    "timestampMs": 64630,
+    "confidence": 0.981
+  },
+  {
+    "text": " inacreditáveis.",
+    "startMs": 64820,
+    "endMs": 65700,
+    "timestampMs": 65260,
+    "confidence": 0.982
+  },
+  {
+    "text": " Uma",
+    "startMs": 66300,
+    "endMs": 66500,
+    "timestampMs": 66400,
+    "confidence": 0.989
+  },
+  {
+    "text": " multidão",
+    "startMs": 66500,
+    "endMs": 67060,
+    "timestampMs": 66780,
+    "confidence": 0.996
+  },
+  {
+    "text": " invade",
+    "startMs": 67060,
+    "endMs": 67300,
+    "timestampMs": 67180,
+    "confidence": 0.946
+  },
+  {
+    "text": " a",
+    "startMs": 67300,
+    "endMs": 67540,
+    "timestampMs": 67420,
+    "confidence": 0.987
+  },
+  {
+    "text": " pista.",
+    "startMs": 67540,
+    "endMs": 67780,
+    "timestampMs": 67660,
+    "confidence": 0.997
+  },
+  {
+    "text": " Centenas",
+    "startMs": 68420,
+    "endMs": 68880,
+    "timestampMs": 68650,
+    "confidence": 0.967
+  },
+  {
+    "text": " de",
+    "startMs": 68880,
+    "endMs": 69080,
+    "timestampMs": 68980,
+    "confidence": 0.996
+  },
+  {
+    "text": " pessoas",
+    "startMs": 69080,
+    "endMs": 69440,
+    "timestampMs": 69260,
+    "confidence": 0.997
+  },
+  {
+    "text": " correm",
+    "startMs": 69440,
+    "endMs": 69940,
+    "timestampMs": 69690,
+    "confidence": 0.983
+  },
+  {
+    "text": " ao",
+    "startMs": 69940,
+    "endMs": 70060,
+    "timestampMs": 70000,
+    "confidence": 0.994
+  },
+  {
+    "text": " lado",
+    "startMs": 70060,
+    "endMs": 70300,
+    "timestampMs": 70180,
+    "confidence": 0.998
+  },
+  {
+    "text": " de",
+    "startMs": 70300,
+    "endMs": 70500,
+    "timestampMs": 70400,
+    "confidence": 0.999
+  },
+  {
+    "text": " um",
+    "startMs": 70500,
+    "endMs": 70580,
+    "timestampMs": 70540,
+    "confidence": 0.994
+  },
+  {
+    "text": " avião",
+    "startMs": 70580,
+    "endMs": 70820,
+    "timestampMs": 70700,
+    "confidence": 0.999
+  },
+  {
+    "text": " de",
+    "startMs": 70820,
+    "endMs": 70980,
+    "timestampMs": 70900,
+    "confidence": 0.997
+  },
+  {
+    "text": " carga",
+    "startMs": 70980,
+    "endMs": 71220,
+    "timestampMs": 71100,
+    "confidence": 0.982
+  },
+  {
+    "text": " americano",
+    "startMs": 71220,
+    "endMs": 71820,
+    "timestampMs": 71520,
+    "confidence": 0.991
+  },
+  {
+    "text": " que",
+    "startMs": 71820,
+    "endMs": 72040,
+    "timestampMs": 71930,
+    "confidence": 0.87
+  },
+  {
+    "text": " está",
+    "startMs": 72040,
+    "endMs": 72240,
+    "timestampMs": 72140,
+    "confidence": 0.996
+  },
+  {
+    "text": " decolando.",
+    "startMs": 72240,
+    "endMs": 72700,
+    "timestampMs": 72470,
+    "confidence": 0.989
+  },
+  {
+    "text": " Algumas",
+    "startMs": 73240,
+    "endMs": 73780,
+    "timestampMs": 73510,
+    "confidence": 0.984
+  },
+  {
+    "text": " se",
+    "startMs": 73780,
+    "endMs": 74040,
+    "timestampMs": 73910,
+    "confidence": 0.988
+  },
+  {
+    "text": " agarram",
+    "startMs": 74040,
+    "endMs": 74520,
+    "timestampMs": 74280,
+    "confidence": 0.947
+  },
+  {
+    "text": " ao",
+    "startMs": 74520,
+    "endMs": 74760,
+    "timestampMs": 74640,
+    "confidence": 0.985
+  },
+  {
+    "text": " trem",
+    "startMs": 74760,
+    "endMs": 74920,
+    "timestampMs": 74840,
+    "confidence": 0.991
+  },
+  {
+    "text": " de",
+    "startMs": 74920,
+    "endMs": 75060,
+    "timestampMs": 74990,
+    "confidence": 0.981
+  },
+  {
+    "text": " pouso",
+    "startMs": 75060,
+    "endMs": 75400,
+    "timestampMs": 75230,
+    "confidence": 0.952
+  },
+  {
+    "text": " e",
+    "startMs": 75400,
+    "endMs": 76060,
+    "timestampMs": 75730,
+    "confidence": 0.725
+  },
+  {
+    "text": " caem",
+    "startMs": 76060,
+    "endMs": 76480,
+    "timestampMs": 76270,
+    "confidence": 0.969
+  },
+  {
+    "text": " já",
+    "startMs": 76480,
+    "endMs": 76840,
+    "timestampMs": 76660,
+    "confidence": 0.908
+  },
+  {
+    "text": " no",
+    "startMs": 76840,
+    "endMs": 77000,
+    "timestampMs": 76920,
+    "confidence": 0.997
+  },
+  {
+    "text": " ar.",
+    "startMs": 77000,
+    "endMs": 77180,
+    "timestampMs": 77090,
+    "confidence": 0.996
+  },
+  {
+    "text": " Uma",
+    "startMs": 77880,
+    "endMs": 78180,
+    "timestampMs": 78030,
+    "confidence": 0.445
+  },
+  {
+    "text": " delas",
+    "startMs": 78180,
+    "endMs": 78540,
+    "timestampMs": 78360,
+    "confidence": 0.982
+  },
+  {
+    "text": " era",
+    "startMs": 78540,
+    "endMs": 78660,
+    "timestampMs": 78600,
+    "confidence": 0.985
+  },
+  {
+    "text": " um",
+    "startMs": 78660,
+    "endMs": 78780,
+    "timestampMs": 78720,
+    "confidence": 0.99
+  },
+  {
+    "text": " garoto",
+    "startMs": 78780,
+    "endMs": 79080,
+    "timestampMs": 78930,
+    "confidence": 0.999
+  },
+  {
+    "text": " de",
+    "startMs": 79080,
+    "endMs": 79240,
+    "timestampMs": 79160,
+    "confidence": 0.998
+  },
+  {
+    "text": " 17",
+    "startMs": 79240,
+    "endMs": 79680,
+    "timestampMs": 79460,
+    "confidence": 0.948
+  },
+  {
+    "text": " anos,",
+    "startMs": 79680,
+    "endMs": 79980,
+    "timestampMs": 79830,
+    "confidence": 0.996
+  },
+  {
+    "text": " Zaqi",
+    "startMs": 80360,
+    "endMs": 80740,
+    "timestampMs": 80550,
+    "confidence": 0.337
+  },
+  {
+    "text": " Anuari,",
+    "startMs": 80740,
+    "endMs": 81160,
+    "timestampMs": 80950,
+    "confidence": 0.777
+  },
+  {
+    "text": " jogador",
+    "startMs": 81560,
+    "endMs": 81980,
+    "timestampMs": 81770,
+    "confidence": 0.997
+  },
+  {
+    "text": " da",
+    "startMs": 81980,
+    "endMs": 82160,
+    "timestampMs": 82070,
+    "confidence": 0.993
+  },
+  {
+    "text": " seleção",
+    "startMs": 82160,
+    "endMs": 82580,
+    "timestampMs": 82370,
+    "confidence": 0.842
+  },
+  {
+    "text": " juvenil",
+    "startMs": 82580,
+    "endMs": 83000,
+    "timestampMs": 82790,
+    "confidence": 0.947
+  },
+  {
+    "text": " de",
+    "startMs": 83000,
+    "endMs": 83120,
+    "timestampMs": 83060,
+    "confidence": 0.981
+  },
+  {
+    "text": " futebol",
+    "startMs": 83120,
+    "endMs": 83480,
+    "timestampMs": 83300,
+    "confidence": 0.995
+  },
+  {
+    "text": " do",
+    "startMs": 83480,
+    "endMs": 83580,
+    "timestampMs": 83530,
+    "confidence": 0.976
+  },
+  {
+    "text": " país.",
+    "startMs": 83580,
+    "endMs": 83780,
+    "timestampMs": 83680,
+    "confidence": 0.974
+  },
+  {
+    "text": " Dois",
+    "startMs": 84700,
+    "endMs": 85300,
+    "timestampMs": 85000,
+    "confidence": 0.981
+  },
+  {
+    "text": " dias",
+    "startMs": 85300,
+    "endMs": 85520,
+    "timestampMs": 85410,
+    "confidence": 0.997
+  },
+  {
+    "text": " depois,",
+    "startMs": 85520,
+    "endMs": 85800,
+    "timestampMs": 85660,
+    "confidence": 0.998
+  },
+  {
+    "text": " o",
+    "startMs": 86280,
+    "endMs": 86340,
+    "timestampMs": 86310,
+    "confidence": 0.983
+  },
+  {
+    "text": " portavoz",
+    "startMs": 86340,
+    "endMs": 86740,
+    "timestampMs": 86540,
+    "confidence": 0.644
+  },
+  {
+    "text": " do",
+    "startMs": 86740,
+    "endMs": 86900,
+    "timestampMs": 86820,
+    "confidence": 0.99
+  },
+  {
+    "text": " talibã,",
+    "startMs": 86900,
+    "endMs": 87340,
+    "timestampMs": 87120,
+    "confidence": 0.756
+  },
+  {
+    "text": " Zabiullah",
+    "startMs": 87600,
+    "endMs": 88060,
+    "timestampMs": 87830,
+    "confidence": 0.797
+  },
+  {
+    "text": " Mujiahid,",
+    "startMs": 88060,
+    "endMs": 88580,
+    "timestampMs": 88320,
+    "confidence": 0.509
+  },
+  {
+    "text": " da",
+    "startMs": 89020,
+    "endMs": 89100,
+    "timestampMs": 89060,
+    "confidence": 0.758
+  },
+  {
+    "text": " sua",
+    "startMs": 89100,
+    "endMs": 89280,
+    "timestampMs": 89190,
+    "confidence": 0.998
+  },
+  {
+    "text": " primeira",
+    "startMs": 89280,
+    "endMs": 89640,
+    "timestampMs": 89460,
+    "confidence": 0.991
+  },
+  {
+    "text": " entrevista",
+    "startMs": 89640,
+    "endMs": 90200,
+    "timestampMs": 89920,
+    "confidence": 0.999
+  },
+  {
+    "text": " coletiva.",
+    "startMs": 90200,
+    "endMs": 90800,
+    "timestampMs": 90500,
+    "confidence": 0.979
+  },
+  {
+    "text": " Promete",
+    "startMs": 91420,
+    "endMs": 91800,
+    "timestampMs": 91610,
+    "confidence": 0.856
+  },
+  {
+    "text": " perdão",
+    "startMs": 91800,
+    "endMs": 92180,
+    "timestampMs": 91990,
+    "confidence": 0.985
+  },
+  {
+    "text": " para",
+    "startMs": 92180,
+    "endMs": 92380,
+    "timestampMs": 92280,
+    "confidence": 0.795
+  },
+  {
+    "text": " quem",
+    "startMs": 92380,
+    "endMs": 92500,
+    "timestampMs": 92440,
+    "confidence": 0.997
+  },
+  {
+    "text": " trabalhou",
+    "startMs": 92500,
+    "endMs": 92900,
+    "timestampMs": 92700,
+    "confidence": 0.975
+  },
+  {
+    "text": " com",
+    "startMs": 92900,
+    "endMs": 93060,
+    "timestampMs": 92980,
+    "confidence": 0.996
+  },
+  {
+    "text": " os",
+    "startMs": 93060,
+    "endMs": 93180,
+    "timestampMs": 93120,
+    "confidence": 0.974
+  },
+  {
+    "text": " estrangeiros",
+    "startMs": 93180,
+    "endMs": 93740,
+    "timestampMs": 93460,
+    "confidence": 0.994
+  },
+  {
+    "text": " e",
+    "startMs": 93740,
+    "endMs": 94420,
+    "timestampMs": 94080,
+    "confidence": 0.631
+  },
+  {
+    "text": " diz",
+    "startMs": 94420,
+    "endMs": 94560,
+    "timestampMs": 94490,
+    "confidence": 0.992
+  },
+  {
+    "text": " que",
+    "startMs": 94560,
+    "endMs": 94660,
+    "timestampMs": 94610,
+    "confidence": 0.999
+  },
+  {
+    "text": " as",
+    "startMs": 94660,
+    "endMs": 94760,
+    "timestampMs": 94710,
+    "confidence": 0.987
+  },
+  {
+    "text": " mulheres",
+    "startMs": 94760,
+    "endMs": 94920,
+    "timestampMs": 94840,
+    "confidence": 0.999
+  },
+  {
+    "text": " vão",
+    "startMs": 94920,
+    "endMs": 95220,
+    "timestampMs": 95070,
+    "confidence": 0.999
+  },
+  {
+    "text": " poder",
+    "startMs": 95220,
+    "endMs": 95440,
+    "timestampMs": 95330,
+    "confidence": 0.997
+  },
+  {
+    "text": " estudar",
+    "startMs": 95440,
+    "endMs": 95940,
+    "timestampMs": 95690,
+    "confidence": 0.998
+  },
+  {
+    "text": " e",
+    "startMs": 95940,
+    "endMs": 96200,
+    "timestampMs": 96070,
+    "confidence": 0.991
+  },
+  {
+    "text": " trabalhar",
+    "startMs": 96200,
+    "endMs": 96600,
+    "timestampMs": 96400,
+    "confidence": 0.997
+  },
+  {
+    "text": " dentro",
+    "startMs": 96600,
+    "endMs": 97340,
+    "timestampMs": 96970,
+    "confidence": 0.811
+  },
+  {
+    "text": " das",
+    "startMs": 97340,
+    "endMs": 97600,
+    "timestampMs": 97470,
+    "confidence": 0.996
+  },
+  {
+    "text": " regras",
+    "startMs": 97600,
+    "endMs": 97980,
+    "timestampMs": 97790,
+    "confidence": 0.973
+  },
+  {
+    "text": " do",
+    "startMs": 97980,
+    "endMs": 98100,
+    "timestampMs": 98040,
+    "confidence": 0.978
+  },
+  {
+    "text": " islam.",
+    "startMs": 98100,
+    "endMs": 98300,
+    "timestampMs": 98200,
+    "confidence": 0.447
+  },
+  {
+    "text": " Em",
+    "startMs": 99060,
+    "endMs": 99340,
+    "timestampMs": 99200,
+    "confidence": 0.986
+  },
+  {
+    "text": " 26",
+    "startMs": 99340,
+    "endMs": 99880,
+    "timestampMs": 99610,
+    "confidence": 0.981
+  },
+  {
+    "text": " de",
+    "startMs": 99880,
+    "endMs": 100100,
+    "timestampMs": 99990,
+    "confidence": 0.997
+  },
+  {
+    "text": " agosto,",
+    "startMs": 100100,
+    "endMs": 100480,
+    "timestampMs": 100290,
+    "confidence": 0.977
+  },
+  {
+    "text": " um",
+    "startMs": 100760,
+    "endMs": 100960,
+    "timestampMs": 100860,
+    "confidence": 0.984
+  },
+  {
+    "text": " homem",
+    "startMs": 100960,
+    "endMs": 101140,
+    "timestampMs": 101050,
+    "confidence": 0.968
+  },
+  {
+    "text": " bomba",
+    "startMs": 101140,
+    "endMs": 101580,
+    "timestampMs": 101360,
+    "confidence": 0.806
+  },
+  {
+    "text": " do",
+    "startMs": 101580,
+    "endMs": 101660,
+    "timestampMs": 101620,
+    "confidence": 0.99
+  },
+  {
+    "text": " Estado",
+    "startMs": 101660,
+    "endMs": 101880,
+    "timestampMs": 101770,
+    "confidence": 0.691
+  },
+  {
+    "text": " Islâmico",
+    "startMs": 101880,
+    "endMs": 102360,
+    "timestampMs": 102120,
+    "confidence": 0.917
+  },
+  {
+    "text": " se",
+    "startMs": 102360,
+    "endMs": 102580,
+    "timestampMs": 102470,
+    "confidence": 0.996
+  },
+  {
+    "text": " esplode",
+    "startMs": 102580,
+    "endMs": 102940,
+    "timestampMs": 102760,
+    "confidence": 0.832
+  },
+  {
+    "text": " no",
+    "startMs": 102940,
+    "endMs": 103160,
+    "timestampMs": 103050,
+    "confidence": 0.994
+  },
+  {
+    "text": " meio",
+    "startMs": 103160,
+    "endMs": 103360,
+    "timestampMs": 103260,
+    "confidence": 0.998
+  },
+  {
+    "text": " da",
+    "startMs": 103360,
+    "endMs": 103500,
+    "timestampMs": 103430,
+    "confidence": 0.995
+  },
+  {
+    "text": " multidão,",
+    "startMs": 103500,
+    "endMs": 103920,
+    "timestampMs": 103710,
+    "confidence": 0.975
+  },
+  {
+    "text": " num",
+    "startMs": 104300,
+    "endMs": 104500,
+    "timestampMs": 104400,
+    "confidence": 0.709
+  },
+  {
+    "text": " dos",
+    "startMs": 104500,
+    "endMs": 104640,
+    "timestampMs": 104570,
+    "confidence": 0.995
+  },
+  {
+    "text": " portões",
+    "startMs": 104640,
+    "endMs": 105060,
+    "timestampMs": 104850,
+    "confidence": 0.988
+  },
+  {
+    "text": " do",
+    "startMs": 105060,
+    "endMs": 105220,
+    "timestampMs": 105140,
+    "confidence": 0.992
+  },
+  {
+    "text": " aeroporto.",
+    "startMs": 105220,
+    "endMs": 105860,
+    "timestampMs": 105540,
+    "confidence": 0.989
+  },
+  {
+    "text": " Morrem",
+    "startMs": 105860,
+    "endMs": 106820,
+    "timestampMs": 106340,
+    "confidence": 0.471
+  },
+  {
+    "text": " cerca",
+    "startMs": 106820,
+    "endMs": 107080,
+    "timestampMs": 106950,
+    "confidence": 0.988
+  },
+  {
+    "text": " de",
+    "startMs": 107080,
+    "endMs": 107280,
+    "timestampMs": 107180,
+    "confidence": 0.998
+  },
+  {
+    "text": " 170",
+    "startMs": 107280,
+    "endMs": 107820,
+    "timestampMs": 107550,
+    "confidence": 0.994
+  },
+  {
+    "text": " afegãos",
+    "startMs": 107820,
+    "endMs": 108480,
+    "timestampMs": 108150,
+    "confidence": 0.895
+  },
+  {
+    "text": " e",
+    "startMs": 108480,
+    "endMs": 108940,
+    "timestampMs": 108710,
+    "confidence": 0.976
+  },
+  {
+    "text": " 13",
+    "startMs": 108940,
+    "endMs": 109240,
+    "timestampMs": 109090,
+    "confidence": 0.896
+  },
+  {
+    "text": " soldados",
+    "startMs": 109240,
+    "endMs": 109660,
+    "timestampMs": 109450,
+    "confidence": 0.993
+  },
+  {
+    "text": " americanos.",
+    "startMs": 109660,
+    "endMs": 110340,
+    "timestampMs": 110000,
+    "confidence": 0.98
+  },
+  {
+    "text": " Em",
+    "startMs": 110940,
+    "endMs": 111360,
+    "timestampMs": 111150,
+    "confidence": 0.987
+  },
+  {
+    "text": " 30",
+    "startMs": 111360,
+    "endMs": 111660,
+    "timestampMs": 111510,
+    "confidence": 0.993
+  },
+  {
+    "text": " de",
+    "startMs": 111660,
+    "endMs": 111840,
+    "timestampMs": 111750,
+    "confidence": 0.996
+  },
+  {
+    "text": " agosto,",
+    "startMs": 111840,
+    "endMs": 112160,
+    "timestampMs": 112000,
+    "confidence": 0.95
+  },
+  {
+    "text": " pouco",
+    "startMs": 112380,
+    "endMs": 112540,
+    "timestampMs": 112460,
+    "confidence": 0.973
+  },
+  {
+    "text": " antes",
+    "startMs": 112540,
+    "endMs": 112820,
+    "timestampMs": 112680,
+    "confidence": 0.999
+  },
+  {
+    "text": " da",
+    "startMs": 112820,
+    "endMs": 113000,
+    "timestampMs": 112910,
+    "confidence": 0.991
+  },
+  {
+    "text": " meia",
+    "startMs": 113000,
+    "endMs": 113160,
+    "timestampMs": 113080,
+    "confidence": 0.992
+  },
+  {
+    "text": " -noite,",
+    "startMs": 113160,
+    "endMs": 113440,
+    "timestampMs": 113300,
+    "confidence": 0.9
+  },
+  {
+    "text": " o",
+    "startMs": 113900,
+    "endMs": 113980,
+    "timestampMs": 113940,
+    "confidence": 0.988
+  },
+  {
+    "text": " último",
+    "startMs": 113980,
+    "endMs": 114280,
+    "timestampMs": 114130,
+    "confidence": 0.974
+  },
+  {
+    "text": " avião",
+    "startMs": 114280,
+    "endMs": 114600,
+    "timestampMs": 114440,
+    "confidence": 0.974
+  },
+  {
+    "text": " americano",
+    "startMs": 114600,
+    "endMs": 115100,
+    "timestampMs": 114850,
+    "confidence": 0.988
+  },
+  {
+    "text": " decola",
+    "startMs": 115100,
+    "endMs": 115560,
+    "timestampMs": 115330,
+    "confidence": 0.85
+  },
+  {
+    "text": " de",
+    "startMs": 115560,
+    "endMs": 115700,
+    "timestampMs": 115630,
+    "confidence": 0.995
+  },
+  {
+    "text": " Kabul.",
+    "startMs": 115700,
+    "endMs": 115900,
+    "timestampMs": 115800,
+    "confidence": 0.513
+  },
+  {
+    "text": " 20",
+    "startMs": 116760,
+    "endMs": 117180,
+    "timestampMs": 116970,
+    "confidence": 0.796
+  },
+  {
+    "text": " anos",
+    "startMs": 117180,
+    "endMs": 117540,
+    "timestampMs": 117360,
+    "confidence": 0.999
+  },
+  {
+    "text": " depois,",
+    "startMs": 117540,
+    "endMs": 117940,
+    "timestampMs": 117740,
+    "confidence": 0.998
+  },
+  {
+    "text": " o",
+    "startMs": 118540,
+    "endMs": 118680,
+    "timestampMs": 118610,
+    "confidence": 0.994
+  },
+  {
+    "text": " talibã",
+    "startMs": 118680,
+    "endMs": 118980,
+    "timestampMs": 118830,
+    "confidence": 0.706
+  },
+  {
+    "text": " estava",
+    "startMs": 118980,
+    "endMs": 119260,
+    "timestampMs": 119120,
+    "confidence": 0.997
+  },
+  {
+    "text": " de",
+    "startMs": 119260,
+    "endMs": 119420,
+    "timestampMs": 119340,
+    "confidence": 0.996
+  },
+  {
+    "text": " volta",
+    "startMs": 119420,
+    "endMs": 119720,
+    "timestampMs": 119570,
+    "confidence": 0.999
+  },
+  {
+    "text": " ao",
+    "startMs": 119720,
+    "endMs": 119960,
+    "timestampMs": 119840,
+    "confidence": 0.998
+  },
+  {
+    "text": " poder.",
+    "startMs": 119960,
+    "endMs": 120240,
+    "timestampMs": 120100,
+    "confidence": 0.969
+  },
+  {
+    "text": " Capítulo",
+    "startMs": 121280,
+    "endMs": 121680,
+    "timestampMs": 121480,
+    "confidence": 0.818
+  },
+  {
+    "text": " 8,",
+    "startMs": 121680,
+    "endMs": 121980,
+    "timestampMs": 121830,
+    "confidence": 0.865
+  },
+  {
+    "text": " um",
+    "startMs": 122440,
+    "endMs": 122660,
+    "timestampMs": 122550,
+    "confidence": 0.676
+  },
+  {
+    "text": " decreto",
+    "startMs": 122660,
+    "endMs": 123160,
+    "timestampMs": 122910,
+    "confidence": 0.953
+  },
+  {
+    "text": " de",
+    "startMs": 123160,
+    "endMs": 123280,
+    "timestampMs": 123220,
+    "confidence": 0.997
+  },
+  {
+    "text": " cada",
+    "startMs": 123280,
+    "endMs": 123460,
+    "timestampMs": 123370,
+    "confidence": 0.994
+  },
+  {
+    "text": " vez.",
+    "startMs": 123460,
+    "endMs": 123760,
+    "timestampMs": 123610,
+    "confidence": 1.0
+  },
+  {
+    "text": " Desta",
+    "startMs": 124580,
+    "endMs": 124880,
+    "timestampMs": 124730,
+    "confidence": 0.971
+  },
+  {
+    "text": " vez,",
+    "startMs": 124880,
+    "endMs": 125160,
+    "timestampMs": 125020,
+    "confidence": 0.999
+  },
+  {
+    "text": " o",
+    "startMs": 125480,
+    "endMs": 125560,
+    "timestampMs": 125520,
+    "confidence": 0.995
+  },
+  {
+    "text": " talibã",
+    "startMs": 125560,
+    "endMs": 125940,
+    "timestampMs": 125750,
+    "confidence": 0.938
+  },
+  {
+    "text": " não",
+    "startMs": 125940,
+    "endMs": 126140,
+    "timestampMs": 126040,
+    "confidence": 0.995
+  },
+  {
+    "text": " faz",
+    "startMs": 126140,
+    "endMs": 126420,
+    "timestampMs": 126280,
+    "confidence": 0.999
+  },
+  {
+    "text": " tudo",
+    "startMs": 126420,
+    "endMs": 126680,
+    "timestampMs": 126550,
+    "confidence": 0.999
+  },
+  {
+    "text": " de",
+    "startMs": 126680,
+    "endMs": 126840,
+    "timestampMs": 126760,
+    "confidence": 0.999
+  },
+  {
+    "text": " uma",
+    "startMs": 126840,
+    "endMs": 126940,
+    "timestampMs": 126890,
+    "confidence": 0.998
+  },
+  {
+    "text": " vez,",
+    "startMs": 126940,
+    "endMs": 127240,
+    "timestampMs": 127090,
+    "confidence": 1.0
+  },
+  {
+    "text": " faz",
+    "startMs": 127740,
+    "endMs": 128000,
+    "timestampMs": 127870,
+    "confidence": 0.992
+  },
+  {
+    "text": " aos",
+    "startMs": 128000,
+    "endMs": 128160,
+    "timestampMs": 128080,
+    "confidence": 0.997
+  },
+  {
+    "text": " poucos.",
+    "startMs": 128160,
+    "endMs": 128600,
+    "timestampMs": 128380,
+    "confidence": 0.999
+  },
+  {
+    "text": " Em",
+    "startMs": 129480,
+    "endMs": 129720,
+    "timestampMs": 129600,
+    "confidence": 0.992
+  },
+  {
+    "text": " setembro",
+    "startMs": 129720,
+    "endMs": 130180,
+    "timestampMs": 129950,
+    "confidence": 0.991
+  },
+  {
+    "text": " de",
+    "startMs": 130180,
+    "endMs": 130340,
+    "timestampMs": 130260,
+    "confidence": 0.998
+  },
+  {
+    "text": " 2021,",
+    "startMs": 130340,
+    "endMs": 131040,
+    "timestampMs": 130690,
+    "confidence": 0.996
+  },
+  {
+    "text": " o",
+    "startMs": 131600,
+    "endMs": 131660,
+    "timestampMs": 131630,
+    "confidence": 0.992
+  },
+  {
+    "text": " Ministério",
+    "startMs": 131660,
+    "endMs": 132160,
+    "timestampMs": 131910,
+    "confidence": 0.88
+  },
+  {
+    "text": " dos",
+    "startMs": 132160,
+    "endMs": 132360,
+    "timestampMs": 132260,
+    "confidence": 0.998
+  },
+  {
+    "text": " Assuntos",
+    "startMs": 132360,
+    "endMs": 132880,
+    "timestampMs": 132620,
+    "confidence": 0.881
+  },
+  {
+    "text": " da",
+    "startMs": 132880,
+    "endMs": 133040,
+    "timestampMs": 132960,
+    "confidence": 0.995
+  },
+  {
+    "text": " Mulher",
+    "startMs": 133040,
+    "endMs": 133440,
+    "timestampMs": 133240,
+    "confidence": 0.962
+  },
+  {
+    "text": " é",
+    "startMs": 133440,
+    "endMs": 133620,
+    "timestampMs": 133530,
+    "confidence": 0.984
+  },
+  {
+    "text": " fechado.",
+    "startMs": 133620,
+    "endMs": 134080,
+    "timestampMs": 133850,
+    "confidence": 0.998
+  },
+  {
+    "text": " No",
+    "startMs": 134620,
+    "endMs": 134920,
+    "timestampMs": 134770,
+    "confidence": 0.316
+  },
+  {
+    "text": " prédio",
+    "startMs": 134920,
+    "endMs": 135260,
+    "timestampMs": 135090,
+    "confidence": 0.995
+  },
+  {
+    "text": " dele,",
+    "startMs": 135260,
+    "endMs": 135480,
+    "timestampMs": 135370,
+    "confidence": 0.99
+  },
+  {
+    "text": " volta",
+    "startMs": 135700,
+    "endMs": 135960,
+    "timestampMs": 135830,
+    "confidence": 0.947
+  },
+  {
+    "text": " ao",
+    "startMs": 135960,
+    "endMs": 136160,
+    "timestampMs": 136060,
+    "confidence": 0.97
+  },
+  {
+    "text": " funcionar",
+    "startMs": 136160,
+    "endMs": 136540,
+    "timestampMs": 136350,
+    "confidence": 0.982
+  },
+  {
+    "text": " o",
+    "startMs": 136540,
+    "endMs": 136660,
+    "timestampMs": 136600,
+    "confidence": 0.977
+  },
+  {
+    "text": " Velho",
+    "startMs": 136660,
+    "endMs": 136980,
+    "timestampMs": 136820,
+    "confidence": 0.882
+  },
+  {
+    "text": " Ministério",
+    "startMs": 136980,
+    "endMs": 137560,
+    "timestampMs": 137270,
+    "confidence": 0.987
+  },
+  {
+    "text": " da",
+    "startMs": 137560,
+    "endMs": 137740,
+    "timestampMs": 137650,
+    "confidence": 0.997
+  },
+  {
+    "text": " Promoção",
+    "startMs": 137740,
+    "endMs": 138300,
+    "timestampMs": 138020,
+    "confidence": 0.918
+  },
+  {
+    "text": " da",
+    "startMs": 138300,
+    "endMs": 138460,
+    "timestampMs": 138380,
+    "confidence": 0.995
+  },
+  {
+    "text": " Virtude",
+    "startMs": 138460,
+    "endMs": 139000,
+    "timestampMs": 138730,
+    "confidence": 0.904
+  },
+  {
+    "text": " e",
+    "startMs": 139000,
+    "endMs": 139180,
+    "timestampMs": 139090,
+    "confidence": 0.992
+  },
+  {
+    "text": " da",
+    "startMs": 139180,
+    "endMs": 139300,
+    "timestampMs": 139240,
+    "confidence": 0.985
+  },
+  {
+    "text": " Prevenção",
+    "startMs": 139300,
+    "endMs": 139760,
+    "timestampMs": 139530,
+    "confidence": 0.986
+  },
+  {
+    "text": " do",
+    "startMs": 139760,
+    "endMs": 139920,
+    "timestampMs": 139840,
+    "confidence": 0.986
+  },
+  {
+    "text": " Vício.",
+    "startMs": 139920,
+    "endMs": 140240,
+    "timestampMs": 140080,
+    "confidence": 0.721
+  },
+  {
+    "text": " No",
+    "startMs": 140900,
+    "endMs": 141200,
+    "timestampMs": 141050,
+    "confidence": 0.971
+  },
+  {
+    "text": " mesmo",
+    "startMs": 141200,
+    "endMs": 141580,
+    "timestampMs": 141390,
+    "confidence": 0.99
+  },
+  {
+    "text": " mês,",
+    "startMs": 141580,
+    "endMs": 141900,
+    "timestampMs": 141740,
+    "confidence": 0.999
+  },
+  {
+    "text": " o",
+    "startMs": 142400,
+    "endMs": 142460,
+    "timestampMs": 142430,
+    "confidence": 0.99
+  },
+  {
+    "text": " ensino",
+    "startMs": 142460,
+    "endMs": 142720,
+    "timestampMs": 142590,
+    "confidence": 0.94
+  },
+  {
+    "text": " médio",
+    "startMs": 142720,
+    "endMs": 143100,
+    "timestampMs": 142910,
+    "confidence": 0.991
+  },
+  {
+    "text": " reabre",
+    "startMs": 143100,
+    "endMs": 143520,
+    "timestampMs": 143310,
+    "confidence": 0.805
+  },
+  {
+    "text": " só",
+    "startMs": 143520,
+    "endMs": 143860,
+    "timestampMs": 143690,
+    "confidence": 0.989
+  },
+  {
+    "text": " para",
+    "startMs": 143860,
+    "endMs": 144080,
+    "timestampMs": 143970,
+    "confidence": 0.998
+  },
+  {
+    "text": " os",
+    "startMs": 144080,
+    "endMs": 144200,
+    "timestampMs": 144140,
+    "confidence": 0.978
+  },
+  {
+    "text": " meninos.",
+    "startMs": 144200,
+    "endMs": 144540,
+    "timestampMs": 144370,
+    "confidence": 0.997
+  },
+  {
+    "text": " Para",
+    "startMs": 145140,
+    "endMs": 145300,
+    "timestampMs": 145220,
+    "confidence": 0.986
+  },
+  {
+    "text": " as",
+    "startMs": 145300,
+    "endMs": 145460,
+    "timestampMs": 145380,
+    "confidence": 0.998
+  },
+  {
+    "text": " meninas,",
+    "startMs": 145460,
+    "endMs": 145840,
+    "timestampMs": 145650,
+    "confidence": 0.992
+  },
+  {
+    "text": " a",
+    "startMs": 146100,
+    "endMs": 146120,
+    "timestampMs": 146110,
+    "confidence": 0.995
+  },
+  {
+    "text": " resposta",
+    "startMs": 146120,
+    "endMs": 146420,
+    "timestampMs": 146270,
+    "confidence": 0.998
+  },
+  {
+    "text": " é,",
+    "startMs": 146420,
+    "endMs": 146720,
+    "timestampMs": 146570,
+    "confidence": 0.998
+  },
+  {
+    "text": " esperem.",
+    "startMs": 147280,
+    "endMs": 147620,
+    "timestampMs": 147450,
+    "confidence": 0.876
+  },
+  {
+    "text": " Em",
+    "startMs": 148560,
+    "endMs": 148800,
+    "timestampMs": 148680,
+    "confidence": 0.993
+  },
+  {
+    "text": " dezembro,",
+    "startMs": 148800,
+    "endMs": 149240,
+    "timestampMs": 149020,
+    "confidence": 0.97
+  },
+  {
+    "text": " as",
+    "startMs": 149500,
+    "endMs": 149600,
+    "timestampMs": 149550,
+    "confidence": 0.997
+  },
+  {
+    "text": " mulheres",
+    "startMs": 149600,
+    "endMs": 149780,
+    "timestampMs": 149690,
+    "confidence": 1.0
+  },
+  {
+    "text": " ficam",
+    "startMs": 149780,
+    "endMs": 150200,
+    "timestampMs": 149990,
+    "confidence": 0.98
+  },
+  {
+    "text": " proibidas",
+    "startMs": 150200,
+    "endMs": 150760,
+    "timestampMs": 150480,
+    "confidence": 0.992
+  },
+  {
+    "text": " de",
+    "startMs": 150760,
+    "endMs": 150940,
+    "timestampMs": 150850,
+    "confidence": 0.991
+  },
+  {
+    "text": " viajar",
+    "startMs": 150940,
+    "endMs": 151300,
+    "timestampMs": 151120,
+    "confidence": 0.991
+  },
+  {
+    "text": " mais",
+    "startMs": 151300,
+    "endMs": 151600,
+    "timestampMs": 151450,
+    "confidence": 0.997
+  },
+  {
+    "text": " de",
+    "startMs": 151600,
+    "endMs": 151780,
+    "timestampMs": 151690,
+    "confidence": 0.997
+  },
+  {
+    "text": " 72",
+    "startMs": 151780,
+    "endMs": 152360,
+    "timestampMs": 152070,
+    "confidence": 0.971
+  },
+  {
+    "text": " quilômetros",
+    "startMs": 152360,
+    "endMs": 153220,
+    "timestampMs": 152790,
+    "confidence": 0.865
+  },
+  {
+    "text": " sem",
+    "startMs": 153220,
+    "endMs": 153540,
+    "timestampMs": 153380,
+    "confidence": 0.966
+  },
+  {
+    "text": " um",
+    "startMs": 153540,
+    "endMs": 153680,
+    "timestampMs": 153610,
+    "confidence": 0.997
+  },
+  {
+    "text": " parente",
+    "startMs": 153680,
+    "endMs": 154100,
+    "timestampMs": 153890,
+    "confidence": 0.983
+  },
+  {
+    "text": " homem.",
+    "startMs": 154100,
+    "endMs": 154300,
+    "timestampMs": 154200,
+    "confidence": 0.913
+  },
+  {
+    "text": " Em",
+    "startMs": 155120,
+    "endMs": 155360,
+    "timestampMs": 155240,
+    "confidence": 0.996
+  },
+  {
+    "text": " março",
+    "startMs": 155360,
+    "endMs": 155800,
+    "timestampMs": 155580,
+    "confidence": 0.984
+  },
+  {
+    "text": " de",
+    "startMs": 155800,
+    "endMs": 155940,
+    "timestampMs": 155870,
+    "confidence": 0.996
+  },
+  {
+    "text": " 2022,",
+    "startMs": 155940,
+    "endMs": 156620,
+    "timestampMs": 156280,
+    "confidence": 0.995
+  },
+  {
+    "text": " chega",
+    "startMs": 157060,
+    "endMs": 157400,
+    "timestampMs": 157230,
+    "confidence": 0.99
+  },
+  {
+    "text": " o",
+    "startMs": 157400,
+    "endMs": 157580,
+    "timestampMs": 157490,
+    "confidence": 0.998
+  },
+  {
+    "text": " dia",
+    "startMs": 157580,
+    "endMs": 157880,
+    "timestampMs": 157730,
+    "confidence": 0.868
+  },
+  {
+    "text": " da",
+    "startMs": 157880,
+    "endMs": 158040,
+    "timestampMs": 157960,
+    "confidence": 0.932
+  },
+  {
+    "text": " volta",
+    "startMs": 158040,
+    "endMs": 158300,
+    "timestampMs": 158170,
+    "confidence": 0.985
+  },
+  {
+    "text": " às",
+    "startMs": 158300,
+    "endMs": 158520,
+    "timestampMs": 158410,
+    "confidence": 0.985
+  },
+  {
+    "text": " aulas,",
+    "startMs": 158520,
+    "endMs": 158740,
+    "timestampMs": 158630,
+    "confidence": 0.998
+  },
+  {
+    "text": " aquele",
+    "startMs": 159180,
+    "endMs": 159460,
+    "timestampMs": 159320,
+    "confidence": 0.963
+  },
+  {
+    "text": " do",
+    "startMs": 159460,
+    "endMs": 159760,
+    "timestampMs": 159610,
+    "confidence": 0.791
+  },
+  {
+    "text": " começo",
+    "startMs": 159760,
+    "endMs": 160060,
+    "timestampMs": 159910,
+    "confidence": 0.995
+  },
+  {
+    "text": " deste",
+    "startMs": 160060,
+    "endMs": 160340,
+    "timestampMs": 160200,
+    "confidence": 0.941
+  },
+  {
+    "text": " vídeo,",
+    "startMs": 160340,
+    "endMs": 160640,
+    "timestampMs": 160490,
+    "confidence": 0.994
+  },
+  {
+    "text": " e",
+    "startMs": 161120,
+    "endMs": 161420,
+    "timestampMs": 161270,
+    "confidence": 0.523
+  },
+  {
+    "text": " as",
+    "startMs": 161420,
+    "endMs": 161540,
+    "timestampMs": 161480,
+    "confidence": 0.987
+  },
+  {
+    "text": " escolas",
+    "startMs": 161540,
+    "endMs": 161860,
+    "timestampMs": 161700,
+    "confidence": 0.988
+  },
+  {
+    "text": " fecham",
+    "startMs": 161860,
+    "endMs": 162520,
+    "timestampMs": 162190,
+    "confidence": 0.972
+  },
+  {
+    "text": " na",
+    "startMs": 162520,
+    "endMs": 162840,
+    "timestampMs": 162680,
+    "confidence": 0.971
+  },
+  {
+    "text": " mesma",
+    "startMs": 162840,
+    "endMs": 163320,
+    "timestampMs": 163080,
+    "confidence": 0.998
+  },
+  {
+    "text": " manhã.",
+    "startMs": 163320,
+    "endMs": 163660,
+    "timestampMs": 163490,
+    "confidence": 0.811
+  },
+  {
+    "text": " Em",
+    "startMs": 164540,
+    "endMs": 164740,
+    "timestampMs": 164640,
+    "confidence": 0.993
+  },
+  {
+    "text": " maio,",
+    "startMs": 164740,
+    "endMs": 165060,
+    "timestampMs": 164900,
+    "confidence": 0.991
+  },
+  {
+    "text": " o",
+    "startMs": 165360,
+    "endMs": 165400,
+    "timestampMs": 165380,
+    "confidence": 0.993
+  },
+  {
+    "text": " líder",
+    "startMs": 165400,
+    "endMs": 165600,
+    "timestampMs": 165500,
+    "confidence": 0.995
+  },
+  {
+    "text": " supremo",
+    "startMs": 165600,
+    "endMs": 166280,
+    "timestampMs": 165940,
+    "confidence": 0.936
+  },
+  {
+    "text": " do",
+    "startMs": 166280,
+    "endMs": 166360,
+    "timestampMs": 166320,
+    "confidence": 0.994
+  },
+  {
+    "text": " talibã,",
+    "startMs": 166360,
+    "endMs": 166800,
+    "timestampMs": 166580,
+    "confidence": 0.7
+  },
+  {
+    "text": " Ribatulá",
+    "startMs": 167120,
+    "endMs": 167700,
+    "timestampMs": 167410,
+    "confidence": 0.626
+  },
+  {
+    "text": " Akihonsada,",
+    "startMs": 167700,
+    "endMs": 168440,
+    "timestampMs": 168070,
+    "confidence": 0.452
+  },
+  {
+    "text": " manda",
+    "startMs": 168900,
+    "endMs": 169160,
+    "timestampMs": 169030,
+    "confidence": 0.998
+  },
+  {
+    "text": " que",
+    "startMs": 169160,
+    "endMs": 169260,
+    "timestampMs": 169210,
+    "confidence": 0.999
+  },
+  {
+    "text": " as",
+    "startMs": 169260,
+    "endMs": 169380,
+    "timestampMs": 169320,
+    "confidence": 0.993
+  },
+  {
+    "text": " mulheres",
+    "startMs": 169380,
+    "endMs": 169560,
+    "timestampMs": 169470,
+    "confidence": 0.999
+  },
+  {
+    "text": " cubram",
+    "startMs": 169560,
+    "endMs": 170140,
+    "timestampMs": 169850,
+    "confidence": 0.927
+  },
+  {
+    "text": " o",
+    "startMs": 170140,
+    "endMs": 170300,
+    "timestampMs": 170220,
+    "confidence": 0.845
+  },
+  {
+    "text": " rosto",
+    "startMs": 170300,
+    "endMs": 170560,
+    "timestampMs": 170430,
+    "confidence": 0.995
+  },
+  {
+    "text": " em",
+    "startMs": 170560,
+    "endMs": 170680,
+    "timestampMs": 170620,
+    "confidence": 0.98
+  },
+  {
+    "text": " público.",
+    "startMs": 170680,
+    "endMs": 171000,
+    "timestampMs": 170840,
+    "confidence": 0.993
+  },
+  {
+    "text": " As",
+    "startMs": 171680,
+    "endMs": 171820,
+    "timestampMs": 171750,
+    "confidence": 0.99
+  },
+  {
+    "text": " apresentadoras",
+    "startMs": 171820,
+    "endMs": 172500,
+    "timestampMs": 172160,
+    "confidence": 0.982
+  },
+  {
+    "text": " de",
+    "startMs": 172500,
+    "endMs": 172600,
+    "timestampMs": 172550,
+    "confidence": 0.98
+  },
+  {
+    "text": " televisão",
+    "startMs": 172600,
+    "endMs": 173080,
+    "timestampMs": 172840,
+    "confidence": 0.994
+  },
+  {
+    "text": " passam",
+    "startMs": 173080,
+    "endMs": 173500,
+    "timestampMs": 173290,
+    "confidence": 0.99
+  },
+  {
+    "text": " a",
+    "startMs": 173500,
+    "endMs": 173640,
+    "timestampMs": 173570,
+    "confidence": 0.992
+  },
+  {
+    "text": " ler",
+    "startMs": 173640,
+    "endMs": 173780,
+    "timestampMs": 173710,
+    "confidence": 0.956
+  },
+  {
+    "text": " o",
+    "startMs": 173780,
+    "endMs": 173900,
+    "timestampMs": 173840,
+    "confidence": 0.982
+  },
+  {
+    "text": " jornal",
+    "startMs": 173900,
+    "endMs": 174260,
+    "timestampMs": 174080,
+    "confidence": 0.86
+  },
+  {
+    "text": " de",
+    "startMs": 174260,
+    "endMs": 174400,
+    "timestampMs": 174330,
+    "confidence": 0.996
+  },
+  {
+    "text": " máscara.",
+    "startMs": 174400,
+    "endMs": 174780,
+    "timestampMs": 174590,
+    "confidence": 0.965
+  },
+  {
+    "text": " Em",
+    "startMs": 175500,
+    "endMs": 175680,
+    "timestampMs": 175590,
+    "confidence": 0.992
+  },
+  {
+    "text": " novembro,",
+    "startMs": 175680,
+    "endMs": 176120,
+    "timestampMs": 175900,
+    "confidence": 0.989
+  },
+  {
+    "text": " as",
+    "startMs": 176400,
+    "endMs": 176520,
+    "timestampMs": 176460,
+    "confidence": 0.995
+  },
+  {
+    "text": " mulheres",
+    "startMs": 176520,
+    "endMs": 176700,
+    "timestampMs": 176610,
+    "confidence": 1.0
+  },
+  {
+    "text": " são",
+    "startMs": 176700,
+    "endMs": 176960,
+    "timestampMs": 176830,
+    "confidence": 0.996
+  },
+  {
+    "text": " proibidas",
+    "startMs": 176960,
+    "endMs": 177460,
+    "timestampMs": 177210,
+    "confidence": 0.992
+  },
+  {
+    "text": " de",
+    "startMs": 177460,
+    "endMs": 177620,
+    "timestampMs": 177540,
+    "confidence": 0.994
+  },
+  {
+    "text": " entrar",
+    "startMs": 177620,
+    "endMs": 177840,
+    "timestampMs": 177730,
+    "confidence": 0.799
+  },
+  {
+    "text": " em",
+    "startMs": 177840,
+    "endMs": 178020,
+    "timestampMs": 177930,
+    "confidence": 0.992
+  },
+  {
+    "text": " parques,",
+    "startMs": 178020,
+    "endMs": 178460,
+    "timestampMs": 178240,
+    "confidence": 0.991
+  },
+  {
+    "text": " academias",
+    "startMs": 178660,
+    "endMs": 179180,
+    "timestampMs": 178920,
+    "confidence": 0.906
+  },
+  {
+    "text": " e",
+    "startMs": 179180,
+    "endMs": 179460,
+    "timestampMs": 179320,
+    "confidence": 0.941
+  },
+  {
+    "text": " banhos",
+    "startMs": 179460,
+    "endMs": 179740,
+    "timestampMs": 179600,
+    "confidence": 0.92
+  },
+  {
+    "text": " públicos.",
+    "startMs": 179740,
+    "endMs": 180240,
+    "timestampMs": 179990,
+    "confidence": 0.997
+  },
+  {
+    "text": " Em",
+    "startMs": 180980,
+    "endMs": 181180,
+    "timestampMs": 181080,
+    "confidence": 0.995
+  },
+  {
+    "text": " 20",
+    "startMs": 181180,
+    "endMs": 181520,
+    "timestampMs": 181350,
+    "confidence": 0.988
+  },
+  {
+    "text": " de",
+    "startMs": 181520,
+    "endMs": 181740,
+    "timestampMs": 181630,
+    "confidence": 0.996
+  },
+  {
+    "text": " dezembro",
+    "startMs": 181740,
+    "endMs": 182160,
+    "timestampMs": 181950,
+    "confidence": 0.978
+  },
+  {
+    "text": " de",
+    "startMs": 182160,
+    "endMs": 182340,
+    "timestampMs": 182250,
+    "confidence": 0.994
+  },
+  {
+    "text": " 2022,",
+    "startMs": 182340,
+    "endMs": 183020,
+    "timestampMs": 182680,
+    "confidence": 0.989
+  },
+  {
+    "text": " as",
+    "startMs": 183460,
+    "endMs": 183620,
+    "timestampMs": 183540,
+    "confidence": 0.994
+  },
+  {
+    "text": " universidades",
+    "startMs": 183620,
+    "endMs": 184240,
+    "timestampMs": 183930,
+    "confidence": 0.992
+  },
+  {
+    "text": " fecham",
+    "startMs": 184240,
+    "endMs": 184780,
+    "timestampMs": 184510,
+    "confidence": 0.993
+  },
+  {
+    "text": " para",
+    "startMs": 184780,
+    "endMs": 184940,
+    "timestampMs": 184860,
+    "confidence": 0.987
+  },
+  {
+    "text": " as",
+    "startMs": 184940,
+    "endMs": 185080,
+    "timestampMs": 185010,
+    "confidence": 0.993
+  },
+  {
+    "text": " mulheres.",
+    "startMs": 185080,
+    "endMs": 185280,
+    "timestampMs": 185180,
+    "confidence": 1.0
+  },
+  {
+    "text": " Alguns",
+    "startMs": 185840,
+    "endMs": 186280,
+    "timestampMs": 186060,
+    "confidence": 0.541
+  },
+  {
+    "text": " professores",
+    "startMs": 186280,
+    "endMs": 186700,
+    "timestampMs": 186490,
+    "confidence": 0.994
+  },
+  {
+    "text": " pedem",
+    "startMs": 186700,
+    "endMs": 187040,
+    "timestampMs": 186870,
+    "confidence": 0.956
+  },
+  {
+    "text": " demissão",
+    "startMs": 187040,
+    "endMs": 187440,
+    "timestampMs": 187240,
+    "confidence": 0.967
+  },
+  {
+    "text": " em",
+    "startMs": 187440,
+    "endMs": 187540,
+    "timestampMs": 187490,
+    "confidence": 0.985
+  },
+  {
+    "text": " protesto.",
+    "startMs": 187540,
+    "endMs": 188100,
+    "timestampMs": 187820,
+    "confidence": 0.989
+  },
+  {
+    "text": " Um",
+    "startMs": 188480,
+    "endMs": 188700,
+    "timestampMs": 188590,
+    "confidence": 0.979
+  },
+  {
+    "text": " deles",
+    "startMs": 188700,
+    "endMs": 188920,
+    "timestampMs": 188810,
+    "confidence": 0.993
+  },
+  {
+    "text": " rasga",
+    "startMs": 188920,
+    "endMs": 189320,
+    "timestampMs": 189120,
+    "confidence": 0.952
+  },
+  {
+    "text": " os",
+    "startMs": 189320,
+    "endMs": 189480,
+    "timestampMs": 189400,
+    "confidence": 0.972
+  },
+  {
+    "text": " próprios",
+    "startMs": 189480,
+    "endMs": 190040,
+    "timestampMs": 189760,
+    "confidence": 0.997
+  },
+  {
+    "text": " diplomas",
+    "startMs": 190040,
+    "endMs": 190540,
+    "timestampMs": 190290,
+    "confidence": 0.922
+  },
+  {
+    "text": " ao",
+    "startMs": 190540,
+    "endMs": 191060,
+    "timestampMs": 190800,
+    "confidence": 0.844
+  },
+  {
+    "text": " vivo",
+    "startMs": 191060,
+    "endMs": 191360,
+    "timestampMs": 191210,
+    "confidence": 0.989
+  },
+  {
+    "text": " na",
+    "startMs": 191360,
+    "endMs": 191800,
+    "timestampMs": 191580,
+    "confidence": 0.778
+  },
+  {
+    "text": " televisão.",
+    "startMs": 191800,
+    "endMs": 192260,
+    "timestampMs": 192030,
+    "confidence": 0.987
+  },
+  {
+    "text": " Quatro",
+    "startMs": 193040,
+    "endMs": 193620,
+    "timestampMs": 193330,
+    "confidence": 0.946
+  },
+  {
+    "text": " dias",
+    "startMs": 193620,
+    "endMs": 193800,
+    "timestampMs": 193710,
+    "confidence": 0.997
+  },
+  {
+    "text": " depois,",
+    "startMs": 193800,
+    "endMs": 194140,
+    "timestampMs": 193970,
+    "confidence": 0.997
+  },
+  {
+    "text": " as",
+    "startMs": 194620,
+    "endMs": 194660,
+    "timestampMs": 194640,
+    "confidence": 0.994
+  },
+  {
+    "text": " mulheres",
+    "startMs": 194660,
+    "endMs": 194860,
+    "timestampMs": 194760,
+    "confidence": 0.999
+  },
+  {
+    "text": " são",
+    "startMs": 194860,
+    "endMs": 195140,
+    "timestampMs": 195000,
+    "confidence": 0.994
+  },
+  {
+    "text": " proibidas",
+    "startMs": 195140,
+    "endMs": 195640,
+    "timestampMs": 195390,
+    "confidence": 0.99
+  },
+  {
+    "text": " de",
+    "startMs": 195640,
+    "endMs": 195800,
+    "timestampMs": 195720,
+    "confidence": 0.989
+  },
+  {
+    "text": " trabalhar",
+    "startMs": 195800,
+    "endMs": 196080,
+    "timestampMs": 195940,
+    "confidence": 0.831
+  },
+  {
+    "text": " em",
+    "startMs": 196080,
+    "endMs": 196340,
+    "timestampMs": 196210,
+    "confidence": 0.996
+  },
+  {
+    "text": " organizações",
+    "startMs": 196340,
+    "endMs": 196960,
+    "timestampMs": 196650,
+    "confidence": 0.998
+  },
+  {
+    "text": " humanitárias.",
+    "startMs": 196960,
+    "endMs": 197600,
+    "timestampMs": 197280,
+    "confidence": 0.996
+  },
+  {
+    "text": " Em",
+    "startMs": 198180,
+    "endMs": 198340,
+    "timestampMs": 198260,
+    "confidence": 0.995
+  },
+  {
+    "text": " abril",
+    "startMs": 198340,
+    "endMs": 198680,
+    "timestampMs": 198510,
+    "confidence": 0.955
+  },
+  {
+    "text": " do",
+    "startMs": 198680,
+    "endMs": 198840,
+    "timestampMs": 198760,
+    "confidence": 0.995
+  },
+  {
+    "text": " ano",
+    "startMs": 198840,
+    "endMs": 198920,
+    "timestampMs": 198880,
+    "confidence": 0.998
+  },
+  {
+    "text": " seguinte,",
+    "startMs": 198920,
+    "endMs": 199200,
+    "timestampMs": 199060,
+    "confidence": 0.996
+  },
+  {
+    "text": " também",
+    "startMs": 199760,
+    "endMs": 200080,
+    "timestampMs": 199920,
+    "confidence": 0.979
+  },
+  {
+    "text": " na",
+    "startMs": 200080,
+    "endMs": 200280,
+    "timestampMs": 200180,
+    "confidence": 0.968
+  },
+  {
+    "text": " ONU.",
+    "startMs": 200280,
+    "endMs": 200580,
+    "timestampMs": 200430,
+    "confidence": 0.98
+  },
+  {
+    "text": " Em",
+    "startMs": 201100,
+    "endMs": 201280,
+    "timestampMs": 201190,
+    "confidence": 0.985
+  },
+  {
+    "text": " julho",
+    "startMs": 201280,
+    "endMs": 201700,
+    "timestampMs": 201490,
+    "confidence": 0.974
+  },
+  {
+    "text": " de",
+    "startMs": 201700,
+    "endMs": 201820,
+    "timestampMs": 201760,
+    "confidence": 0.998
+  },
+  {
+    "text": " 2023,",
+    "startMs": 201820,
+    "endMs": 202360,
+    "timestampMs": 202090,
+    "confidence": 0.998
+  },
+  {
+    "text": " os",
+    "startMs": 202960,
+    "endMs": 203080,
+    "timestampMs": 203020,
+    "confidence": 0.9
+  },
+  {
+    "text": " salões",
+    "startMs": 203080,
+    "endMs": 203360,
+    "timestampMs": 203220,
+    "confidence": 0.984
+  },
+  {
+    "text": " de",
+    "startMs": 203360,
+    "endMs": 203500,
+    "timestampMs": 203430,
+    "confidence": 0.997
+  },
+  {
+    "text": " beleza",
+    "startMs": 203500,
+    "endMs": 203780,
+    "timestampMs": 203640,
+    "confidence": 0.921
+  },
+  {
+    "text": " são",
+    "startMs": 203780,
+    "endMs": 204020,
+    "timestampMs": 203900,
+    "confidence": 0.99
+  },
+  {
+    "text": " fechados.",
+    "startMs": 204020,
+    "endMs": 204480,
+    "timestampMs": 204250,
+    "confidence": 0.993
+  },
+  {
+    "text": " Cerca",
+    "startMs": 204920,
+    "endMs": 205220,
+    "timestampMs": 205070,
+    "confidence": 0.938
+  },
+  {
+    "text": " de",
+    "startMs": 205220,
+    "endMs": 205360,
+    "timestampMs": 205290,
+    "confidence": 0.987
+  },
+  {
+    "text": " 60",
+    "startMs": 205360,
+    "endMs": 205840,
+    "timestampMs": 205600,
+    "confidence": 0.87
+  },
+  {
+    "text": " mil",
+    "startMs": 205840,
+    "endMs": 206120,
+    "timestampMs": 205980,
+    "confidence": 0.973
+  },
+  {
+    "text": " mulheres",
+    "startMs": 206120,
+    "endMs": 206480,
+    "timestampMs": 206300,
+    "confidence": 1.0
+  },
+  {
+    "text": " perdem",
+    "startMs": 206480,
+    "endMs": 206940,
+    "timestampMs": 206710,
+    "confidence": 0.876
+  },
+  {
+    "text": " um",
+    "startMs": 206940,
+    "endMs": 207080,
+    "timestampMs": 207010,
+    "confidence": 0.816
+  },
+  {
+    "text": " emprego",
+    "startMs": 207080,
+    "endMs": 207440,
+    "timestampMs": 207260,
+    "confidence": 0.976
+  },
+  {
+    "text": " de",
+    "startMs": 207440,
+    "endMs": 207540,
+    "timestampMs": 207490,
+    "confidence": 0.995
+  },
+  {
+    "text": " uma",
+    "startMs": 207540,
+    "endMs": 207660,
+    "timestampMs": 207600,
+    "confidence": 0.997
+  },
+  {
+    "text": " vez.",
+    "startMs": 207660,
+    "endMs": 207940,
+    "timestampMs": 207800,
+    "confidence": 1.0
+  },
+  {
+    "text": " Em",
+    "startMs": 208660,
+    "endMs": 208900,
+    "timestampMs": 208780,
+    "confidence": 0.992
+  },
+  {
+    "text": " agosto",
+    "startMs": 208900,
+    "endMs": 209340,
+    "timestampMs": 209120,
+    "confidence": 0.995
+  },
+  {
+    "text": " de",
+    "startMs": 209340,
+    "endMs": 209560,
+    "timestampMs": 209450,
+    "confidence": 0.998
+  },
+  {
+    "text": " 2024,",
+    "startMs": 209560,
+    "endMs": 210100,
+    "timestampMs": 209830,
+    "confidence": 0.996
+  },
+  {
+    "text": " o",
+    "startMs": 210640,
+    "endMs": 210800,
+    "timestampMs": 210720,
+    "confidence": 0.986
+  },
+  {
+    "text": " talibã",
+    "startMs": 210800,
+    "endMs": 211120,
+    "timestampMs": 210960,
+    "confidence": 0.608
+  },
+  {
+    "text": " publica",
+    "startMs": 211120,
+    "endMs": 211560,
+    "timestampMs": 211340,
+    "confidence": 0.985
+  },
+  {
+    "text": " uma",
+    "startMs": 211560,
+    "endMs": 211740,
+    "timestampMs": 211650,
+    "confidence": 0.995
+  },
+  {
+    "text": " lei",
+    "startMs": 211740,
+    "endMs": 212460,
+    "timestampMs": 212100,
+    "confidence": 0.239
+  },
+  {
+    "text": " da",
+    "startMs": 212460,
+    "endMs": 212620,
+    "timestampMs": 212540,
+    "confidence": 0.982
+  },
+  {
+    "text": " virtude",
+    "startMs": 212620,
+    "endMs": 213160,
+    "timestampMs": 212890,
+    "confidence": 0.981
+  },
+  {
+    "text": " e",
+    "startMs": 213160,
+    "endMs": 213360,
+    "timestampMs": 213260,
+    "confidence": 0.988
+  },
+  {
+    "text": " do",
+    "startMs": 213360,
+    "endMs": 213460,
+    "timestampMs": 213410,
+    "confidence": 0.939
+  },
+  {
+    "text": " vício.",
+    "startMs": 213460,
+    "endMs": 213820,
+    "timestampMs": 213640,
+    "confidence": 0.987
+  },
+  {
+    "text": " Ela",
+    "startMs": 214320,
+    "endMs": 214580,
+    "timestampMs": 214450,
+    "confidence": 0.779
+  },
+  {
+    "text": " diz",
+    "startMs": 214580,
+    "endMs": 214800,
+    "timestampMs": 214690,
+    "confidence": 0.903
+  },
+  {
+    "text": " que",
+    "startMs": 214800,
+    "endMs": 214980,
+    "timestampMs": 214890,
+    "confidence": 0.998
+  },
+  {
+    "text": " a",
+    "startMs": 214980,
+    "endMs": 215520,
+    "timestampMs": 215250,
+    "confidence": 0.21
+  },
+  {
+    "text": " voz",
+    "startMs": 215520,
+    "endMs": 215820,
+    "timestampMs": 215670,
+    "confidence": 0.861
+  },
+  {
+    "text": " de",
+    "startMs": 215820,
+    "endMs": 215960,
+    "timestampMs": 215890,
+    "confidence": 0.997
+  },
+  {
+    "text": " uma",
+    "startMs": 215960,
+    "endMs": 216020,
+    "timestampMs": 215990,
+    "confidence": 0.995
+  },
+  {
+    "text": " mulher",
+    "startMs": 216020,
+    "endMs": 216300,
+    "timestampMs": 216160,
+    "confidence": 1.0
+  },
+  {
+    "text": " não",
+    "startMs": 216300,
+    "endMs": 216520,
+    "timestampMs": 216410,
+    "confidence": 0.992
+  },
+  {
+    "text": " deve",
+    "startMs": 216520,
+    "endMs": 216820,
+    "timestampMs": 216670,
+    "confidence": 0.997
+  },
+  {
+    "text": " ser",
+    "startMs": 216820,
+    "endMs": 217060,
+    "timestampMs": 216940,
+    "confidence": 0.993
+  },
+  {
+    "text": " ouvida",
+    "startMs": 217060,
+    "endMs": 217360,
+    "timestampMs": 217210,
+    "confidence": 0.768
+  },
+  {
+    "text": " em",
+    "startMs": 217360,
+    "endMs": 217480,
+    "timestampMs": 217420,
+    "confidence": 0.978
+  },
+  {
+    "text": " público,",
+    "startMs": 217480,
+    "endMs": 217780,
+    "timestampMs": 217630,
+    "confidence": 0.915
+  },
+  {
+    "text": " que",
+    "startMs": 218180,
+    "endMs": 218380,
+    "timestampMs": 218280,
+    "confidence": 0.982
+  },
+  {
+    "text": " uma",
+    "startMs": 218380,
+    "endMs": 218480,
+    "timestampMs": 218430,
+    "confidence": 0.99
+  },
+  {
+    "text": " mulher",
+    "startMs": 218480,
+    "endMs": 218780,
+    "timestampMs": 218630,
+    "confidence": 0.997
+  },
+  {
+    "text": " não",
+    "startMs": 218780,
+    "endMs": 218940,
+    "timestampMs": 218860,
+    "confidence": 0.996
+  },
+  {
+    "text": " pode",
+    "startMs": 218940,
+    "endMs": 219200,
+    "timestampMs": 219070,
+    "confidence": 0.999
+  },
+  {
+    "text": " olhar",
+    "startMs": 219200,
+    "endMs": 219520,
+    "timestampMs": 219360,
+    "confidence": 0.995
+  },
+  {
+    "text": " para",
+    "startMs": 219520,
+    "endMs": 219780,
+    "timestampMs": 219650,
+    "confidence": 0.991
+  },
+  {
+    "text": " um",
+    "startMs": 219780,
+    "endMs": 219960,
+    "timestampMs": 219870,
+    "confidence": 0.99
+  },
+  {
+    "text": " homem",
+    "startMs": 219960,
+    "endMs": 220200,
+    "timestampMs": 220080,
+    "confidence": 0.994
+  },
+  {
+    "text": " que",
+    "startMs": 220200,
+    "endMs": 220440,
+    "timestampMs": 220320,
+    "confidence": 0.974
+  },
+  {
+    "text": " não",
+    "startMs": 220440,
+    "endMs": 220600,
+    "timestampMs": 220520,
+    "confidence": 0.997
+  },
+  {
+    "text": " seja",
+    "startMs": 220600,
+    "endMs": 220840,
+    "timestampMs": 220720,
+    "confidence": 0.994
+  },
+  {
+    "text": " da",
+    "startMs": 220840,
+    "endMs": 221020,
+    "timestampMs": 220930,
+    "confidence": 0.988
+  },
+  {
+    "text": " família,",
+    "startMs": 221020,
+    "endMs": 221380,
+    "timestampMs": 221200,
+    "confidence": 0.999
+  },
+  {
+    "text": " que",
+    "startMs": 221800,
+    "endMs": 221980,
+    "timestampMs": 221890,
+    "confidence": 0.991
+  },
+  {
+    "text": " deve",
+    "startMs": 221980,
+    "endMs": 222180,
+    "timestampMs": 222080,
+    "confidence": 0.998
+  },
+  {
+    "text": " cobrir",
+    "startMs": 222180,
+    "endMs": 222660,
+    "timestampMs": 222420,
+    "confidence": 0.967
+  },
+  {
+    "text": " o",
+    "startMs": 222660,
+    "endMs": 222760,
+    "timestampMs": 222710,
+    "confidence": 0.998
+  },
+  {
+    "text": " corpo",
+    "startMs": 222760,
+    "endMs": 223080,
+    "timestampMs": 222920,
+    "confidence": 0.998
+  },
+  {
+    "text": " inteiro",
+    "startMs": 223080,
+    "endMs": 223560,
+    "timestampMs": 223320,
+    "confidence": 0.997
+  },
+  {
+    "text": " e",
+    "startMs": 223560,
+    "endMs": 223960,
+    "timestampMs": 223760,
+    "confidence": 0.966
+  },
+  {
+    "text": " o",
+    "startMs": 223960,
+    "endMs": 224060,
+    "timestampMs": 224010,
+    "confidence": 0.998
+  },
+  {
+    "text": " rosto",
+    "startMs": 224060,
+    "endMs": 224340,
+    "timestampMs": 224200,
+    "confidence": 0.997
+  },
+  {
+    "text": " ao",
+    "startMs": 224340,
+    "endMs": 224600,
+    "timestampMs": 224470,
+    "confidence": 0.968
+  },
+  {
+    "text": " sair",
+    "startMs": 224600,
+    "endMs": 224840,
+    "timestampMs": 224720,
+    "confidence": 0.982
+  },
+  {
+    "text": " de",
+    "startMs": 224840,
+    "endMs": 225000,
+    "timestampMs": 224920,
+    "confidence": 0.997
+  },
+  {
+    "text": " casa.",
+    "startMs": 225000,
+    "endMs": 225260,
+    "timestampMs": 225130,
+    "confidence": 1.0
+  },
+  {
+    "text": " Em",
+    "startMs": 226260,
+    "endMs": 226520,
+    "timestampMs": 226390,
+    "confidence": 0.993
+  },
+  {
+    "text": " dezembro",
+    "startMs": 226520,
+    "endMs": 227000,
+    "timestampMs": 226760,
+    "confidence": 0.977
+  },
+  {
+    "text": " de",
+    "startMs": 227000,
+    "endMs": 227160,
+    "timestampMs": 227080,
+    "confidence": 0.998
+  },
+  {
+    "text": " 2024,",
+    "startMs": 227160,
+    "endMs": 227840,
+    "timestampMs": 227500,
+    "confidence": 0.995
+  },
+  {
+    "text": " fecham",
+    "startMs": 228280,
+    "endMs": 228620,
+    "timestampMs": 228450,
+    "confidence": 0.957
+  },
+  {
+    "text": " os",
+    "startMs": 228620,
+    "endMs": 228760,
+    "timestampMs": 228690,
+    "confidence": 0.995
+  },
+  {
+    "text": " cursos",
+    "startMs": 228760,
+    "endMs": 229180,
+    "timestampMs": 228970,
+    "confidence": 0.993
+  },
+  {
+    "text": " de",
+    "startMs": 229180,
+    "endMs": 229340,
+    "timestampMs": 229260,
+    "confidence": 0.993
+  },
+  {
+    "text": " enfermagem",
+    "startMs": 229340,
+    "endMs": 229900,
+    "timestampMs": 229620,
+    "confidence": 0.965
+  },
+  {
+    "text": " e",
+    "startMs": 229900,
+    "endMs": 230140,
+    "timestampMs": 230020,
+    "confidence": 0.982
+  },
+  {
+    "text": " de",
+    "startMs": 230140,
+    "endMs": 230220,
+    "timestampMs": 230180,
+    "confidence": 0.986
+  },
+  {
+    "text": " parteira,",
+    "startMs": 230220,
+    "endMs": 230640,
+    "timestampMs": 230430,
+    "confidence": 0.712
+  },
+  {
+    "text": " as",
+    "startMs": 231140,
+    "endMs": 231320,
+    "timestampMs": 231230,
+    "confidence": 0.947
+  },
+  {
+    "text": " últimas",
+    "startMs": 231320,
+    "endMs": 231700,
+    "timestampMs": 231510,
+    "confidence": 0.955
+  },
+  {
+    "text": " portas",
+    "startMs": 231700,
+    "endMs": 232200,
+    "timestampMs": 231950,
+    "confidence": 0.993
+  },
+  {
+    "text": " de",
+    "startMs": 232200,
+    "endMs": 232360,
+    "timestampMs": 232280,
+    "confidence": 0.996
+  },
+  {
+    "text": " estudo",
+    "startMs": 232360,
+    "endMs": 232700,
+    "timestampMs": 232530,
+    "confidence": 0.996
+  },
+  {
+    "text": " que",
+    "startMs": 232700,
+    "endMs": 232900,
+    "timestampMs": 232800,
+    "confidence": 0.981
+  },
+  {
+    "text": " ainda",
+    "startMs": 232900,
+    "endMs": 233120,
+    "timestampMs": 233010,
+    "confidence": 0.997
+  },
+  {
+    "text": " estavam",
+    "startMs": 233120,
+    "endMs": 233500,
+    "timestampMs": 233310,
+    "confidence": 0.973
+  },
+  {
+    "text": " abertas.",
+    "startMs": 233500,
+    "endMs": 233900,
+    "timestampMs": 233700,
+    "confidence": 0.996
+  },
+  {
+    "text": " Num",
+    "startMs": 234600,
+    "endMs": 234800,
+    "timestampMs": 234700,
+    "confidence": 0.807
+  },
+  {
+    "text": " país",
+    "startMs": 234800,
+    "endMs": 235060,
+    "timestampMs": 234930,
+    "confidence": 0.994
+  },
+  {
+    "text": " onde",
+    "startMs": 235060,
+    "endMs": 235340,
+    "timestampMs": 235200,
+    "confidence": 0.98
+  },
+  {
+    "text": " para",
+    "startMs": 235340,
+    "endMs": 235580,
+    "timestampMs": 235460,
+    "confidence": 0.925
+  },
+  {
+    "text": " muitas",
+    "startMs": 235580,
+    "endMs": 236040,
+    "timestampMs": 235810,
+    "confidence": 0.981
+  },
+  {
+    "text": " famílias,",
+    "startMs": 236040,
+    "endMs": 236680,
+    "timestampMs": 236360,
+    "confidence": 0.986
+  },
+  {
+    "text": " uma",
+    "startMs": 236960,
+    "endMs": 237120,
+    "timestampMs": 237040,
+    "confidence": 0.997
+  },
+  {
+    "text": " mulher",
+    "startMs": 237120,
+    "endMs": 237420,
+    "timestampMs": 237270,
+    "confidence": 0.997
+  },
+  {
+    "text": " só",
+    "startMs": 237420,
+    "endMs": 237640,
+    "timestampMs": 237530,
+    "confidence": 0.997
+  },
+  {
+    "text": " pode",
+    "startMs": 237640,
+    "endMs": 237940,
+    "timestampMs": 237790,
+    "confidence": 0.998
+  },
+  {
+    "text": " ser",
+    "startMs": 237940,
+    "endMs": 238160,
+    "timestampMs": 238050,
+    "confidence": 0.988
+  },
+  {
+    "text": " examinada",
+    "startMs": 238160,
+    "endMs": 238680,
+    "timestampMs": 238420,
+    "confidence": 0.98
+  },
+  {
+    "text": " por",
+    "startMs": 238680,
+    "endMs": 238920,
+    "timestampMs": 238800,
+    "confidence": 0.996
+  },
+  {
+    "text": " outra",
+    "startMs": 238920,
+    "endMs": 239160,
+    "timestampMs": 239040,
+    "confidence": 0.998
+  },
+  {
+    "text": " mulher.",
+    "startMs": 239160,
+    "endMs": 239500,
+    "timestampMs": 239330,
+    "confidence": 0.993
+  },
+  {
+    "text": " Isso",
+    "startMs": 239500,
+    "endMs": 240280,
+    "timestampMs": 239890,
+    "confidence": 0.179
+  },
+  {
+    "text": " quer",
+    "startMs": 240280,
+    "endMs": 240420,
+    "timestampMs": 240350,
+    "confidence": 0.988
+  },
+  {
+    "text": " dizer",
+    "startMs": 240420,
+    "endMs": 240660,
+    "timestampMs": 240540,
+    "confidence": 1.0
+  },
+  {
+    "text": " que",
+    "startMs": 240660,
+    "endMs": 240880,
+    "timestampMs": 240770,
+    "confidence": 0.976
+  },
+  {
+    "text": " no",
+    "startMs": 240880,
+    "endMs": 241000,
+    "timestampMs": 240940,
+    "confidence": 0.788
+  },
+  {
+    "text": " futuro",
+    "startMs": 241000,
+    "endMs": 241460,
+    "timestampMs": 241230,
+    "confidence": 0.997
+  },
+  {
+    "text": " não",
+    "startMs": 241460,
+    "endMs": 241720,
+    "timestampMs": 241590,
+    "confidence": 0.864
+  },
+  {
+    "text": " vai",
+    "startMs": 241720,
+    "endMs": 241940,
+    "timestampMs": 241830,
+    "confidence": 0.926
+  },
+  {
+    "text": " haver",
+    "startMs": 241940,
+    "endMs": 242160,
+    "timestampMs": 242050,
+    "confidence": 0.987
+  },
+  {
+    "text": " quem",
+    "startMs": 242160,
+    "endMs": 242400,
+    "timestampMs": 242280,
+    "confidence": 0.981
+  },
+  {
+    "text": " cuide",
+    "startMs": 242400,
+    "endMs": 242740,
+    "timestampMs": 242570,
+    "confidence": 0.976
+  },
+  {
+    "text": " delas.",
+    "startMs": 242740,
+    "endMs": 243120,
+    "timestampMs": 242930,
+    "confidence": 0.988
+  }
+]

@@ -14,7 +14,7 @@ token*.json
 /videos-infantil/
 /chuvas-sp-2211/
 /pesquisa-viral/
-/public/infantil/
+/public/infantil/**/*.mp4
 /urss/backup/
 /voz/
 # midia pesada (os videos prontos ficam no Drive)
